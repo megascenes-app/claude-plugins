@@ -22,16 +22,6 @@ In Claude Code:
 - Each clip uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - Clips take one to a few minutes: Claude checks on progress, and the clip plays in a viewer in the chat where Claude supports interactive apps (a link in Claude Code).
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_wedding_video_models` | Models for wedding videos with settings and starting prices. Read-only. |
-| `estimate_wedding_video_cost` | Exact price of one wedding video before it runs. Read-only. |
-| `create_wedding_video` | Starts one wedding video in your account. Uses credits; needs sign-in. |
-| `get_wedding_video` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A wedding announcement video of a couple walking through a vineyard at sunset"
 - "A save the date video with rings on a table, candles and falling petals"

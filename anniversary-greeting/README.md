@@ -22,15 +22,6 @@ In Claude Code:
 - Each anniversary greeting image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The anniversary greeting images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_anniversary_greeting_models` | Models for anniversary greeting images with settings and starting prices. Read-only. |
-| `estimate_anniversary_greeting_cost` | Exact price of one anniversary greeting image before it runs. Read-only. |
-| `create_anniversary_greeting` | Starts one anniversary greeting image in your account. Uses credits; needs sign-in. |
-| `get_anniversary_greeting` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Happy Anniversary image with red roses and glowing candles"
 - "A Happy 25th Anniversary image in elegant gold for my parents"

@@ -22,16 +22,6 @@ In Claude Code:
 - Each graduation photo uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The graduation photos show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_graduation_photoshoot_models` | Models for graduation photos with settings and starting prices. Read-only. |
-| `estimate_graduation_photoshoot_cost` | Exact price of one graduation photo before it runs. Read-only. |
-| `create_graduation_photoshoot` | Starts one graduation photo in your account. Uses credits; needs sign-in. |
-| `get_graduation_photoshoot` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a graduation photo of me in a cap and gown from my latest MegaScenes selfie"
 - "Put me on a campus lawn at golden hour tossing my cap"

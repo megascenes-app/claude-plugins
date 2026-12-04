@@ -22,16 +22,6 @@ In Claude Code:
 - Each Christmas photo uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Christmas photos show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_christmas_photoshoot_models` | Models for Christmas photos with settings and starting prices. Read-only. |
-| `estimate_christmas_photoshoot_cost` | Exact price of one Christmas photo before it runs. Read-only. |
-| `create_christmas_photoshoot` | Starts one Christmas photo in your account. Uses credits; needs sign-in. |
-| `get_christmas_photoshoot` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a Christmas photo of me by a glowing tree from my latest MegaScenes selfie"
 - "Put me in a snowy street in a red coat"

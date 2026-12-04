@@ -22,15 +22,6 @@ In Claude Code:
 - Each character design uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The character designs show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_character_models` | Models for characters with settings and starting prices. Read-only. |
-| `estimate_character_cost` | Exact price of one character before it runs. Read-only. |
-| `create_character` | Starts one character in your account. Uses credits; needs sign-in. |
-| `get_character` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A steampunk inventor girl, turnaround sheet"
 - "An anime fire mage, full body"

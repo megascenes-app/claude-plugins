@@ -22,15 +22,6 @@ In Claude Code:
 - Each birthday song uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The birthday song plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_birthday_song_models` | Models for birthday songs with settings and starting prices. Read-only. |
-| `estimate_birthday_song_cost` | Exact price of one birthday song before it runs. Read-only. |
-| `create_birthday_song` | Starts one birthday song in your account. Uses credits; needs sign-in. |
-| `get_birthday_song` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A pop birthday song for Anna, who loves surfing and is always late"
 - "An acoustic birthday ballad for my dad with a male voice"

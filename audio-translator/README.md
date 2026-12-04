@@ -22,16 +22,6 @@ In Claude Code:
 - Each audio translation uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The translated recording plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_audio_translation_models` | Models for audio translations with settings and starting prices. Read-only. |
-| `estimate_audio_translation_cost` | Exact price of one audio translation before it runs. Read-only. |
-| `create_audio_translation` | Starts one audio translation in your account. Uses credits; needs sign-in. |
-| `get_audio_translation` | Status and file links. Read-only. |
-| `list_my_media` | Your recordings and tracks, uploads and files made here, with their length, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Translate my latest MegaScenes recording into Spanish"
 - "Turn my podcast clip from my library into French"

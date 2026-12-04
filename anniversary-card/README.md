@@ -22,15 +22,6 @@ In Claude Code:
 - Each anniversary card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The anniversary cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_anniversary_card_models` | Models for anniversary cards with settings and starting prices. Read-only. |
-| `estimate_anniversary_card_cost` | Exact price of one anniversary card before it runs. Read-only. |
-| `create_anniversary_card` | Starts one anniversary card in your account. Uses credits; needs sign-in. |
-| `get_anniversary_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A romantic anniversary card with red roses for Giulia & Marco, 10 years together"
 - "An elegant gold card for my parents' 40th anniversary, signed Love, Anna"

@@ -22,15 +22,6 @@ In Claude Code:
 - Each Easter card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Easter cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_easter_card_models` | Models for Easter cards with settings and starting prices. Read-only. |
-| `estimate_easter_card_cost` | Exact price of one Easter card before it runs. Read-only. |
-| `create_easter_card` | Starts one Easter card in your account. Uses credits; needs sign-in. |
-| `get_easter_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A pastel Easter card with spring flowers and painted eggs, signed Love, the Bianchis"
 - "A cute bunny Easter card for Nonna: Happy Easter 2027"

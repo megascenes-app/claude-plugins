@@ -22,15 +22,6 @@ In Claude Code:
 - Each Halloween coloring page uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Halloween coloring pages show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_halloween_coloring_page_models` | Models for Halloween coloring pages with settings and starting prices. Read-only. |
-| `estimate_halloween_coloring_page_cost` | Exact price of one Halloween coloring page before it runs. Read-only. |
-| `create_halloween_coloring_page` | Starts one Halloween coloring page in your account. Uses credits; needs sign-in. |
-| `get_halloween_coloring_page` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Halloween coloring page of a friendly ghost in a pumpkin patch, simple shapes"
 - "A detailed haunted house mandala coloring page for adults"

@@ -22,15 +22,6 @@ In Claude Code:
 - Each Thanksgiving card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Thanksgiving cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_thanksgiving_card_models` | Models for Thanksgiving cards with settings and starting prices. Read-only. |
-| `estimate_thanksgiving_card_cost` | Exact price of one Thanksgiving card before it runs. Read-only. |
-| `create_thanksgiving_card` | Starts one Thanksgiving card in your account. Uses credits; needs sign-in. |
-| `get_thanksgiving_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Thanksgiving card with autumn leaves that says Happy Thanksgiving, signed With love, the Johnsons"
 - "A warm watercolor Thanksgiving card for Grandma and Grandpa: Grateful for you"

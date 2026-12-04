@@ -22,15 +22,6 @@ In Claude Code:
 - Each anniversary song uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The anniversary song plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_anniversary_song_models` | Models for anniversary songs with settings and starting prices. Read-only. |
-| `estimate_anniversary_song_cost` | Exact price of one anniversary song before it runs. Read-only. |
-| `create_anniversary_song` | Starts one anniversary song in your account. Uses credits; needs sign-in. |
-| `get_anniversary_song` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A romantic ballad for Giulia and Marco's 10th anniversary about their first apartment"
 - "A jazz duet for my parents' 40th anniversary"

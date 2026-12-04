@@ -22,15 +22,6 @@ In Claude Code:
 - Each Hanukkah greeting image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Hanukkah greeting images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_hanukkah_greeting_models` | Models for Hanukkah greeting images with settings and starting prices. Read-only. |
-| `estimate_hanukkah_greeting_cost` | Exact price of one Hanukkah greeting image before it runs. Read-only. |
-| `create_hanukkah_greeting` | Starts one Hanukkah greeting image in your account. Uses credits; needs sign-in. |
-| `get_hanukkah_greeting` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Happy Hanukkah image with a glowing menorah by a window at night"
 - "An elegant blue and silver Hanukkah image with dreidels for my group chat"

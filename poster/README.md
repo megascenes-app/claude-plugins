@@ -22,15 +22,6 @@ In Claude Code:
 - Each poster uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The posters show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_poster_models` | Models for posters with settings and starting prices. Read-only. |
-| `estimate_poster_cost` | Exact price of one poster before it runs. Read-only. |
-| `create_poster` | Starts one poster in your account. Uses credits; needs sign-in. |
-| `get_poster` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A retro poster for Jazz Night, Friday 8 pm at Blue Room, free entry"
 - "A summer sale flyer: 30% off everything this weekend"

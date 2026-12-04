@@ -22,15 +22,6 @@ In Claude Code:
 - Each graduation announcement uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The graduation announcements show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_graduation_announcement_models` | Models for graduation announcements with settings and starting prices. Read-only. |
-| `estimate_graduation_announcement_cost` | Exact price of one graduation announcement before it runs. Read-only. |
-| `create_graduation_announcement` | Starts one graduation announcement in your account. Uses credits; needs sign-in. |
-| `get_graduation_announcement` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "An elegant black and gold graduation announcement for Sofia, Class of 2027"
 - "A classic navy announcement for Marco, Bachelor of Science in Nursing"

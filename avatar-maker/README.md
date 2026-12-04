@@ -22,15 +22,6 @@ In Claude Code:
 - Each avatar uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The avatars show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_avatar_models` | Models for avatars with settings and starting prices. Read-only. |
-| `estimate_avatar_cost` | Exact price of one avatar before it runs. Read-only. |
-| `create_avatar` | Starts one avatar in your account. Uses credits; needs sign-in. |
-| `get_avatar` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A 3D cartoon avatar of a woman with curly red hair and glasses"
 - "An anime avatar of a gamer with headphones"

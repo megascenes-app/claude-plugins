@@ -22,15 +22,6 @@ In Claude Code:
 - Each Christmas clipart image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Christmas clipart images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_christmas_clipart_models` | Models for Christmas clipart images with settings and starting prices. Read-only. |
-| `estimate_christmas_clipart_cost` | Exact price of one Christmas clipart image before it runs. Read-only. |
-| `create_christmas_clipart` | Starts one Christmas clipart image in your account. Uses credits; needs sign-in. |
-| `get_christmas_clipart` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A cute watercolor snowman clipart on a white background"
 - "A set of flat red and gold Christmas ornaments as stickers"

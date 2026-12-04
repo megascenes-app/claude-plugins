@@ -22,15 +22,6 @@ In Claude Code:
 - Each New Year greeting image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The New Year greeting images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_new_year_greeting_models` | Models for New Year greeting images with settings and starting prices. Read-only. |
-| `estimate_new_year_greeting_cost` | Exact price of one New Year greeting image before it runs. Read-only. |
-| `create_new_year_greeting` | Starts one New Year greeting image in your account. Uses credits; needs sign-in. |
-| `get_new_year_greeting` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Happy New Year 2027 image with fireworks over a city skyline"
 - "An elegant gold and black New Year image for my group chat"

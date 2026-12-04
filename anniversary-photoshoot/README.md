@@ -22,16 +22,6 @@ In Claude Code:
 - Each anniversary photo uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The anniversary photos show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_anniversary_photoshoot_models` | Models for anniversary photos with settings and starting prices. Read-only. |
-| `estimate_anniversary_photoshoot_cost` | Exact price of one anniversary photo before it runs. Read-only. |
-| `create_anniversary_photoshoot` | Starts one anniversary photo in your account. Uses credits; needs sign-in. |
-| `get_anniversary_photoshoot` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the ones to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make an anniversary photo of us at a candlelit dinner from my latest MegaScenes photo"
 - "Recreate our wedding day with the two of us, in black and white"

@@ -22,16 +22,6 @@ In Claude Code:
 - Each clip uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - Clips take one to a few minutes: Claude checks on progress, and the clip plays in a viewer in the chat where Claude supports interactive apps (a link in Claude Code).
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_anniversary_video_models` | Models for anniversary videos with settings and starting prices. Read-only. |
-| `estimate_anniversary_video_cost` | Exact price of one anniversary video before it runs. Read-only. |
-| `create_anniversary_video` | Starts one anniversary video in your account. Uses credits; needs sign-in. |
-| `get_anniversary_video` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "An anniversary video of a couple dancing in their kitchen at night"
 - "A candlelit dinner video for our 10th anniversary, tall for stories"

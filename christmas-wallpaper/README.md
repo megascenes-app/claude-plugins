@@ -22,15 +22,6 @@ In Claude Code:
 - Each Christmas wallpaper uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Christmas wallpapers show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_christmas_wallpaper_models` | Models for Christmas wallpapers with settings and starting prices. Read-only. |
-| `estimate_christmas_wallpaper_cost` | Exact price of one Christmas wallpaper before it runs. Read-only. |
-| `create_christmas_wallpaper` | Starts one Christmas wallpaper in your account. Uses credits; needs sign-in. |
-| `get_christmas_wallpaper` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Christmas phone wallpaper of a snowy forest at night with warm lights"
 - "A wide Christmas desktop background with a tree full of lights"

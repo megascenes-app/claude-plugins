@@ -22,15 +22,6 @@ In Claude Code:
 - Each track uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The track plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_track_models` | Models for music tracks with settings and starting prices. Read-only. |
-| `estimate_track_cost` | Exact price of one music track before it runs. Read-only. |
-| `create_track` | Starts one music track in your account. Uses credits; needs sign-in. |
-| `get_track` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Upbeat lo-fi hip hop for a study vlog, no vocals"
 - "Epic orchestral trailer music with drums, 60 seconds"

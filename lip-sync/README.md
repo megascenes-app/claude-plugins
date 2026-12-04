@@ -22,16 +22,6 @@ In Claude Code:
 - Each clip uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - Clips take one to a few minutes: Claude checks on progress, and the clip plays in a viewer in the chat where Claude supports interactive apps (a link in Claude Code).
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_lip_sync_models` | Models for lip sync videos with settings and starting prices. Read-only. |
-| `estimate_lip_sync_cost` | Exact price of one lip sync video before it runs. Read-only. |
-| `create_lip_sync` | Starts one lip sync video in your account. Uses credits; needs sign-in. |
-| `get_lip_sync` | Status and file links. Read-only. |
-| `list_my_media` | Your videos and recordings, uploads and files made here, with their length, to pick the ones to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Lip-sync my latest MegaScenes video to my latest recording"
 - "Which of my videos can I lip-sync?"

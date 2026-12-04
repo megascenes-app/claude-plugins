@@ -22,15 +22,6 @@ In Claude Code:
 - Each social media post uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The social media posts show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_social_post_models` | Models for social media posts with settings and starting prices. Read-only. |
-| `estimate_social_post_cost` | Exact price of one social media post before it runs. Read-only. |
-| `create_social_post` | Starts one social media post in your account. Uses credits; needs sign-in. |
-| `get_social_post` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make an Instagram post that says Grand opening this Saturday"
 - "Design a story announcing our summer sale, 30% off"

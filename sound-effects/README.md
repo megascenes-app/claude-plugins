@@ -22,15 +22,6 @@ In Claude Code:
 - Each sound effect uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The sound effect plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_sound_models` | Models for sound effects with settings and starting prices. Read-only. |
-| `estimate_sound_cost` | Exact price of one sound effect before it runs. Read-only. |
-| `create_sound` | Starts one sound effect in your account. Uses credits; needs sign-in. |
-| `get_sound` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Heavy rain on a tin roof, 15 seconds, loopable"
 - "A sci-fi door opening with a hiss"

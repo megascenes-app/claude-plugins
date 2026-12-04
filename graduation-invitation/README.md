@@ -22,15 +22,6 @@ In Claude Code:
 - Each graduation invitation uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The graduation invitations show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_graduation_invitation_models` | Models for graduation invitations with settings and starting prices. Read-only. |
-| `estimate_graduation_invitation_cost` | Exact price of one graduation invitation before it runs. Read-only. |
-| `create_graduation_invitation` | Starts one graduation invitation in your account. Uses credits; needs sign-in. |
-| `get_graduation_invitation` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A black and gold graduation party invitation for Sofia, Class of 2027"
 - "A navy and white invitation for Marco's graduation party, Saturday at 6 pm"

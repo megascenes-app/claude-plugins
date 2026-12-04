@@ -22,15 +22,6 @@ In Claude Code:
 - Each Christmas song uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Christmas song plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_christmas_song_models` | Models for Christmas songs with settings and starting prices. Read-only. |
-| `estimate_christmas_song_cost` | Exact price of one Christmas song before it runs. Read-only. |
-| `create_christmas_song` | Starts one Christmas song in your account. Uses credits; needs sign-in. |
-| `get_christmas_song` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A jolly Christmas pop song with sleigh bells for the Rossi family"
 - "A soft acoustic Christmas carol about our first Christmas in the new house"

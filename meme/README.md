@@ -22,15 +22,6 @@ In Claude Code:
 - Each meme uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The memes show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_meme_models` | Models for memes with settings and starting prices. Read-only. |
-| `estimate_meme_cost` | Exact price of one meme before it runs. Read-only. |
-| `create_meme` | Starts one meme in your account. Uses credits; needs sign-in. |
-| `get_meme` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A cat staring at a laptop: top 'Monday meeting', bottom 'could have been an email'"
 - "A dog in a firefighter hat: 'Me fixing bugs in production'"

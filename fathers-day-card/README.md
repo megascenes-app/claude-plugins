@@ -22,15 +22,6 @@ In Claude Code:
 - Each Father's Day card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Father's Day cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_fathers_day_card_models` | Models for Father's Day cards with settings and starting prices. Read-only. |
-| `estimate_fathers_day_card_cost` | Exact price of one Father's Day card before it runs. Read-only. |
-| `create_fathers_day_card` | Starts one Father's Day card in your account. Uses credits; needs sign-in. |
-| `get_fathers_day_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A classic navy and wood Father's Day card for Dad, signed Love, Mia"
 - "A funny cartoon Father's Day card that says Thanks for all the dad jokes"

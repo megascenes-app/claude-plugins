@@ -22,15 +22,6 @@ In Claude Code:
 - Each channel banner uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The channel banners show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_channel_banner_models` | Models for channel banners with settings and starting prices. Read-only. |
-| `estimate_channel_banner_cost` | Exact price of one channel banner before it runs. Read-only. |
-| `create_channel_banner` | Starts one channel banner in your account. Uses credits; needs sign-in. |
-| `get_channel_banner` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a YouTube banner for my cooking channel Spice Lab"
 - "Design a gaming channel banner for PixelRush with a neon look"

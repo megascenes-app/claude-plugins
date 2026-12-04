@@ -22,15 +22,6 @@ In Claude Code:
 - Each beat uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The beat plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_beat_models` | Models for beats with settings and starting prices. Read-only. |
-| `estimate_beat_cost` | Exact price of one beat before it runs. Read-only. |
-| `create_beat` | Starts one beat in your account. Uses credits; needs sign-in. |
-| `get_beat` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A dark trap beat at 140 BPM with heavy 808s"
 - "A chill lo-fi beat at 80 BPM with piano"

@@ -22,15 +22,6 @@ In Claude Code:
 - Each album cover uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The album covers show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_album_cover_models` | Models for album covers with settings and starting prices. Read-only. |
-| `estimate_album_cover_cost` | Exact price of one album cover before it runs. Read-only. |
-| `create_album_cover` | Starts one album cover in your account. Uses credits; needs sign-in. |
-| `get_album_cover` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Synthwave cover for 'Night Drive' by Neon Coast"
 - "A lo-fi single cover with a cat on a windowsill, title 'Rainy Days'"

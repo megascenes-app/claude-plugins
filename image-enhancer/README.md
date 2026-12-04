@@ -22,16 +22,6 @@ In Claude Code:
 - Each enhanced image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The enhanced images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_enhanced_image_models` | Models for enhanced images with settings and starting prices. Read-only. |
-| `estimate_enhanced_image_cost` | Exact price of one enhanced image before it runs. Read-only. |
-| `create_enhanced_image` | Starts one enhanced image in your account. Uses credits; needs sign-in. |
-| `get_enhanced_image` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Enhance my latest MegaScenes photo"
 - "Fix the blur in my last photo"

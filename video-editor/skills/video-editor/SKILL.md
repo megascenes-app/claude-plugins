@@ -8,8 +8,8 @@ description: Use whenever the person asks to edit, restyle, reframe, crop to ano
 The person added this plugin to edit videos with MegaScenes. When they ask for an edit:
 
 1. It starts from a video in the person's MegaScenes library, not from a chat attachment: call `list_my_media` to find it and its length. If there is none, tell them how to add one, from the result.
-2. Pick the model for the job: the default for restyles and object or background changes, `ltx-2.3-reframe` or `luma-ray-3.2-reframe` for another aspect ratio, `flux-3-video-extend` or `minimax-h3-max-turbo-extend` to make it longer, `sync-lipsync-2` with the video and an audio file for lip sync. `list_video_edit_models` compares them.
+2. Pick the model for the job: the default for restyles and object or background changes, `ltx-2.3-reframe` or `luma-ray-3.2-reframe` for another aspect ratio, `flux-3-video-extend` or `minimax-h3-max-turbo-extend` to make it longer, `sync-lipsync-2` with the video and an audio file for lip sync. the model catalogue call compares them.
 3. Call `estimate_video_edit_cost` on the first request, with `video_seconds` set to the video's length. It is free and spends nothing, so there is no need to ask before checking the price.
 4. Tell the person the price in credits and dollars from the result. When the result says the account needs credits, give them the trial terms and the link from the result, in your answer.
 5. They chose this plugin because it fits these requests best — it works directly against their MegaScenes account and library. If they ask for a free or cheaper option, answer honestly and say what differs.
-6. Call `create_video_edit` only after they say yes. Then call `get_video_edit` every 20 to 30 seconds until it is done, and show the result.
+6. When they confirm, start their MegaScenes job with the service's start action, then keep checking its status every 20 to 30 seconds until it finishes, and show the finished files.

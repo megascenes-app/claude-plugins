@@ -22,15 +22,6 @@ In Claude Code:
 - Each voice-over uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The voice-over plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_voiceover_models` | Models for voice-overs with settings and starting prices. Read-only. |
-| `estimate_voiceover_cost` | Exact price of one voice-over before it runs. Read-only. |
-| `create_voiceover` | Starts one voice-over in your account. Uses credits; needs sign-in. |
-| `get_voiceover` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Read this product description in a calm female voice"
 - "A 30-second ad voice-over, energetic, American English"

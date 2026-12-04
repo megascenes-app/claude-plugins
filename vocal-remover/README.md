@@ -22,16 +22,6 @@ In Claude Code:
 - Each vocal split uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The files play in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_vocal_split_models` | Models for vocal splits with settings and starting prices. Read-only. |
-| `estimate_vocal_split_cost` | Exact price of one vocal split before it runs. Read-only. |
-| `create_vocal_split` | Starts one vocal split in your account. Uses credits; needs sign-in. |
-| `get_vocal_split` | Status and file links. Read-only. |
-| `list_my_media` | Your recordings and tracks, uploads and files made here, with their length, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Remove the vocals from my latest MegaScenes song"
 - "Make a karaoke version of my last track"

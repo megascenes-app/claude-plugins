@@ -22,15 +22,6 @@ In Claude Code:
 - Each banner uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The banners show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_banner_models` | Models for banners with settings and starting prices. Read-only. |
-| `estimate_banner_cost` | Exact price of one banner before it runs. Read-only. |
-| `create_banner` | Starts one banner in your account. Uses credits; needs sign-in. |
-| `get_banner` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a website banner that says Spring Sale 30% Off"
 - "Design a banner for a tech conference on May 12"

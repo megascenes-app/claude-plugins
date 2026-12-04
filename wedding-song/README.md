@@ -22,15 +22,6 @@ In Claude Code:
 - Each wedding song uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The wedding song plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_wedding_song_models` | Models for wedding songs with settings and starting prices. Read-only. |
-| `estimate_wedding_song_cost` | Exact price of one wedding song before it runs. Read-only. |
-| `create_wedding_song` | Starts one wedding song in your account. Uses credits; needs sign-in. |
-| `get_wedding_song` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A romantic ballad for Giulia and Marco, who met on a train to Rome"
 - "An upbeat soul song for our wedding entrance about the dog we adopted"

@@ -22,15 +22,6 @@ In Claude Code:
 - Each Lunar New Year greeting image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Lunar New Year greeting images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_lunar_new_year_greeting_models` | Models for Lunar New Year greeting images with settings and starting prices. Read-only. |
-| `estimate_lunar_new_year_greeting_cost` | Exact price of one Lunar New Year greeting image before it runs. Read-only. |
-| `create_lunar_new_year_greeting` | Starts one Lunar New Year greeting image in your account. Uses credits; needs sign-in. |
-| `get_lunar_new_year_greeting` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Happy Lunar New Year 2027 image with red lanterns and plum blossoms"
 - "A paper-cut art image of the Goat for 2027 for my family chat"

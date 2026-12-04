@@ -22,15 +22,6 @@ In Claude Code:
 - Each emoji uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The emoji show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_emoji_models` | Models for emojis with settings and starting prices. Read-only. |
-| `estimate_emoji_cost` | Exact price of one emoji before it runs. Read-only. |
-| `create_emoji` | Starts one emoji in your account. Uses credits; needs sign-in. |
-| `get_emoji` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A cat drinking coffee emoji"
 - "A rocket wearing sunglasses"

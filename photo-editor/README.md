@@ -22,16 +22,6 @@ In Claude Code:
 - Each image edit uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The image edits show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_image_edit_models` | Models for image edits with settings and starting prices. Read-only. |
-| `estimate_image_edit_cost` | Exact price of one image edit before it runs. Read-only. |
-| `create_image_edit` | Starts one image edit in your account. Uses credits; needs sign-in. |
-| `get_image_edit` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Replace the background of my latest MegaScenes photo with a beach"
 - "Remove the person on the left from my last photo"

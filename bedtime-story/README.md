@@ -22,15 +22,6 @@ In Claude Code:
 - Each bedtime story uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The bedtime story plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_bedtime_story_models` | Models for bedtime stories with settings and starting prices. Read-only. |
-| `estimate_bedtime_story_cost` | Exact price of one bedtime story before it runs. Read-only. |
-| `create_bedtime_story` | Starts one bedtime story in your account. Uses credits; needs sign-in. |
-| `get_bedtime_story` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Write a gentle bedtime story about Leo and a sleepy owl, then read it aloud"
 - "Read my bedtime story aloud in a calm, warm voice"

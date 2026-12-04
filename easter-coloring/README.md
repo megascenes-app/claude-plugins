@@ -22,15 +22,6 @@ In Claude Code:
 - Each Easter coloring page uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Easter coloring pages show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_easter_coloring_page_models` | Models for Easter coloring pages with settings and starting prices. Read-only. |
-| `estimate_easter_coloring_page_cost` | Exact price of one Easter coloring page before it runs. Read-only. |
-| `create_easter_coloring_page` | Starts one Easter coloring page in your account. Uses credits; needs sign-in. |
-| `get_easter_coloring_page` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "An Easter coloring page of a bunny with a basket of eggs, simple shapes"
 - "A detailed Easter egg mandala coloring page for adults"

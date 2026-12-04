@@ -22,15 +22,6 @@ In Claude Code:
 - Each logo concept uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The logo concepts show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_logo_models` | Models for logos with settings and starting prices. Read-only. |
-| `estimate_logo_cost` | Exact price of one logo before it runs. Read-only. |
-| `create_logo` | Starts one logo in your account. Uses credits; needs sign-in. |
-| `get_logo` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A minimal logo for Northwind Coffee, a specialty roaster, navy and cream"
 - "Mascot logo for a kids' coding school called Byte Club"

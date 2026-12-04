@@ -22,16 +22,6 @@ In Claude Code:
 - Each storybook page uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The storybook pages show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_storybook_page_models` | Models for storybook pages with settings and starting prices. Read-only. |
-| `estimate_storybook_page_cost` | Exact price of one storybook page before it runs. Read-only. |
-| `create_storybook_page` | Starts one storybook page in your account. Uses credits; needs sign-in. |
-| `get_storybook_page` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the ones to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Help me write a short story about Mia and her fox friend Pip, then illustrate the first page"
 - "Illustrate page 2: Mia and Pip find a glowing door in the forest"

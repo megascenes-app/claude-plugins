@@ -22,15 +22,6 @@ In Claude Code:
 - Each clip uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - Clips take one to a few minutes: Claude checks on progress, and the clip plays in a viewer in the chat where Claude supports interactive apps (a link in Claude Code).
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_mothers_day_video_models` | Models for Mother's Day videos with settings and starting prices. Read-only. |
-| `estimate_mothers_day_video_cost` | Exact price of one Mother's Day video before it runs. Read-only. |
-| `create_mothers_day_video` | Starts one Mother's Day video in your account. Uses credits; needs sign-in. |
-| `get_mothers_day_video` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Mother's Day video of a field of tulips at sunrise for my mom"
 - "A breakfast tray with flowers and a voice saying Happy Mother's Day, Mom!"

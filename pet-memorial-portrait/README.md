@@ -22,16 +22,6 @@ In Claude Code:
 - Each pet memorial portrait uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The pet memorial portraits show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_pet_memorial_portrait_models` | Models for pet memorial portraits with settings and starting prices. Read-only. |
-| `estimate_pet_memorial_portrait_cost` | Exact price of one pet memorial portrait before it runs. Read-only. |
-| `create_pet_memorial_portrait` | Starts one pet memorial portrait in your account. Uses credits; needs sign-in. |
-| `get_pet_memorial_portrait` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A memorial portrait of my dog in a sunlit meadow from my latest MegaScenes photo"
 - "A soft watercolor of my cat among the stars with the name Luna"

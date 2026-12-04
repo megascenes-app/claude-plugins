@@ -22,15 +22,6 @@ In Claude Code:
 - Each graduation song uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The graduation song plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_graduation_song_models` | Models for graduation songs with settings and starting prices. Read-only. |
-| `estimate_graduation_song_cost` | Exact price of one graduation song before it runs. Read-only. |
-| `create_graduation_song` | Starts one graduation song in your account. Uses credits; needs sign-in. |
-| `get_graduation_song` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "An uplifting pop song for Sofia about late nights in the library and the friends she made"
 - "A rock anthem for Leo and the class of 2027 about the first day and the last"

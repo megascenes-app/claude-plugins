@@ -22,15 +22,6 @@ In Claude Code:
 - Each clip uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - Clips take one to a few minutes: Claude checks on progress, and the clip plays in a viewer in the chat where Claude supports interactive apps (a link in Claude Code).
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_new_year_video_models` | Models for New Year videos with settings and starting prices. Read-only. |
-| `estimate_new_year_video_cost` | Exact price of one New Year video before it runs. Read-only. |
-| `create_new_year_video` | Starts one New Year video in your account. Uses credits; needs sign-in. |
-| `get_new_year_video` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Happy New Year video with fireworks over the sea for the whole family"
 - "A neon countdown in the city that ends with Happy New Year 2027!"

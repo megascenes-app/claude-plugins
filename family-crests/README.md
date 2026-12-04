@@ -22,15 +22,6 @@ In Claude Code:
 - Each family crest uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The family crests show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_family_crest_models` | Models for family crests with settings and starting prices. Read-only. |
-| `estimate_family_crest_cost` | Exact price of one family crest before it runs. Read-only. |
-| `create_family_crest` | Starts one family crest in your account. Uses credits; needs sign-in. |
-| `get_family_crest` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Design a family crest for the O'Brien family with a lion"
 - "Make a coat of arms for the Rossi family in blue and gold"

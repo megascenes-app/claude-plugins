@@ -22,15 +22,6 @@ In Claude Code:
 - Each ringtone uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The ringtone plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_ringtone_models` | Models for ringtones with settings and starting prices. Read-only. |
-| `estimate_ringtone_cost` | Exact price of one ringtone before it runs. Read-only. |
-| `create_ringtone` | Starts one ringtone in your account. Uses credits; needs sign-in. |
-| `get_ringtone` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make an upbeat marimba ringtone with a light beat"
 - "Create a calm lo-fi piano tune for my alarm"

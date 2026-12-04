@@ -22,15 +22,6 @@ In Claude Code:
 - Each Christmas greeting image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Christmas greeting images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_christmas_greeting_models` | Models for Christmas greeting images with settings and starting prices. Read-only. |
-| `estimate_christmas_greeting_cost` | Exact price of one Christmas greeting image before it runs. Read-only. |
-| `create_christmas_greeting` | Starts one Christmas greeting image in your account. Uses credits; needs sign-in. |
-| `get_christmas_greeting` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Merry Christmas image with a glowing tree and falling snow"
 - "A Happy Holidays image with gold ornaments for my group chat"

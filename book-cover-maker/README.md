@@ -22,15 +22,6 @@ In Claude Code:
 - Each book cover uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The book covers show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_book_cover_models` | Models for book covers with settings and starting prices. Read-only. |
-| `estimate_book_cover_cost` | Exact price of one book cover before it runs. Read-only. |
-| `create_book_cover` | Starts one book cover in your account. Uses credits; needs sign-in. |
-| `get_book_cover` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A thriller cover for 'The Silent Harbor' by J. Moreau"
 - "A fantasy cover with a dragon over a castle, title 'Emberfall'"

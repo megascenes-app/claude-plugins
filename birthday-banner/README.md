@@ -22,15 +22,6 @@ In Claude Code:
 - Each birthday banner uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The birthday banners show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_birthday_banner_models` | Models for birthday banners with settings and starting prices. Read-only. |
-| `estimate_birthday_banner_cost` | Exact price of one birthday banner before it runs. Read-only. |
-| `create_birthday_banner` | Starts one birthday banner in your account. Uses credits; needs sign-in. |
-| `get_birthday_banner` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A pink and gold Happy Birthday banner with balloons"
 - "A black and gold birthday banner that says Happy Birthday Marco"

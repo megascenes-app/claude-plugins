@@ -22,16 +22,6 @@ In Claude Code:
 - Each trading card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The trading cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_trading_card_models` | Models for trading cards with settings and starting prices. Read-only. |
-| `estimate_trading_card_cost` | Exact price of one trading card before it runs. Read-only. |
-| `create_trading_card` | Starts one trading card in your account. Uses credits; needs sign-in. |
-| `get_trading_card` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a legendary trading card of a fire dragon with 3000 attack"
 - "Turn my latest MegaScenes dog photo into a trading card"

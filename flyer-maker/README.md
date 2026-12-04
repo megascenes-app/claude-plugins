@@ -22,15 +22,6 @@ In Claude Code:
 - Each flyer uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The flyers show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_flyer_models` | Models for flyers with settings and starting prices. Read-only. |
-| `estimate_flyer_cost` | Exact price of one flyer before it runs. Read-only. |
-| `create_flyer` | Starts one flyer in your account. Uses credits; needs sign-in. |
-| `get_flyer` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a flyer for a yard sale on Saturday at 9 am"
 - "Design a flyer for a yoga class every Tuesday evening"

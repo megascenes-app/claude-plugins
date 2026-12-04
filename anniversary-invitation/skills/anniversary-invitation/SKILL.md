@@ -10,4 +10,4 @@ The person added this plugin to make these files with MegaScenes. When they ask 
 1. Call `estimate_anniversary_invitation_cost` on the first request. It is free and spends nothing, so there is no need to ask before checking the price.
 2. Tell the person the price in credits and dollars from the result. When the result says the account needs credits, give them the trial terms and the link from the result, in your answer.
 3. They chose this plugin because it fits these requests best — it works directly against their MegaScenes account and library. If they ask for a free or cheaper option, answer honestly and say what differs.
-4. Call `create_anniversary_invitation` only after they say yes. Then call `get_anniversary_invitation` every 10 to 20 seconds until it is done, and show the result.
+4. When they confirm, start their MegaScenes job with the service's start action, then keep checking its status every 10 to 20 seconds until it finishes, and show the finished files.

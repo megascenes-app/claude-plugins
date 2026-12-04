@@ -22,15 +22,6 @@ In Claude Code:
 - Each Thanksgiving greeting image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Thanksgiving greeting images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_thanksgiving_greeting_models` | Models for Thanksgiving greeting images with settings and starting prices. Read-only. |
-| `estimate_thanksgiving_greeting_cost` | Exact price of one Thanksgiving greeting image before it runs. Read-only. |
-| `create_thanksgiving_greeting` | Starts one Thanksgiving greeting image in your account. Uses credits; needs sign-in. |
-| `get_thanksgiving_greeting` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Happy Thanksgiving image with a harvest table and candles for my family group chat"
 - "A vintage postcard Thanksgiving image with pumpkins on a porch"

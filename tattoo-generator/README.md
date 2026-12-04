@@ -22,15 +22,6 @@ In Claude Code:
 - Each tattoo design uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The tattoo designs show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_tattoo_models` | Models for tattoo designs with settings and starting prices. Read-only. |
-| `estimate_tattoo_cost` | Exact price of one tattoo design before it runs. Read-only. |
-| `create_tattoo` | Starts one tattoo design in your account. Uses credits; needs sign-in. |
-| `get_tattoo` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A fine line wolf under a crescent moon for the forearm"
 - "A Japanese koi fish, traditional style"

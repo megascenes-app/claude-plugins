@@ -22,15 +22,6 @@ In Claude Code:
 - Each Mother's Day card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Mother's Day cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_mothers_day_card_models` | Models for Mother's Day cards with settings and starting prices. Read-only. |
-| `estimate_mothers_day_card_cost` | Exact price of one Mother's Day card before it runs. Read-only. |
-| `create_mothers_day_card` | Starts one Mother's Day card in your account. Uses credits; needs sign-in. |
-| `get_mothers_day_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A soft pink floral Mother's Day card for Mom, signed Love, Luca and Sara"
 - "A funny cartoon Mother's Day card that says Mom, you were right about everything"

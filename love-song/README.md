@@ -22,15 +22,6 @@ In Claude Code:
 - Each love song uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The love song plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_love_song_models` | Models for love songs with settings and starting prices. Read-only. |
-| `estimate_love_song_cost` | Exact price of one love song before it runs. Read-only. |
-| `create_love_song` | Starts one love song in your account. Uses credits; needs sign-in. |
-| `get_love_song` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "An R&B love song for Sofia, who I met at a concert"
 - "An acoustic love song about her laugh and our Sunday mornings"

@@ -22,15 +22,6 @@ In Claude Code:
 - Each Valentine wallpaper uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Valentine wallpapers show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_valentine_wallpaper_models` | Models for Valentine wallpapers with settings and starting prices. Read-only. |
-| `estimate_valentine_wallpaper_cost` | Exact price of one Valentine wallpaper before it runs. Read-only. |
-| `create_valentine_wallpaper` | Starts one Valentine wallpaper in your account. Uses credits; needs sign-in. |
-| `get_valentine_wallpaper` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Valentine phone wallpaper of floating pink hearts over a sunset sky"
 - "Red roses on dark velvet as a wide desktop background"

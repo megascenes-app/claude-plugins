@@ -22,15 +22,6 @@ In Claude Code:
 - Each baby shower invitation uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The baby shower invitations show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_baby_shower_invitation_models` | Models for baby shower invitations with settings and starting prices. Read-only. |
-| `estimate_baby_shower_invitation_cost` | Exact price of one baby shower invitation before it runs. Read-only. |
-| `create_baby_shower_invitation` | Starts one baby shower invitation in your account. Uses credits; needs sign-in. |
-| `get_baby_shower_invitation` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A soft pastel clouds baby shower invitation for Giulia, Sunday at 3 pm"
 - "A teddy bear baby shower invitation for Giulia & Marco"

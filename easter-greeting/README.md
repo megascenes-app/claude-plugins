@@ -22,15 +22,6 @@ In Claude Code:
 - Each Easter greeting image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Easter greeting images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_easter_greeting_models` | Models for Easter greeting images with settings and starting prices. Read-only. |
-| `estimate_easter_greeting_cost` | Exact price of one Easter greeting image before it runs. Read-only. |
-| `create_easter_greeting` | Starts one Easter greeting image in your account. Uses credits; needs sign-in. |
-| `get_easter_greeting` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Happy Easter image with painted eggs in a basket for my family group chat"
 - "A cute cartoon bunny in a spring meadow with the words Happy Easter 2027"

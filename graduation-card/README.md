@@ -22,15 +22,6 @@ In Claude Code:
 - Each graduation card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The graduation cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_graduation_card_models` | Models for graduation cards with settings and starting prices. Read-only. |
-| `estimate_graduation_card_cost` | Exact price of one graduation card before it runs. Read-only. |
-| `create_graduation_card` | Starts one graduation card in your account. Uses credits; needs sign-in. |
-| `get_graduation_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A black and gold graduation card for Sofia that says Congratulations Graduate, signed Love, Mom and Dad"
 - "A bright and fun graduation card for Leo: You did it! Class of 2027"

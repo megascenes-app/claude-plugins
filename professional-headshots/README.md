@@ -22,16 +22,6 @@ In Claude Code:
 - Each headshot uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The headshots show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_headshot_models` | Models for headshots with settings and starting prices. Read-only. |
-| `estimate_headshot_cost` | Exact price of one headshot before it runs. Read-only. |
-| `create_headshot` | Starts one headshot in your account. Uses credits; needs sign-in. |
-| `get_headshot` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a professional headshot from my latest MegaScenes photo"
 - "Turn my portrait photo into a LinkedIn headshot in a navy suit"

@@ -22,16 +22,6 @@ In Claude Code:
 - Each clip uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - Clips take one to a few minutes: Claude checks on progress, and the clip plays in a viewer in the chat where Claude supports interactive apps (a link in Claude Code).
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_animation_3d_models` | Models for 3D animations with settings and starting prices. Read-only. |
-| `estimate_animation_3d_cost` | Exact price of one 3D animation before it runs. Read-only. |
-| `create_animation_3d` | Starts one 3D animation in your account. Uses credits; needs sign-in. |
-| `get_animation_3d` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A curious fox exploring a snowy forest, 3D animated look, 16:9"
 - "A little dragon learning to fly over a village, vertical clip"

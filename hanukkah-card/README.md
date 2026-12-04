@@ -22,15 +22,6 @@ In Claude Code:
 - Each Hanukkah card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Hanukkah cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_hanukkah_card_models` | Models for Hanukkah cards with settings and starting prices. Read-only. |
-| `estimate_hanukkah_card_cost` | Exact price of one Hanukkah card before it runs. Read-only. |
-| `create_hanukkah_card` | Starts one Hanukkah card in your account. Uses credits; needs sign-in. |
-| `get_hanukkah_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A blue and silver Hanukkah card with a glowing menorah, signed Love, the Cohens"
 - "A gold and white Hanukkah card for Sarah and David: Wishing you eight nights of light"

@@ -22,15 +22,6 @@ In Claude Code:
 - Each fantasy map uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The fantasy maps show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_fantasy_map_models` | Models for fantasy maps with settings and starting prices. Read-only. |
-| `estimate_fantasy_map_cost` | Exact price of one fantasy map before it runs. Read-only. |
-| `create_fantasy_map` | Starts one fantasy map in your account. Uses credits; needs sign-in. |
-| `get_fantasy_map` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Draw a parchment map of an island kingdom called Varn"
 - "Make a fantasy map with three kingdoms and a desert in the south"

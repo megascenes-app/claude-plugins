@@ -22,16 +22,6 @@ In Claude Code:
 - Each Halloween costume photo uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Halloween costume photos show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_halloween_costume_models` | Models for Halloween costume photos with settings and starting prices. Read-only. |
-| `estimate_halloween_costume_cost` | Exact price of one Halloween costume photo before it runs. Read-only. |
-| `create_halloween_costume` | Starts one Halloween costume photo in your account. Uses credits; needs sign-in. |
-| `get_halloween_costume` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a Halloween photo of me as a witch with a pointed hat from my latest MegaScenes selfie"
 - "Put me in a haunted mansion as a vintage vampire"

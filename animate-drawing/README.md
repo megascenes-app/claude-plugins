@@ -22,16 +22,6 @@ In Claude Code:
 - Each clip uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - Clips take one to a few minutes: Claude checks on progress, and the clip plays in a viewer in the chat where Claude supports interactive apps (a link in Claude Code).
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_animated_drawing_models` | Models for animated drawings with settings and starting prices. Read-only. |
-| `estimate_animated_drawing_cost` | Exact price of one animated drawing before it runs. Read-only. |
-| `create_animated_drawing` | Starts one animated drawing in your account. Uses credits; needs sign-in. |
-| `get_animated_drawing` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Animate the dragon drawing in my MegaScenes library so it flaps its wings and flies"
 - "Make the sun in my latest drawing smile and the flowers sway"

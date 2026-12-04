@@ -22,15 +22,6 @@ In Claude Code:
 - Each business card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The business cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_business_card_models` | Models for business cards with settings and starting prices. Read-only. |
-| `estimate_business_card_cost` | Exact price of one business card before it runs. Read-only. |
-| `create_business_card` | Starts one business card in your account. Uses credits; needs sign-in. |
-| `get_business_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a minimal business card for Anna Rossi, interior designer"
 - "Design an elegant black and gold business card for my bakery"

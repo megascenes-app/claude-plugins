@@ -22,15 +22,6 @@ In Claude Code:
 - Each image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_image_models` | Models for images with settings and starting prices. Read-only. |
-| `estimate_image_cost` | Exact price of one image before it runs. Read-only. |
-| `create_image` | Starts one image in your account. Uses credits; needs sign-in. |
-| `get_image` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A cozy reading nook with rain on the window, watercolor"
 - "Four variations of a cyberpunk fox mascot, square"

@@ -22,15 +22,6 @@ In Claude Code:
 - Each graffiti piece uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The graffiti pieces show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_graffiti_models` | Models for graffiti pieces with settings and starting prices. Read-only. |
-| `estimate_graffiti_cost` | Exact price of one graffiti piece before it runs. Read-only. |
-| `create_graffiti` | Starts one graffiti piece in your account. Uses credits; needs sign-in. |
-| `get_graffiti` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make graffiti of the name MAYA in bubble letters"
 - "Paint DREAM BIG in wildstyle on a brick wall"

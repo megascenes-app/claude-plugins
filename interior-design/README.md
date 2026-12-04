@@ -20,16 +20,6 @@ In Claude Code:
 - Each room design uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The room designs show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_interior_design_models` | Models for room designs with settings and starting prices. Read-only. |
-| `estimate_interior_design_cost` | Exact price of one room design before it runs. Read-only. |
-| `create_interior_design` | Starts one room design in your account. Uses credits; needs sign-in. |
-| `get_interior_design` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Redesign my latest MegaScenes room photo in Japandi style"
 - "Design a cozy Scandinavian living room with a reading corner"

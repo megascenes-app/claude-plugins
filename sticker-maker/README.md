@@ -22,15 +22,6 @@ In Claude Code:
 - Each sticker uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The stickers show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_sticker_models` | Models for stickers with settings and starting prices. Read-only. |
-| `estimate_sticker_cost` | Exact price of one sticker before it runs. Read-only. |
-| `create_sticker` | Starts one sticker in your account. Uses credits; needs sign-in. |
-| `get_sticker` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A kawaii avocado doing yoga, sticker"
 - "A retro sticker that says Stay Weird"

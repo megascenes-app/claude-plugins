@@ -22,16 +22,6 @@ In Claude Code:
 - Each dog photo uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The dog photos show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_dog_photoshoot_models` | Models for dog photos with settings and starting prices. Read-only. |
-| `estimate_dog_photoshoot_cost` | Exact price of one dog photo before it runs. Read-only. |
-| `create_dog_photoshoot` | Starts one dog photo in your account. Uses credits; needs sign-in. |
-| `get_dog_photoshoot` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A studio photo of my dog with a pastel backdrop from my latest MegaScenes photo"
 - "My dog in autumn leaves in a park, wearing a red bandana"

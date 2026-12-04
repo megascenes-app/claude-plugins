@@ -22,16 +22,6 @@ In Claude Code:
 - Each image translation uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The image translations show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_image_translation_models` | Models for image translations with settings and starting prices. Read-only. |
-| `estimate_image_translation_cost` | Exact price of one image translation before it runs. Read-only. |
-| `create_image_translation` | Starts one image translation in your account. Uses credits; needs sign-in. |
-| `get_image_translation` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Translate the text in my latest MegaScenes image into Spanish"
 - "Translate my last comic page from my library into English"

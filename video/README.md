@@ -22,15 +22,6 @@ In Claude Code:
 - Each clip uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - Clips take one to a few minutes: Claude checks on progress, and the clip plays in a viewer in the chat where Claude supports interactive apps (a link in Claude Code).
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_video_models` | Models for videos with settings and starting prices. Read-only. |
-| `estimate_video_cost` | Exact price of one video before it runs. Read-only. |
-| `create_video` | Starts one video in your account. Uses credits; needs sign-in. |
-| `get_video` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A 5-second 9:16 shot of a barista pouring latte art, slow motion"
 - "Drone shot over a misty mountain lake at sunrise, 16:9"

@@ -22,16 +22,6 @@ In Claude Code:
 - Each line drawing uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The line drawings show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_line_art_models` | Models for line drawings with settings and starting prices. Read-only. |
-| `estimate_line_art_cost` | Exact price of one line drawing before it runs. Read-only. |
-| `create_line_art` | Starts one line drawing in your account. Uses credits; needs sign-in. |
-| `get_line_art` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Turn my latest MegaScenes photo into clean line art"
 - "Draw a minimal line art rose with leaves"

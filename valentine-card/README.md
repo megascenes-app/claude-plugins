@@ -22,15 +22,6 @@ In Claude Code:
 - Each Valentine card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Valentine cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_valentine_card_models` | Models for Valentine cards with settings and starting prices. Read-only. |
-| `estimate_valentine_card_cost` | Exact price of one Valentine card before it runs. Read-only. |
-| `create_valentine_card` | Starts one Valentine card in your account. Uses credits; needs sign-in. |
-| `get_valentine_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A romantic Valentine card with red roses for Sofia, signed Forever yours, Luca"
 - "A funny cartoon Valentine card that says You are my favorite person"

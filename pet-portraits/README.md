@@ -22,16 +22,6 @@ In Claude Code:
 - Each pet portrait uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The pet portraits show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_pet_portrait_models` | Models for pet portraits with settings and starting prices. Read-only. |
-| `estimate_pet_portrait_cost` | Exact price of one pet portrait before it runs. Read-only. |
-| `create_pet_portrait` | Starts one pet portrait in your account. Uses credits; needs sign-in. |
-| `get_pet_portrait` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Turn my latest MegaScenes photo of my dog into a regal portrait"
 - "Make a watercolor portrait of my cat from my library"

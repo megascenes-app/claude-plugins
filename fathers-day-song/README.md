@@ -22,15 +22,6 @@ In Claude Code:
 - Each Father's Day song uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Father's Day song plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_fathers_day_song_models` | Models for Father's Day songs with settings and starting prices. Read-only. |
-| `estimate_fathers_day_song_cost` | Exact price of one Father's Day song before it runs. Read-only. |
-| `create_fathers_day_song` | Starts one Father's Day song in your account. Uses credits; needs sign-in. |
-| `get_fathers_day_song` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A country song for Dad about our fishing trips and his terrible jokes"
 - "A classic rock song for Papa Joe about fixing the old car together"

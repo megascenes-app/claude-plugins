@@ -22,15 +22,6 @@ In Claude Code:
 - Each pumpkin carving stencil uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The pumpkin carving stencils show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_pumpkin_stencil_models` | Models for pumpkin carving stencils with settings and starting prices. Read-only. |
-| `estimate_pumpkin_stencil_cost` | Exact price of one pumpkin carving stencil before it runs. Read-only. |
-| `create_pumpkin_stencil` | Starts one pumpkin carving stencil in your account. Uses credits; needs sign-in. |
-| `get_pumpkin_stencil` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A pumpkin carving stencil of a grinning jack-o'-lantern face, simple cuts"
 - "A detailed stencil of a haunted house with bats for an experienced carver"

@@ -22,16 +22,6 @@ In Claude Code:
 - Each family portrait uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The family portraits show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_family_portrait_models` | Models for family portraits with settings and starting prices. Read-only. |
-| `estimate_family_portrait_cost` | Exact price of one family portrait before it runs. Read-only. |
-| `create_family_portrait` | Starts one family portrait in your account. Uses credits; needs sign-in. |
-| `get_family_portrait` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the ones to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a family portrait from my latest MegaScenes photos"
 - "Turn our family photos into a classic studio portrait"

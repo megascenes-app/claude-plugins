@@ -22,16 +22,6 @@ In Claude Code:
 - Each wedding photo uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The wedding photos show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_wedding_photoshoot_models` | Models for wedding photos with settings and starting prices. Read-only. |
-| `estimate_wedding_photoshoot_cost` | Exact price of one wedding photo before it runs. Read-only. |
-| `create_wedding_photoshoot` | Starts one wedding photo in your account. Uses credits; needs sign-in. |
-| `get_wedding_photoshoot` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the ones to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a pre-wedding photo of us in a vineyard at golden hour from my latest MegaScenes photo"
 - "Put the two of us on a beach at sunset in a white dress and a navy suit"

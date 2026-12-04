@@ -22,15 +22,6 @@ In Claude Code:
 - Each Christmas card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Christmas cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_christmas_card_models` | Models for Christmas cards with settings and starting prices. Read-only. |
-| `estimate_christmas_card_cost` | Exact price of one Christmas card before it runs. Read-only. |
-| `create_christmas_card` | Starts one Christmas card in your account. Uses credits; needs sign-in. |
-| `get_christmas_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A classic Christmas card with snowy pines that says Merry Christmas from the Rossi family"
 - "A modern minimal Christmas card for my team: Happy Holidays and thank you for this year"

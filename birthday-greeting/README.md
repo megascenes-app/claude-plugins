@@ -22,15 +22,6 @@ In Claude Code:
 - Each birthday greeting image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The birthday greeting images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_birthday_greeting_models` | Models for birthday greeting images with settings and starting prices. Read-only. |
-| `estimate_birthday_greeting_cost` | Exact price of one birthday greeting image before it runs. Read-only. |
-| `create_birthday_greeting` | Starts one birthday greeting image in your account. Uses credits; needs sign-in. |
-| `get_birthday_greeting` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Happy Birthday image with a cake, glowing candles and the words Happy Birthday Anna"
 - "An elegant gold birthday image with a bouquet of roses for my group chat"

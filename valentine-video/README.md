@@ -22,16 +22,6 @@ In Claude Code:
 - Each clip uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - Clips take one to a few minutes: Claude checks on progress, and the clip plays in a viewer in the chat where Claude supports interactive apps (a link in Claude Code).
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_valentine_video_models` | Models for Valentine videos with settings and starting prices. Read-only. |
-| `estimate_valentine_video_cost` | Exact price of one Valentine video before it runs. Read-only. |
-| `create_valentine_video` | Starts one Valentine video in your account. Uses credits; needs sign-in. |
-| `get_valentine_video` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Valentine's video of rose petals falling around a couple at sunset"
 - "A candlelit table for two for Sofia, tall for stories"

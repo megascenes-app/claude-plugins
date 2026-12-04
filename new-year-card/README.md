@@ -22,15 +22,6 @@ In Claude Code:
 - Each New Year card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The New Year cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_new_year_card_models` | Models for New Year cards with settings and starting prices. Read-only. |
-| `estimate_new_year_card_cost` | Exact price of one New Year card before it runs. Read-only. |
-| `create_new_year_card` | Starts one New Year card in your account. Uses credits; needs sign-in. |
-| `get_new_year_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Happy New Year 2027 card with gold fireworks from the Rossi family"
 - "A New Year card for my clients: thank you and best wishes for 2027"

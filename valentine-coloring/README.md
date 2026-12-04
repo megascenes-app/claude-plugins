@@ -22,15 +22,6 @@ In Claude Code:
 - Each Valentine coloring page uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Valentine coloring pages show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_valentine_coloring_page_models` | Models for Valentine coloring pages with settings and starting prices. Read-only. |
-| `estimate_valentine_coloring_page_cost` | Exact price of one Valentine coloring page before it runs. Read-only. |
-| `create_valentine_coloring_page` | Starts one Valentine coloring page in your account. Uses credits; needs sign-in. |
-| `get_valentine_coloring_page` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Valentine coloring page of two bears holding a heart, simple shapes"
 - "A detailed heart mandala coloring page for adults"

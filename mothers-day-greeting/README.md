@@ -22,15 +22,6 @@ In Claude Code:
 - Each Mother's Day greeting image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Mother's Day greeting images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_mothers_day_greeting_models` | Models for Mother's Day greeting images with settings and starting prices. Read-only. |
-| `estimate_mothers_day_greeting_cost` | Exact price of one Mother's Day greeting image before it runs. Read-only. |
-| `create_mothers_day_greeting` | Starts one Mother's Day greeting image in your account. Uses credits; needs sign-in. |
-| `get_mothers_day_greeting` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Happy Mother's Day image with a bouquet of pink peonies and the words Happy Mother's Day Mom"
 - "An elegant gold Mother's Day image with a garden in bloom for my family chat"

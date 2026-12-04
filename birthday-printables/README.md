@@ -22,15 +22,6 @@ In Claude Code:
 - Each birthday printable uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The birthday printables show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_birthday_printable_models` | Models for birthday printables with settings and starting prices. Read-only. |
-| `estimate_birthday_printable_cost` | Exact price of one birthday printable before it runs. Read-only. |
-| `create_birthday_printable` | Starts one birthday printable in your account. Uses credits; needs sign-in. |
-| `get_birthday_printable` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A sheet of 12 cupcake toppers in a jungle safari theme"
 - "Food labels for Popcorn, Lemonade and Cake in pastel rainbow"

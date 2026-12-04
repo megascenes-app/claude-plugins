@@ -22,15 +22,6 @@ In Claude Code:
 - Each Valentine song uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Valentine song plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_valentine_song_models` | Models for Valentine songs with settings and starting prices. Read-only. |
-| `estimate_valentine_song_cost` | Exact price of one Valentine song before it runs. Read-only. |
-| `create_valentine_song` | Starts one Valentine song in your account. Uses credits; needs sign-in. |
-| `get_valentine_song` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Valentine's R&B song for Sofia about our first date in the rain"
 - "A funny pop Valentine song for Luca about his terrible jokes"

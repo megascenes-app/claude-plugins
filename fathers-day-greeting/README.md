@@ -22,15 +22,6 @@ In Claude Code:
 - Each Father's Day greeting image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Father's Day greeting images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_fathers_day_greeting_models` | Models for Father's Day greeting images with settings and starting prices. Read-only. |
-| `estimate_fathers_day_greeting_cost` | Exact price of one Father's Day greeting image before it runs. Read-only. |
-| `create_fathers_day_greeting` | Starts one Father's Day greeting image in your account. Uses credits; needs sign-in. |
-| `get_fathers_day_greeting` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Happy Father's Day image with a lake at sunrise and the words Happy Father's Day Dad"
 - "A bold modern Father's Day image with a backyard barbecue for my family chat"

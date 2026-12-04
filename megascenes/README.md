@@ -22,18 +22,6 @@ In Claude Code:
 - Every run uses credits from your MegaScenes account and is priced before it starts; new accounts can start with a low-cost trial week.
 - Results play or show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `search_models` | Search the catalog by kind and capability. Read-only. |
-| `get_model` | Settings and prices of one model. Read-only. |
-| `estimate_cost` | Exact price before running. Read-only. |
-| `generate_media` | Starts one run in your account. Uses credits; needs sign-in. |
-| `get_generation` | Status and file links. Read-only. |
-| `list_generations` | Your recent runs and their files. Read-only. |
-| `cancel_generation` | Cancels a running job; refunded when nothing was produced. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a 9:16 clip of a neon city in the rain with Kling, tell me the price first"
 - "Create a product shot of a ceramic mug on a marble table, 4:5"

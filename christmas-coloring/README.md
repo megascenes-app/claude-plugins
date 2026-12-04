@@ -22,15 +22,6 @@ In Claude Code:
 - Each Christmas coloring page uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Christmas coloring pages show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_christmas_coloring_page_models` | Models for Christmas coloring pages with settings and starting prices. Read-only. |
-| `estimate_christmas_coloring_page_cost` | Exact price of one Christmas coloring page before it runs. Read-only. |
-| `create_christmas_coloring_page` | Starts one Christmas coloring page in your account. Uses credits; needs sign-in. |
-| `get_christmas_coloring_page` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A Christmas coloring page of a reindeer with a scarf, simple shapes"
 - "A detailed Christmas ornament mandala coloring page for adults"

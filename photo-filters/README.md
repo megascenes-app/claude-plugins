@@ -22,16 +22,6 @@ In Claude Code:
 - Each filtered photo uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The filtered photos show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_filtered_photo_models` | Models for filtered photos with settings and starting prices. Read-only. |
-| `estimate_filtered_photo_cost` | Exact price of one filtered photo before it runs. Read-only. |
-| `create_filtered_photo` | Starts one filtered photo in your account. Uses credits; needs sign-in. |
-| `get_filtered_photo` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Turn my latest MegaScenes photo into a watercolor painting"
 - "Make my last photo look like a pencil sketch"

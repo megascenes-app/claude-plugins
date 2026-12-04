@@ -22,15 +22,6 @@ In Claude Code:
 - Each Santa letter uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Santa letters show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_santa_letter_models` | Models for Santa letters with settings and starting prices. Read-only. |
-| `estimate_santa_letter_cost` | Exact price of one Santa letter before it runs. Read-only. |
-| `create_santa_letter` | Starts one Santa letter in your account. Uses credits; needs sign-in. |
-| `get_santa_letter` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A letter from Santa for Leo, who helped at home and learned to ride a bike this year"
 - "A letter from Santa for Mia, thanking her for being kind to her new friend"

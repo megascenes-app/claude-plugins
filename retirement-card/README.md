@@ -22,15 +22,6 @@ In Claude Code:
 - Each retirement card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The retirement cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_retirement_card_models` | Models for retirement cards with settings and starting prices. Read-only. |
-| `estimate_retirement_card_cost` | Exact price of one retirement card before it runs. Read-only. |
-| `create_retirement_card` | Starts one retirement card in your account. Uses credits; needs sign-in. |
-| `get_retirement_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "An elegant gold retirement card for Maria, 35 years, signed From all of us in Accounting"
 - "A funny cartoon retirement card that says Officially on permanent vacation"

@@ -22,16 +22,6 @@ In Claude Code:
 - Each Christmas family portrait uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Christmas family portraits show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_christmas_family_portrait_models` | Models for Christmas family portraits with settings and starting prices. Read-only. |
-| `estimate_christmas_family_portrait_cost` | Exact price of one Christmas family portrait before it runs. Read-only. |
-| `create_christmas_family_portrait` | Starts one Christmas family portrait in your account. Uses credits; needs sign-in. |
-| `get_christmas_family_portrait` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the ones to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a Christmas family portrait by the tree from my latest MegaScenes photos"
 - "Put our family in matching red sweaters in front of a snowy cabin"

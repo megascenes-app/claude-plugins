@@ -22,15 +22,6 @@ In Claude Code:
 - Each lullaby uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The lullaby plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_lullaby_models` | Models for lullabies with settings and starting prices. Read-only. |
-| `estimate_lullaby_cost` | Exact price of one lullaby before it runs. Read-only. |
-| `create_lullaby` | Starts one lullaby in your account. Uses credits; needs sign-in. |
-| `get_lullaby` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A lullaby for Leo with a music box, about the moon and the stars"
 - "A soft piano lullaby that sings the name Sofia, with a male voice"

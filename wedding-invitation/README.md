@@ -22,15 +22,6 @@ In Claude Code:
 - Each wedding invitation uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The wedding invitations show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_wedding_invitation_models` | Models for wedding invitations with settings and starting prices. Read-only. |
-| `estimate_wedding_invitation_cost` | Exact price of one wedding invitation before it runs. Read-only. |
-| `create_wedding_invitation` | Starts one wedding invitation in your account. Uses credits; needs sign-in. |
-| `get_wedding_invitation` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "An elegant floral wedding invitation for Giulia & Marco, 14 June 2027, Villa Rosa"
 - "A minimal save the date for Sara and Tom, September 2027"

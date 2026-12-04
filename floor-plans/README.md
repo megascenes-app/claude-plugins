@@ -22,16 +22,6 @@ In Claude Code:
 - Each floor plan uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The floor plans show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_floor_plan_models` | Models for floor plans with settings and starting prices. Read-only. |
-| `estimate_floor_plan_cost` | Exact price of one floor plan before it runs. Read-only. |
-| `create_floor_plan` | Starts one floor plan in your account. Uses credits; needs sign-in. |
-| `get_floor_plan` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Draw a floor plan of a two bedroom apartment with an open kitchen"
 - "Make a furnished top view floor plan of a small studio flat"

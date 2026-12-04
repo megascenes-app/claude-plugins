@@ -22,15 +22,6 @@ In Claude Code:
 - Each thumbnail uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The thumbnails show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_thumbnail_models` | Models for thumbnails with settings and starting prices. Read-only. |
-| `estimate_thumbnail_cost` | Exact price of one thumbnail before it runs. Read-only. |
-| `create_thumbnail` | Starts one thumbnail in your account. Uses credits; needs sign-in. |
-| `get_thumbnail` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Thumbnail for 'I tried 30 coffees in 30 days', text: 30 COFFEES"
 - "A shocked chef next to a giant burger, text: TOO BIG?"

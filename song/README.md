@@ -22,15 +22,6 @@ In Claude Code:
 - Each song uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The song plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_song_models` | Models for songs with settings and starting prices. Read-only. |
-| `estimate_song_cost` | Exact price of one song before it runs. Read-only. |
-| `create_song` | Starts one song in your account. Uses credits; needs sign-in. |
-| `get_song` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A happy pop birthday song for Anna"
 - "A country song about a road trip with my dog"

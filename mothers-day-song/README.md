@@ -22,15 +22,6 @@ In Claude Code:
 - Each Mother's Day song uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Mother's Day song plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_mothers_day_song_models` | Models for Mother's Day songs with settings and starting prices. Read-only. |
-| `estimate_mothers_day_song_cost` | Exact price of one Mother's Day song before it runs. Read-only. |
-| `create_mothers_day_song` | Starts one Mother's Day song in your account. Uses credits; needs sign-in. |
-| `get_mothers_day_song` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "An acoustic ballad for Mom about Sunday pancakes and her garden"
 - "A soul song for Mama Rosa about the songs she sang to us"

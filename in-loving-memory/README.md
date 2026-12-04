@@ -22,15 +22,6 @@ In Claude Code:
 - Each memorial card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The memorial cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_memorial_card_models` | Models for memorial cards with settings and starting prices. Read-only. |
-| `estimate_memorial_card_cost` | Exact price of one memorial card before it runs. Read-only. |
-| `create_memorial_card` | Starts one memorial card in your account. Uses credits; needs sign-in. |
-| `get_memorial_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A memorial card in loving memory of Rosa Bianchi, 1941 - 2026, with white lilies"
 - "A funeral program cover with a dove and the words Forever in our hearts"

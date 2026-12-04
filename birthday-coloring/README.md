@@ -22,15 +22,6 @@ In Claude Code:
 - Each birthday coloring page uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The birthday coloring pages show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_birthday_coloring_page_models` | Models for birthday coloring pages with settings and starting prices. Read-only. |
-| `estimate_birthday_coloring_page_cost` | Exact price of one birthday coloring page before it runs. Read-only. |
-| `create_birthday_coloring_page` | Starts one birthday coloring page in your account. Uses credits; needs sign-in. |
-| `get_birthday_coloring_page` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A birthday coloring page of a dinosaur with a party hat, simple shapes"
 - "A detailed birthday cake mandala coloring page for adults"

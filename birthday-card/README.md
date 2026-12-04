@@ -22,15 +22,6 @@ In Claude Code:
 - Each birthday card uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The birthday cards show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_birthday_card_models` | Models for birthday cards with settings and starting prices. Read-only. |
-| `estimate_birthday_card_cost` | Exact price of one birthday card before it runs. Read-only. |
-| `create_birthday_card` | Starts one birthday card in your account. Uses credits; needs sign-in. |
-| `get_birthday_card` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "An elegant gold birthday card for Anna that says Happy Birthday, signed Love, Marco"
 - "A funny cartoon birthday card for my coworker Sam: Another year wiser"

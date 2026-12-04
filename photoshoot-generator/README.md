@@ -22,16 +22,6 @@ In Claude Code:
 - Each photoshoot uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The photoshoots show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_photoshoot_models` | Models for photoshoots with settings and starting prices. Read-only. |
-| `estimate_photoshoot_cost` | Exact price of one photoshoot before it runs. Read-only. |
-| `create_photoshoot` | Starts one photoshoot in your account. Uses credits; needs sign-in. |
-| `get_photoshoot` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a golden hour city photoshoot from my latest MegaScenes photo"
 - "Put me in a studio shoot with a blue backdrop"

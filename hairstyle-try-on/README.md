@@ -22,16 +22,6 @@ In Claude Code:
 - Each hairstyle try-on uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The hairstyle try-ons show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_hairstyle_models` | Models for hairstyle try-ons with settings and starting prices. Read-only. |
-| `estimate_hairstyle_cost` | Exact price of one hairstyle try-on before it runs. Read-only. |
-| `create_hairstyle` | Starts one hairstyle try-on in your account. Uses credits; needs sign-in. |
-| `get_hairstyle` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Try a short bob on my latest MegaScenes selfie"
 - "Show me with copper red hair"

@@ -22,15 +22,6 @@ In Claude Code:
 - Each invitation uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The invitations show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_invitation_models` | Models for invitations with settings and starting prices. Read-only. |
-| `estimate_invitation_cost` | Exact price of one invitation before it runs. Read-only. |
-| `create_invitation` | Starts one invitation in your account. Uses credits; needs sign-in. |
-| `get_invitation` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "An elegant floral wedding invitation for Anna & Luca, June 12, Villa Rosa"
 - "A playful 30th birthday party invitation"

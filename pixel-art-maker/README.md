@@ -22,15 +22,6 @@ In Claude Code:
 - Each pixel art image uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The pixel art images show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_pixel_art_models` | Models for pixel art images with settings and starting prices. Read-only. |
-| `estimate_pixel_art_cost` | Exact price of one pixel art image before it runs. Read-only. |
-| `create_pixel_art` | Starts one pixel art image in your account. Uses credits; needs sign-in. |
-| `get_pixel_art` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A 16-bit knight with a glowing sword"
 - "An isometric cozy cabin at night"

@@ -22,16 +22,6 @@ In Claude Code:
 - Each Valentine photo uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The Valentine photos show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_valentine_photoshoot_models` | Models for Valentine photos with settings and starting prices. Read-only. |
-| `estimate_valentine_photoshoot_cost` | Exact price of one Valentine photo before it runs. Read-only. |
-| `create_valentine_photoshoot` | Starts one Valentine photo in your account. Uses credits; needs sign-in. |
-| `get_valentine_photoshoot` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the ones to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a Valentine's photo of us with red roses and candlelight from my latest MegaScenes photo"
 - "Put me on a rooftop at sunset in a red dress"

@@ -22,15 +22,6 @@ In Claude Code:
 - Each clip uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - Clips take one to a few minutes: Claude checks on progress, and the clip plays in a viewer in the chat where Claude supports interactive apps (a link in Claude Code).
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_birthday_video_models` | Models for birthday videos with settings and starting prices. Read-only. |
-| `estimate_birthday_video_cost` | Exact price of one birthday video before it runs. Read-only. |
-| `create_birthday_video` | Starts one birthday video in your account. Uses credits; needs sign-in. |
-| `get_birthday_video` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A birthday video for Anna with a cake, glowing candles, balloons and confetti"
 - "A neon disco birthday video where a voice says Happy birthday, Sam!"

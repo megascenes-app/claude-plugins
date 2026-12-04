@@ -22,15 +22,6 @@ In Claude Code:
 - Each birthday invitation uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The birthday invitations show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_birthday_invitation_models` | Models for birthday invitations with settings and starting prices. Read-only. |
-| `estimate_birthday_invitation_cost` | Exact price of one birthday invitation before it runs. Read-only. |
-| `create_birthday_invitation` | Starts one birthday invitation in your account. Uses credits; needs sign-in. |
-| `get_birthday_invitation` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "A space mission birthday party invitation, Saturday at 4 pm"
 - "An elegant black and gold invitation for a surprise birthday party"

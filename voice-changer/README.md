@@ -22,16 +22,6 @@ In Claude Code:
 - Each voice change uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The new recording plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_voice_change_models` | Models for voice changes with settings and starting prices. Read-only. |
-| `estimate_voice_change_cost` | Exact price of one voice change before it runs. Read-only. |
-| `create_voice_change` | Starts one voice change in your account. Uses credits; needs sign-in. |
-| `get_voice_change` | Status and file links. Read-only. |
-| `list_my_media` | Your recordings and tracks, uploads and files made here, with their length, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Change the voice of my latest MegaScenes recording to a deep narrator"
 - "Which voices can I use for my voice note?"

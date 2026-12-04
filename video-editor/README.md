@@ -22,16 +22,6 @@ In Claude Code:
 - Each edit uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - Edits take one to a few minutes: Claude checks on progress, and the video plays in a viewer in the chat where Claude supports interactive apps (a link in Claude Code).
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_video_edit_models` | Models for video edits (restyle, reframe, extend, lip sync) with settings and starting prices. Read-only. |
-| `estimate_video_edit_cost` | Exact price of one edit for a video of a given length, before it runs. Read-only. |
-| `create_video_edit` | Starts one edit in your account. Uses credits; needs sign-in. |
-| `get_video_edit` | Status and file links. Read-only. |
-| `list_my_media` | Your uploaded and delivered videos, audio and images, with each video's length, to pick the one to edit. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Turn my latest video into a hand-drawn watercolor animation"
 - "Reframe the beach clip to 9:16 for reels"

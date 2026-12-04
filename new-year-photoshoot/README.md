@@ -22,16 +22,6 @@ In Claude Code:
 - Each New Year photo uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The New Year photos show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_new_year_photoshoot_models` | Models for New Year photos with settings and starting prices. Read-only. |
-| `estimate_new_year_photoshoot_cost` | Exact price of one New Year photo before it runs. Read-only. |
-| `create_new_year_photoshoot` | Starts one New Year photo in your account. Uses credits; needs sign-in. |
-| `get_new_year_photoshoot` | Status and file links. Read-only. |
-| `list_my_images` | Your uploads and images made here, to pick the one to start from. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Make a New Year's Eve photo of me with fireworks from my latest MegaScenes selfie"
 - "Put me in a sequin dress with gold confetti and 2027 balloons"

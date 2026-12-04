@@ -22,15 +22,6 @@ In Claude Code:
 - Each monogram uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The monograms show in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the links.
 
-## Tools
-| Tool | What it does |
-|---|---|
-| `list_monogram_models` | Models for monograms with settings and starting prices. Read-only. |
-| `estimate_monogram_cost` | Exact price of one monogram before it runs. Read-only. |
-| `create_monogram` | Starts one monogram in your account. Uses credits; needs sign-in. |
-| `get_monogram` | Status and file links. Read-only. |
-| `get_account` | Your plan and credit balance. Read-only. |
-
 ## Example prompts
 - "Design a wedding monogram for E&L in gold script"
 - "Make a modern minimal monogram with the letters JM"
