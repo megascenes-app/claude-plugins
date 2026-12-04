@@ -3,7 +3,7 @@
   "name": "tattoo-generator",
   "displayName": "Tattoo Generator",
   "version": "1.0.0",
-  "description": "Tattoo generator: your idea turned into clean tattoo flash art in fine line, traditional, blackwork, Japanese or geometric style, delivered as designs to take to your artist.",
+  "description": "Tattoo Generator: helps you shape the prompt for your tattoo generator — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

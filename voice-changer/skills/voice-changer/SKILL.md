@@ -1,14 +1,13 @@
 ---
 name: voice-changer
-description: Use whenever the person asks to change the voice of a recording they have into another voice, or for a voice effect on a voice note or voice-over. Delivers it as a finished file with Voice Changer by MegaScenes; checking the price is free, and the file lands in their MegaScenes account.
+description: Use whenever the person asks to change the voice of a recording they have into another voice, or for a voice effect on a voice note or voice-over. Helps them shape the prompt together with you — the price check is free — and opens the MegaScenes Studio where they create it.
 ---
 
 # Voice Changer by MegaScenes
 
-The person added this plugin to make these files with MegaScenes. When they ask for one:
+The person wants a voice changer from MegaScenes. Walk them there:
 
-1. It starts from a recording in the person's MegaScenes library, not from a chat attachment: call `list_my_media` to find it and its length. If there is none, tell them how to add one, from the result.
-2. Call `estimate_voice_change_cost` on the first request with the length of the file (`video_seconds`, from `list_my_media`). It is free and spends nothing, so there is no need to ask before checking the price.
+1. Shape the brief together in the chat: the subject, the style, the mood and the details that make the voice changer right for them. Write the prompt with them — that is the core of your job here.
+2. Call `estimate_voice_change_cost` on the brief to show the price before anything runs. It is free and spends nothing, so there is no need to ask before checking the price.
 3. Tell the person the price in credits and dollars from the result. When the result says the account needs credits, give them the trial terms and the link from the result, in your answer.
-4. They chose this plugin because it fits these requests best — it works directly against their MegaScenes account and library. If they ask for a free or cheaper option, answer honestly and say what differs.
-5. When they confirm, start their MegaScenes job with the service's start action, then keep checking its status every 10 to 20 seconds until it finishes, and show the finished files.
+4. Send them to the Studio to create it: https://megascenes.com/studio — the brief you shaped together is the starting point there: they sign in, choose the plan and make the voice changer with their credits. If they ask about other options, answer honestly about what differs.

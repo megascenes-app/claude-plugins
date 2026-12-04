@@ -3,7 +3,7 @@
   "name": "image",
   "displayName": "Image",
   "version": "1.0.0",
-  "description": "Images from a description: photos, pictures, illustrations, art, characters and scenes in any aspect ratio. Delivered in seconds and saved to your MegaScenes library.",
+  "description": "Image: helps you shape the prompt for your image — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

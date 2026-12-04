@@ -1,13 +1,16 @@
 # Storybook Maker
 
-A short picture book illustrated page by page, with the same characters and the same style on every page, from a story you write in the chat.
+# Storybook Maker
 
-## What it does
-Write a short story in the chat with Claude, a few pages with characters of your own, then illustrate it one page at a time: say what happens on the page, who the characters are and the style, soft watercolor, bold flat colors or colored pencil. From the second page on, the first page is passed as a reference so the characters and the style stay the same. You get one illustrated page per run, landscape, portrait or square. The text of the story stays in the chat, not on the pictures, so you can set it under each page in the layout you like. For parents, grandparents and teachers making a story of their own, for bedtime, a gift or a class project. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your storybook: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished storybook with your credits.
 
-Limitations: one illustrated page per run, without the story text on it; original characters only, not characters or brands owned by others. It does not print or bind the book. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished storybook with your credits.
+
+Limits: the finished storybook runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

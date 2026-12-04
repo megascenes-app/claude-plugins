@@ -3,7 +3,7 @@
   "name": "trading-cards",
   "displayName": "Trading Cards",
   "version": "1.0.0",
-  "description": "Trading cards: design a custom trading card with your card name, stats and artwork, from a description or a photo in your MegaScenes library. Creatures, heroes, pets and game cards.",
+  "description": "Trading Cards: helps you shape the prompt for your trading cards — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

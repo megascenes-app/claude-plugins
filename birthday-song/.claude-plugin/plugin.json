@@ -3,7 +3,7 @@
   "name": "birthday-song",
   "displayName": "Birthday Song Maker",
   "version": "1.0.0",
-  "description": "An original birthday song with vocals that sings the name of the person you celebrate, with your memories and inside jokes, in the style you choose.",
+  "description": "Birthday Song Maker: helps you shape the prompt for your birthday song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

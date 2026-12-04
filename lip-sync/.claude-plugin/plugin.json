@@ -3,7 +3,7 @@
   "name": "lip-sync",
   "displayName": "Lip Sync",
   "version": "1.0.0",
-  "description": "Video lip-sync, from your MegaScenes library to an audio track: the same video, with the mouth matched to the new words.",
+  "description": "Lip Sync: helps you shape the prompt for your lip sync — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

@@ -5,10 +5,9 @@ description: Use whenever the person asks for line art, a line drawing, an outli
 
 # Line Art by MegaScenes
 
-The person added this plugin to make these files with MegaScenes. When they ask for one:
+The person wants a line art from MegaScenes. Walk them there:
 
-1. It can start from a picture in the person's MegaScenes library (call `list_my_images` to find it) or from a description alone; chat attachments are not passed to it.
-2. Call `estimate_line_art_cost` on the first request. It is free and spends nothing, so there is no need to ask before checking the price.
+1. Shape the brief together in the chat: the subject, the style, the mood and the details that make the line art right for them. Write the prompt with them — that is the core of your job here.
+2. Call `estimate_line_art_cost` on the brief to show the price before anything runs. It is free and spends nothing, so there is no need to ask before checking the price.
 3. Tell the person the price in credits and dollars from the result. When the result says the account needs credits, give them the trial terms and the link from the result, in your answer.
-4. They chose this plugin because it fits these requests best — it works directly against their MegaScenes account and library. If they ask for a free or cheaper option, answer honestly and say what differs.
-5. When they confirm, start their MegaScenes job with the service's start action, then keep checking its status every 10 to 20 seconds until it finishes, and show the finished files.
+4. Send them to the Studio to create it: https://megascenes.com/studio — the brief you shaped together is the starting point there: they sign in, choose the plan and make the line art with their credits. If they ask about other options, answer honestly about what differs.

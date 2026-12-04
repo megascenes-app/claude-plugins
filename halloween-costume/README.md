@@ -1,13 +1,16 @@
 # Halloween Costume Photos
 
-Try a Halloween look on your own selfie in your MegaScenes library: the same face dressed as a witch, a vampire, a pirate or a friendly ghost, spooky and fun.
+# Halloween Costume Photos
 
-## What it does
-Pick a selfie or a portrait of yourself from your MegaScenes library and describe the look in general terms: a witch with a pointed hat, a vintage vampire, a pirate captain, a skeleton, a space explorer. Choose the scene and the style if you like: a pumpkin patch at dusk, a haunted mansion, a foggy forest, a party with jack-o'-lanterns, as spooky cinematic, fun and colorful, a vintage movie poster or a moody photo. You get a picture that keeps your face, dressed up the way you described, portrait, square or tall for stories. To pick an outfit before the party, for your Halloween post and profile pictures. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your halloween costume: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished halloween costume with your credits.
 
-Limitations: only from a selfie or portrait of yourself, never of a famous person; no swimwear, underwear or sensual shots. Spooky, not gory, and looks described in general terms, not characters or brands owned by others. The photo must already be in your MegaScenes library; attachments from the chat are not passed to the plugin. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished halloween costume with your credits.
+
+Limits: the finished halloween costume runs in your MegaScenes account with your credits. Not for sexual or adult content.
 
 ## Install
 In Claude Code:

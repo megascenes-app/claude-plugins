@@ -3,7 +3,7 @@
   "name": "image-translator",
   "displayName": "Image Translator",
   "version": "1.0.0",
-  "description": "Image translator: translate the text inside an image from your MegaScenes library and get the same image back with the translation in place, for comics, menus, signs, posters and slides.",
+  "description": "Image Translator: helps you shape the prompt for your image translator — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

@@ -1,13 +1,16 @@
 # Easter Coloring Pages
 
-Printable Easter coloring pages with clean black outlines on white: bunnies, painted eggs, chicks, spring flowers and baskets, simple or detailed.
+# Easter Coloring Pages
 
-## What it does
-Name an Easter subject and how detailed it should be: a bunny with a basket of eggs, an egg mandala, chicks in a spring meadow, a lamb among daisies, in simple bold shapes, medium detail or intricate patterns. You get a coloring page with clean black outlines on white. For parents, teachers and anyone who loves to color, for a class activity, an Easter morning or a quiet afternoon. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your easter coloring: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished easter coloring with your credits.
 
-Limitations: new pages from a description, without text on the page; it does not turn a photo into a coloring page. Designs are original, not characters or brands owned by others. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished easter coloring with your credits.
+
+Limits: the finished easter coloring runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

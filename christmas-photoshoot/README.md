@@ -1,13 +1,16 @@
 # Christmas Photoshoot
 
-Christmas photos of yourself from your own photo in your MegaScenes library: the same face by the tree, in the snow or in a cozy sweater.
+# Christmas Photoshoot
 
-## What it does
-Pick a selfie or a portrait of yourself from your MegaScenes library and choose the Christmas scene: by a glowing tree, in a snowy street, in a red sweater by the fireplace, in a winter market. You get a picture that keeps your face, in the scene and outfit you chose. For holiday cards, profile pictures and Christmas posts. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your christmas photoshoot: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished christmas photoshoot with your credits.
 
-Limitations: only from your own photo or one of someone who agreed to it, never of a famous person. The photo must already be in your MegaScenes library; attachments from the chat are not passed to the plugin. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished christmas photoshoot with your credits.
+
+Limits: the finished christmas photoshoot runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

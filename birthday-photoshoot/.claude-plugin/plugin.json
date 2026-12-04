@@ -3,7 +3,7 @@
   "name": "birthday-photoshoot",
   "displayName": "Birthday Photoshoot",
   "version": "1.0.0",
-  "description": "Birthday photos of yourself from your own photo in your MegaScenes library: the same face with balloons, a cake and candles or a glam party backdrop.",
+  "description": "Birthday Photoshoot: helps you shape the prompt for your birthday photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

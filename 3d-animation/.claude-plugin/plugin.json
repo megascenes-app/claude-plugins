@@ -3,7 +3,7 @@
   "name": "3d-animation",
   "displayName": "3D Animation",
   "version": "1.0.0",
-  "description": "3D animation: a short clip in the look of a 3D animated film, from a description or a picture in your MegaScenes library, with stylized characters, soft lighting and a cinematic camera.",
+  "description": "3D Animation: helps you shape the prompt for your 3d animation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

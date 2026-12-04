@@ -3,7 +3,7 @@
   "name": "voice-changer",
   "displayName": "Voice Changer",
   "version": "1.0.0",
-  "description": "Voice changer: change the voice of a recording from your MegaScenes library to one of the ready-made voices, keeping its words, timing and emotion. It never copies a real person's voice.",
+  "description": "Voice Changer: helps you shape the prompt for your voice changer — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

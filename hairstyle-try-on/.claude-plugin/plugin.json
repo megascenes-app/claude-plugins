@@ -3,7 +3,7 @@
   "name": "hairstyle-try-on",
   "displayName": "Hairstyle Try On",
   "version": "1.0.0",
-  "description": "Hairstyle try on: see a new haircut or hair color on your own photo from your MegaScenes library before the salon, with the same face: a bob, bangs, a buzz cut, waves or a new shade.",
+  "description": "Hairstyle Try On: helps you shape the prompt for your hairstyle try on — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

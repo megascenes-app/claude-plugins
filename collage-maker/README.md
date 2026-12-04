@@ -1,13 +1,16 @@
 # Collage Maker
 
-Collage maker: arrange 2 to 14 photos from your MegaScenes library into one collage in the layout and style you describe, for birthdays, trips, mood boards and social posts.
+# Collage Maker
 
-## What it does
-Pick 2 to 14 photos from your MegaScenes library and describe the layout and style. Claude tells you the price and makes one composition.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your collage maker: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished collage maker with your credits.
 
-The model redraws the photos into one image, so details can differ from the originals.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished collage maker with your credits.
+
+Limits: the finished collage maker runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

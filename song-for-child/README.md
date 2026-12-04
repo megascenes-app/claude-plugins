@@ -1,13 +1,16 @@
 # Song for Your Child
 
-An original song with vocals for your son or daughter, with their name and the things they love, upbeat to dance to or gentle to sing together.
+# Song for Your Child
 
-## What it does
-Give the name to sing, the things they love, such as dinosaurs, painting, swimming or the family dog, and the style: happy pop, a sing-along, rock, acoustic, reggae, with a female or male lead or a duet. You get an original song with vocals as an audio file, with lyrics written from your details or the lyrics you give. The voice sings the name you give, clearly in the chorus. Give only the first name and the things you want sung: no address or other personal details are needed. For parents and grandparents, for a birthday, a car trip, a new brother or sister, or just to sing together. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your song for child: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished song for child with your credits.
 
-Limitations: original songs; it does not imitate a real singer's voice or copy an existing song or artist, and the words never use characters or brands owned by others. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished song for child with your credits.
+
+Limits: the finished song for child runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

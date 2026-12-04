@@ -1,13 +1,16 @@
 # Channel Banners
 
-Channel banners: design a YouTube channel banner with your channel name and tagline at 2560 x 1440, the text kept in the safe area that shows on phones, desktops and TVs.
+# Channel Banners
 
-## What it does
-Give the channel name, the tagline and the theme. Claude tells you the price and designs the banner in the full channel art size.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your channel banners: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished channel banners with your credits.
 
-The lettering is drawn by the model, so check it in the result.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished channel banners with your credits.
+
+Limits: the finished channel banners runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

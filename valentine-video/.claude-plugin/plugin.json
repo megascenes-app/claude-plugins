@@ -3,7 +3,7 @@
   "name": "valentine-video",
   "displayName": "Valentine Video Maker",
   "version": "1.0.0",
-  "description": "A short Valentine's Day video to dedicate to the person you love: a romantic scene from your description, or a photo of the two of you from your MegaScenes library brought to life.",
+  "description": "Valentine Video Maker: helps you shape the prompt for your valentine video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

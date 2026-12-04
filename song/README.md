@@ -1,13 +1,16 @@
 # Song
 
-Song maker: an original song with vocals, delivered from a theme or your own lyrics in the genre and mood you choose.
+# Song
 
-## What it does
-Give the theme or paste your lyrics, pick a genre, mood and voice. Claude tells you the price and creates the song in your account.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your song: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished song with your credits.
 
-Original songs only; do not ask to imitate a real artist's voice.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished song with your credits.
+
+Limits: the finished song runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

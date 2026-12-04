@@ -1,13 +1,16 @@
 # Graduation Song Maker
 
-An original graduation song with vocals for the graduate: their name, their school or degree and the memories of these years.
+# Graduation Song Maker
 
-## What it does
-Give the name to sing, the school or degree, a few memories of these years and the style: uplifting pop, acoustic, a rock anthem or hip hop, with a female or male lead, a duet or a choir. You get an original graduation song with vocals as an audio file, with lyrics written from your details or the lyrics you give. The voice sings the name you give. Give only the name and the details you want sung: no address or contact details are needed. For the graduation party, a slideshow, a video or a gift for the graduate. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your graduation song: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished graduation song with your credits.
 
-Limitations: original songs; it does not imitate a real singer's voice or copy an existing song or artist. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished graduation song with your credits.
+
+Limits: the finished graduation song runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

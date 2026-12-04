@@ -3,7 +3,7 @@
   "name": "santa-video",
   "displayName": "Christmas Video from Santa",
   "version": "1.0.0",
-  "description": "A short video of Santa saying a message you write, with a first name, for parents preparing a Christmas surprise.",
+  "description": "Christmas Video from Santa: helps you shape the prompt for your santa video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

@@ -1,13 +1,16 @@
 # Business Card Maker
 
-Business card maker: design the front of a business card with your name, job title and contact details spelled out, in the look you want, ready to print or share.
+# Business Card Maker
 
-## What it does
-Give your name, job title, company and contact details and the look you want. Claude tells you the price and designs the front of the card with every word spelled as you wrote it.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your business card maker: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished business card maker with your credits.
 
-The front of the card as an image file; the lettering is drawn by the model, so check it in the result.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished business card maker with your credits.
+
+Limits: the finished business card maker runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

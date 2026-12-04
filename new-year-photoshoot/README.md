@@ -1,13 +1,16 @@
 # New Year Photoshoot
 
-New Year's Eve photos of yourself from your own selfie in your MegaScenes library: the same face with fireworks behind you, gold confetti, sparklers or a glam party backdrop.
+# New Year Photoshoot
 
-## What it does
-Pick a selfie or a portrait of yourself from your MegaScenes library and choose the scene: fireworks over the city at midnight, gold confetti falling, holding sparklers, a glam black and gold backdrop, with gold number balloons for the new year if you like, in a sequin dress, a velvet blazer or a party hat, as a glam studio shot, a candid party photo, an editorial portrait or vintage film. You get a picture that keeps your face, in the scene, outfit and style you chose, portrait, square or tall for stories. For your New Year post, profile pictures and party invitations. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your new year photoshoot: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished new year photoshoot with your credits.
 
-Limitations: only from a selfie or portrait of yourself, never of a famous person; no swimwear, underwear or sensual shots. The year on the balloons is passed to the model as written, so check the lettering in the result. The photo must already be in your MegaScenes library; attachments from the chat are not passed to the plugin. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished new year photoshoot with your credits.
+
+Limits: the finished new year photoshoot runs in your MegaScenes account with your credits. Not for sexual or adult content.
 
 ## Install
 In Claude Code:

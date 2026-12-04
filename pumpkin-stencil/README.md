@@ -1,13 +1,16 @@
 # Pumpkin Carving Stencils
 
-Pumpkin carving stencils to print and trace onto your pumpkin: a spooky face, a black cat, a bat or a haunted house, in solid black shapes on white.
+# Pumpkin Carving Stencils
 
-## What it does
-Name what you want to carve and how detailed it should be: a grinning jack-o'-lantern face, a black cat on a moon, a haunted house with bats, an owl on a branch, with simple bold cuts, medium detail or intricate cuts for experienced carvers. You get a stencil with solid black areas to cut out on white, connected shapes with no floating pieces, centered in a pumpkin outline. For families, teachers and anyone carving pumpkins at home or for a Halloween party. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your pumpkin stencil: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished pumpkin stencil with your credits.
 
-Limitations: a stencil as an image file, without text; it does not turn a photo into a stencil. Designs are spooky and fun, never gory, and original, not characters or brands owned by others. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished pumpkin stencil with your credits.
+
+Limits: the finished pumpkin stencil runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

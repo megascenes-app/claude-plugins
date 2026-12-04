@@ -1,13 +1,16 @@
 # Birthday Video Maker
 
-A short birthday video with music and sound: a festive scene in the party theme you pick, with an optional line spoken or sung in it.
+# Birthday Video Maker
 
-## What it does
-Say who the video is for, pick the scene and, if you like, add a short line to be spoken or sung: a cake with glowing candles and falling confetti, a garden party at sunset, a disco with neon lights, an underwater adventure. You get a short festive clip with music and party sounds, wide for screens or tall for phones and stories. Give only a first name and the words to say: no address or other personal details are needed. For birthday messages, group chats, stories and the screen at the party. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your birthday video: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished birthday video with your credits.
 
-Limitations: a short clip of a few seconds, made from your description, not from your photos. The sound is made with the video and a spoken line of about 15 words follows your words as closely as the model can, so watch it before sharing. Party themes are original, not characters or brands owned by others. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished birthday video with your credits.
+
+Limits: the finished birthday video runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

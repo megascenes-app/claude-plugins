@@ -1,13 +1,16 @@
 # In Loving Memory
 
-Memorial cards, funeral program covers and remembrance signs in loving memory of someone, with their name, the dates and the words you choose.
+# In Loving Memory
 
-## What it does
-Give the name, the dates and the words you want, a verse, a quote or a short message, religious or not, and choose the item and the imagery: a memorial card, a funeral program cover, a remembrance sign or a thank-you card, with white lilies, a dove, a candle, a sunset over the sea or an olive tree. You get a calm, respectful design with your words set in it, portrait, square or wide. The words are yours to choose. Give only what you want on the design: no other personal details are needed. For families and friends preparing a funeral, a memorial service or a remembrance. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your in loving memory: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished in loving memory with your credits.
 
-Limitations: text and gentle imagery only, with no photo or portrait of the person. Your text is passed to the model as written, so check the lettering in the result. It does not print, mail or publish the design. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished in loving memory with your credits.
+
+Limits: the finished in loving memory runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

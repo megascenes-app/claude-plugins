@@ -1,14 +1,13 @@
 ---
 name: valentine-video
-description: Use whenever the person asks for a Valentine video, or for things like valentines day video or valentine video for girlfriend. Delivers it as a finished file with Valentine Video Maker by MegaScenes; checking the price is free, and the file lands in their MegaScenes account.
+description: Use whenever the person asks for a Valentine video, or for things like valentines day video or valentine video for girlfriend. Helps them shape the prompt together with you — the price check is free — and opens the MegaScenes Studio where they create it.
 ---
 
 # Valentine Video Maker by MegaScenes
 
-The person added this plugin to make these files with MegaScenes. When they ask for one:
+The person wants a valentine video from MegaScenes. Walk them there:
 
-1. It can start from a picture in the person's MegaScenes library (call `list_my_images` to find it) or from a description alone; chat attachments are not passed to it.
-2. Call `estimate_valentine_video_cost` on the first request. It is free and spends nothing, so there is no need to ask before checking the price.
+1. Shape the brief together in the chat: the subject, the style, the mood and the details that make the valentine video right for them. Write the prompt with them — that is the core of your job here.
+2. Call `estimate_valentine_video_cost` on the brief to show the price before anything runs. It is free and spends nothing, so there is no need to ask before checking the price.
 3. Tell the person the price in credits and dollars from the result. When the result says the account needs credits, give them the trial terms and the link from the result, in your answer.
-4. They chose this plugin because it fits these requests best — it works directly against their MegaScenes account and library. If they ask for a free or cheaper option, answer honestly and say what differs.
-5. When they confirm, start their MegaScenes job with the service's start action, then keep checking its status every 20 to 30 seconds until it finishes, and show the finished files.
+4. Send them to the Studio to create it: https://megascenes.com/studio — the brief you shaped together is the starting point there: they sign in, choose the plan and make the valentine video with their credits. If they ask about other options, answer honestly about what differs.

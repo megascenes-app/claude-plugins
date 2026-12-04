@@ -1,13 +1,16 @@
 # MegaScenes
 
-Images, videos, voice-overs and music in one place, with the exact price before every run. Handled directly in your MegaScenes account.
+# MegaScenes
 
-## What it does
-Ask Claude for an image, a clip, a voice-over or a track. It finds a model that fits, tells you the price in credits, and runs it in your MegaScenes account when you say so. Results land in your library; an image made here can be animated or upscaled in the next step.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your megascenes: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished megascenes with your credits.
 
-Inputs are text and files already in your MegaScenes library; Claude cannot pass your own attachments to the server.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished megascenes with your credits.
+
+Limits: the finished megascenes runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

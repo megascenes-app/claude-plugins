@@ -3,7 +3,7 @@
   "name": "song",
   "displayName": "Song",
   "version": "1.0.0",
-  "description": "Song maker: an original song with vocals, delivered from a theme or your own lyrics in the genre and mood you choose.",
+  "description": "Song: helps you shape the prompt for your song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

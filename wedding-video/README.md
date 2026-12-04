@@ -1,13 +1,16 @@
 # Wedding Video Maker
 
-A short wedding video for an announcement, a save the date or a keepsake: a romantic scene from your description, or a photo of the two of you from your MegaScenes library brought to life.
+# Wedding Video Maker
 
-## What it does
-Describe the scene and what the video is for: the couple walking through a vineyard at sunset, rings on a table with candles, petals falling over a garden arch, for an announcement, a save the date, a keepsake or a thank you. Or pick a photo of the two of you from your MegaScenes library and bring it to life. You get a short clip, wide, tall for reels and stories, or square. For engagement news, save the dates, wedding websites and anniversaries. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your wedding video: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished wedding video with your credits.
 
-Limitations: a short clip of a few seconds, silent unless you ask for sound and the model offers it. A photo is optional; if you use one, only the couple from your own photos, with the consent of both, never a famous person. The photo must already be in your MegaScenes library; attachments from the chat are not passed to the plugin. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished wedding video with your credits.
+
+Limits: the finished wedding video runs in your MegaScenes account with your credits. Not for sexual or adult content.
 
 ## Install
 In Claude Code:

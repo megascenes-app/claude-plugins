@@ -1,13 +1,16 @@
 # Valentine Card Maker
 
-Valentine's Day cards with their name, your message and your signature in the design, in the look you choose.
+# Valentine Card Maker
 
-## What it does
-Give who the card is for, the main line, a short message and how you sign it, and pick the look: romantic red roses, pink watercolor hearts, minimal line art, vintage, a funny cartoon. You get a Valentine's Day card with your words set in the design, portrait, square or wide, ready to print, post or send. Give only the words you want printed on the card: no addresses or contact details are needed. For your partner, a secret crush and the friends you love, on February 14th. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your valentine card: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished valentine card with your credits.
 
-Limitations: designs as image files; your text is passed to the model as written, so check the lettering in the result. It does not mail the cards. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished valentine card with your credits.
+
+Limits: the finished valentine card runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

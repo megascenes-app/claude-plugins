@@ -1,13 +1,16 @@
 # Audio Translator
 
-Audio translator: translate a recording from your MegaScenes library into another language, spoken in the voices of the original speakers. Podcasts, voice-overs, lessons, up to 8 minutes.
+# Audio Translator
 
-## What it does
-Pick a recording from your MegaScenes library and choose the language. Claude tells you the price, which follows the length of the recording, and returns it dubbed in the voices of the original speakers.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your audio translator: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished audio translator with your credits.
 
-Only your own recordings or ones whose speakers agreed, never a famous person's voice.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished audio translator with your credits.
+
+Limits: the finished audio translator runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

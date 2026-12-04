@@ -1,13 +1,16 @@
 # Photo Editor
 
-Photo editor: edit a photo or image from your MegaScenes library by describing the change. Swap the background, remove or add objects, change colors or style, retouch, or combine images.
+# Photo Editor
 
-## What it does
-Pick a photo from your MegaScenes library (upload it in the Studio, or make one with the Image plugin) and say what to change. Claude tells you the price and makes the edited image; ask for another change in the same chat.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your photo editor: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished photo editor with your credits.
 
-Starts from an image in your MegaScenes library: files attached in the chat are not passed to the plugin.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished photo editor with your credits.
+
+Limits: the finished photo editor runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

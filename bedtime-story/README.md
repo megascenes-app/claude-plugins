@@ -1,13 +1,16 @@
 # Bedtime Story Maker
 
-A bedtime story recorded in a calm, warm voice, to play at night: a story you write together with Claude or one of your own.
+# Bedtime Story Maker
 
-## What it does
-Write a gentle story with Claude, a few minutes long, with your little one's name and favorite things in it, or paste a story you wrote. Pick a calm voice. You get the story read aloud as an audio file, up to about 6 minutes, to play at bedtime. For parents, grandparents and teachers, for bedtime, car trips and quiet time. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your bedtime story: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished bedtime story with your credits.
 
-Limitations: a reading of the text you give, up to 5,000 characters, about 6 minutes; original stories only, not characters or brands owned by others. Music and sound effects are not added. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished bedtime story with your credits.
+
+Limits: the finished bedtime story runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

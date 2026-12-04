@@ -1,13 +1,16 @@
 # Hanukkah Greeting Images
 
-Happy Hanukkah images with your own greeting written in the picture and the lights of the menorah drawn with care, ready to send in chats and share on social media.
+# Hanukkah Greeting Images
 
-## What it does
-Write the greeting you want to share, such as Happy Hanukkah or a line of your own, and pick the scene and the look: a glowing menorah by a window at night, dreidels and gelt, candles in blue and silver, as elegant blue and silver, a warm photo, watercolor, gold and white or minimal. You get a festive image with your words in it and the traditional symbols drawn respectfully, square, tall for stories and status, or wide. For group chats, status updates, stories and Hanukkah posts. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your hanukkah greeting: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished hanukkah greeting with your credits.
 
-Limitations: one image per run; your text is passed to the model as written, so check the lettering in the result. It does not post or send the image for you. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished hanukkah greeting with your credits.
+
+Limits: the finished hanukkah greeting runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

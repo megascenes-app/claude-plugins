@@ -1,13 +1,16 @@
 # Beat
 
-Beat maker: instrumental hip hop, trap, lo-fi, drill, afrobeats and house beats delivered at the tempo and mood you choose.
+# Beat
 
-## What it does
-Pick the genre, tempo and mood, and the instruments. Claude tells you the price and creates the beat.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your beat: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished beat with your credits.
 
-Instrumentals only.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished beat with your credits.
+
+Limits: the finished beat runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

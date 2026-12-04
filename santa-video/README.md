@@ -1,13 +1,16 @@
 # Christmas Video from Santa
 
-A short video of Santa saying a message you write, with a first name, for parents preparing a Christmas surprise.
+# Christmas Video from Santa
 
-## What it does
-Write what Santa should say and the first name to use: a thank you for a good year, a wish for the holidays, a hint about a surprise. You get a short video of a classic Santa in his workshop saying your message, ready to show on Christmas morning. Give only the first name and the words Santa should say: no address, age or other personal details are needed. For parents and families preparing a Christmas surprise. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your santa video: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished santa video with your credits.
 
-Limitations: a short clip of a few seconds; Santa is a classic, generic figure, not a real person or a character owned by a brand. Speech follows your words as closely as the model can. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished santa video with your credits.
+
+Limits: the finished santa video runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

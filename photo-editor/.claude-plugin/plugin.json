@@ -3,7 +3,7 @@
   "name": "photo-editor",
   "displayName": "Photo Editor",
   "version": "1.0.0",
-  "description": "Photo editor: edit a photo or image from your MegaScenes library by describing the change. Swap the background, remove or add objects, change colors or style, retouch, or combine images.",
+  "description": "Photo Editor: helps you shape the prompt for your photo editor — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

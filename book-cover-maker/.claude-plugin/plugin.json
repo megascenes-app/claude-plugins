@@ -3,7 +3,7 @@
   "name": "book-cover-maker",
   "displayName": "Book Cover Maker",
   "version": "1.0.0",
-  "description": "Book cover maker: covers for novels, ebooks and self-published KDP books, delivered with your title and author name spelled out.",
+  "description": "Book Cover Maker: helps you shape the prompt for your book cover maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

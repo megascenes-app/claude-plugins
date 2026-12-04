@@ -3,7 +3,7 @@
   "name": "image-to-video",
   "displayName": "Image to Video",
   "version": "1.0.0",
-  "description": "Image to video: animate a photo or picture from your MegaScenes library into a short clip with the motion and camera move you describe, delivered in a few minutes.",
+  "description": "Image to Video: helps you shape the prompt for your image to video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

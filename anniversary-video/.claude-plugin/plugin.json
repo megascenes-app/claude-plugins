@@ -3,7 +3,7 @@
   "name": "anniversary-video",
   "displayName": "Anniversary Video Maker",
   "version": "1.0.0",
-  "description": "A short anniversary video for your partner or your parents: a romantic scene from your description, or a photo of the couple from your MegaScenes library brought to life.",
+  "description": "Anniversary Video Maker: helps you shape the prompt for your anniversary video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

@@ -1,13 +1,16 @@
 # Lullaby Maker
 
-An original lullaby with a soft voice that sings your little one's name, slow and soothing, with music box, piano, guitar or harp, to play at bedtime.
+# Lullaby Maker
 
-## What it does
-Give the name to sing softly, a few things to sing about, such as the moon and the stars, the sea or the family cat, and the sound you like: a music box, soft piano, acoustic guitar or harp, with a female or male voice. You get an original lullaby as an audio file, slow and calm, with lyrics written from your details or the lyrics you give. The voice sings the name you give. Give only the name and the details you want sung: no address or other personal details are needed. For parents and grandparents, for bedtime, naps and a gift for a new baby. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your lullaby: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished lullaby with your credits.
 
-Limitations: original lullabies; it does not imitate a real singer's voice or copy an existing lullaby, song or artist. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished lullaby with your credits.
+
+Limits: the finished lullaby runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

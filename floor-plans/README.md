@@ -1,13 +1,16 @@
 # Floor Plans
 
-Floor plans: draw an illustrative floor plan of a home, apartment or office from the rooms you list, or redraw a sketch from your MegaScenes library. A visual guide, not a construction drawing.
+# Floor Plans
 
-## What it does
-List the rooms and rough sizes, or pick a sketch from your MegaScenes library. Claude tells you the price and draws a clean illustrative plan.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your floor plans: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished floor plans with your credits.
 
-A visual guide: measurements are not guaranteed and it is not a construction drawing.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished floor plans with your credits.
+
+Limits: the finished floor plans runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

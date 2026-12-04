@@ -3,7 +3,7 @@
   "name": "floor-plans",
   "displayName": "Floor Plans",
   "version": "1.0.0",
-  "description": "Floor plans: draw an illustrative floor plan of a home, apartment or office from the rooms you list, or redraw a sketch from your MegaScenes library. A visual guide, not a construction drawing.",
+  "description": "Floor Plans: helps you shape the prompt for your floor plans — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

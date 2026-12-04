@@ -1,13 +1,16 @@
 # Birthday Cake Designer
 
-A birthday cake as a picture to show your baker or to inspire your own baking: tiers, colors, decorations and the words on the cake.
+# Birthday Cake Designer
 
-## What it does
-Describe the cake you have in mind and the party theme: a two-tier lemon cake with pressed flowers, a chocolate drip cake with gold balloons, a garden cake, an elegant black and gold cake, with the words you want on top. You get a photo-style picture of the cake to show your baker or to bake from. For bakery orders, home bakers looking for ideas and anyone getting ready for a birthday. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your birthday cake: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished birthday cake with your credits.
 
-Limitations: an inspiration picture, not a recipe, and a baker may make the cake differently. Your text is passed to the model as written, so check the lettering in the result. It does not order or deliver cakes. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished birthday cake with your credits.
+
+Limits: the finished birthday cake runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

@@ -3,7 +3,7 @@
   "name": "collage-maker",
   "displayName": "Collage Maker",
   "version": "1.0.0",
-  "description": "Collage maker: arrange 2 to 14 photos from your MegaScenes library into one collage in the layout and style you describe, for birthdays, trips, mood boards and social posts.",
+  "description": "Collage Maker: helps you shape the prompt for your collage maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

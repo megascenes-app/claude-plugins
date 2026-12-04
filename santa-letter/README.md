@@ -1,13 +1,16 @@
 # Christmas Letter from Santa
 
-A printable letter from Santa with the first name and the good deeds you choose, for parents preparing a Christmas surprise.
+# Christmas Letter from Santa
 
-## What it does
-Tell it the first name to write and a few good things from the year: helped at home, learned to ride a bike, was kind to a new friend. You get a festive letter from Santa on North Pole paper, with those words in it, ready to print and leave by the tree. Give only the first name and the details you want in the letter: no address, age or other personal details are needed. For parents and families preparing a Christmas surprise. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your santa letter: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished santa letter with your credits.
 
-Limitations: an image of the letter to print; your words are passed to the model as written, so check the lettering in the result. Santa is shown as a classic, generic figure. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished santa letter with your credits.
+
+Limits: the finished santa letter runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

@@ -3,7 +3,7 @@
   "name": "pet-portraits",
   "displayName": "Pet Portraits",
   "version": "1.0.0",
-  "description": "Pet portraits: turn a photo of your pet from your MegaScenes library into a regal, Renaissance, watercolor or cartoon portrait, keeping its breed, colors and markings.",
+  "description": "Pet Portraits: helps you shape the prompt for your pet portraits — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

@@ -1,13 +1,16 @@
 # Professional Headshots
 
-Professional headshots: a studio headshot of yourself from your own photo in your MegaScenes library, with the same face and the outfit and background you pick, for profiles and resumes.
+# Professional Headshots
 
-## What it does
-Pick a photo of yourself from your MegaScenes library and choose the outfit, background and style. Claude tells you the price and makes a headshot that keeps your face.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your professional headshots: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished professional headshots with your credits.
 
-Only from your own photo or one of someone who agreed to it, never of a famous person.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished professional headshots with your credits.
+
+Limits: the finished professional headshots runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

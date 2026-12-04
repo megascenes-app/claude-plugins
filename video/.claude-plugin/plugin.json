@@ -3,7 +3,7 @@
   "name": "video",
   "displayName": "Video",
   "version": "1.0.0",
-  "description": "Short video clips from a description of the scene and camera: reels, TikToks, shorts, ads, intros and stories.",
+  "description": "Video: helps you shape the prompt for your video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

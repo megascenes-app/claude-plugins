@@ -3,7 +3,7 @@
   "name": "wedding-video",
   "displayName": "Wedding Video Maker",
   "version": "1.0.0",
-  "description": "A short wedding video for an announcement, a save the date or a keepsake: a romantic scene from your description, or a photo of the two of you from your MegaScenes library brought to life.",
+  "description": "Wedding Video Maker: helps you shape the prompt for your wedding video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

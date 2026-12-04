@@ -1,13 +1,16 @@
 # Birthday Song Maker
 
-An original birthday song with vocals that sings the name of the person you celebrate, with your memories and inside jokes, in the style you choose.
+# Birthday Song Maker
 
-## What it does
-Give the name to sing, a few memories or inside jokes and the style: a pop anthem, an acoustic ballad, country, R&B, jazz. Pick a female or male lead, a duet or a choir. You get an original birthday song with vocals as an audio file, with lyrics written from your details or the lyrics you give. Give only the name and the details you want sung: no address or contact details are needed. For birthday surprises, parties, video messages and gifts. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your birthday song: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished birthday song with your credits.
 
-Limitations: original songs; it does not imitate a real singer's voice or copy an existing song or artist. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished birthday song with your credits.
+
+Limits: the finished birthday song runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

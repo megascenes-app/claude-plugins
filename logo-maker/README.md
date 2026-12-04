@@ -1,13 +1,16 @@
 # Logo Maker
 
-Logo maker: design logo concepts from your brand name, business, style and colors. Up to four options per run, delivered as image files you can download.
+# Logo Maker
 
-## What it does
-Give the brand name, what the business does, a style (minimal, emblem, mascot, wordmark...) and colors. Claude prepares the brief, tells you the price, and creates up to four concepts per run in your account.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your logo maker: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished logo maker with your credits.
 
-Outputs are raster images (PNG). Check a logo's availability as a trademark before using it.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished logo maker with your credits.
+
+Limits: the finished logo maker runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

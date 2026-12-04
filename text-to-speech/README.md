@@ -1,13 +1,16 @@
 # Text to Speech
 
-Text to speech: turn a script into natural voice-overs and narration in many voices and languages, delivered as audio files for videos, ads, podcasts and audiobooks.
+# Text to Speech
 
-## What it does
-Paste or write the script, pick a voice (or let Claude suggest one), and get an audio file. The price depends on the length of the script and is shown first.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your text to speech: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished text to speech with your credits.
 
-Up to 5,000 characters per run; longer scripts can be split into parts.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished text to speech with your credits.
+
+Limits: the finished text to speech runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

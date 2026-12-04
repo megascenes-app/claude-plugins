@@ -3,7 +3,7 @@
   "name": "family-portraits",
   "displayName": "Family Portraits",
   "version": "1.0.0",
-  "description": "Family portraits: one portrait of your family from photos in your MegaScenes library, everyone with their own face, in the style and setting you choose, from studio to painted.",
+  "description": "Family Portraits: helps you shape the prompt for your family portraits — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

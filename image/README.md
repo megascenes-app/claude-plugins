@@ -1,13 +1,16 @@
 # Image
 
-Images from a description: photos, pictures, illustrations, art, characters and scenes in any aspect ratio. Delivered in seconds and saved to your MegaScenes library.
+# Image
 
-## What it does
-Describe the picture and the look you want. Claude picks a model (Nano Banana 2 by default; GPT Image, Seedream, Flux, Ideogram and others on request), tells you the price, and creates the image in your account. Ask for variations or another aspect ratio in the same chat.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your image: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished image with your credits.
 
-Creates new images from text. To edit your own photo, upload it on the MegaScenes site.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished image with your credits.
+
+Limits: the finished image runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

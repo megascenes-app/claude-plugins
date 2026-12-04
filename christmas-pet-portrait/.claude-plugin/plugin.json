@@ -3,7 +3,7 @@
   "name": "christmas-pet-portrait",
   "displayName": "Christmas Pet Portraits",
   "version": "1.0.0",
-  "description": "A Christmas portrait from your pet's photo in your MegaScenes library: a Santa hat, a cozy sweater, by the tree, keeping its breed and markings.",
+  "description": "Christmas Pet Portraits: helps you shape the prompt for your christmas pet portrait — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

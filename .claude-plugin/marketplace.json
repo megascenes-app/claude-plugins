@@ -13,7 +13,7 @@
     {
       "name": "megascenes",
       "source": "./megascenes",
-      "description": "Images, videos, voice-overs and music in one place, with the exact price before every run. Handled directly in your MegaScenes account.",
+      "description": "MegaScenes: helps you shape the prompt for your megascenes — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "image",
@@ -28,7 +28,7 @@
     {
       "name": "image",
       "source": "./image",
-      "description": "Images from a description: photos, pictures, illustrations, art, characters and scenes in any aspect ratio. Delivered in seconds and saved to your MegaScenes library.",
+      "description": "Image: helps you shape the prompt for your image — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "image",
@@ -43,7 +43,7 @@
     {
       "name": "video",
       "source": "./video",
-      "description": "Short video clips from a description of the scene and camera: reels, TikToks, shorts, ads, intros and stories.",
+      "description": "Video: helps you shape the prompt for your video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "video",
@@ -58,7 +58,7 @@
     {
       "name": "logo-maker",
       "source": "./logo-maker",
-      "description": "Logo maker: design logo concepts from your brand name, business, style and colors. Up to four options per run, delivered as image files you can download.",
+      "description": "Logo Maker: helps you shape the prompt for your logo maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "logo",
@@ -73,7 +73,7 @@
     {
       "name": "image-to-video",
       "source": "./image-to-video",
-      "description": "Image to video: animate a photo or picture from your MegaScenes library into a short clip with the motion and camera move you describe, delivered in a few minutes.",
+      "description": "Image to Video: helps you shape the prompt for your image to video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "image to video",
@@ -88,7 +88,7 @@
     {
       "name": "video-editor",
       "source": "./video-editor",
-      "description": "Video editor: edit a video from your MegaScenes library with a prompt. Restyle it, swap objects or the background, reframe it to 9:16 or 1:1, extend it with new footage, or lip-sync it to a voice track.",
+      "description": "Video Editor: helps you shape the prompt for your video editor — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "video editor",
@@ -103,7 +103,7 @@
     {
       "name": "text-to-speech",
       "source": "./text-to-speech",
-      "description": "Text to speech: turn a script into natural voice-overs and narration in many voices and languages, delivered as audio files for videos, ads, podcasts and audiobooks.",
+      "description": "Text to Speech: helps you shape the prompt for your text to speech — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "text to speech",
@@ -118,7 +118,7 @@
     {
       "name": "music",
       "source": "./music",
-      "description": "Original background music and soundtracks from a description of genre, mood, instruments and tempo, delivered as audio files for videos, podcasts, games and ads.",
+      "description": "Music: helps you shape the prompt for your music — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "music",
@@ -133,7 +133,7 @@
     {
       "name": "sound-effects",
       "source": "./sound-effects",
-      "description": "Sound effects generator: describe a whoosh, footsteps, rain ambience, foley or a UI click and get the SFX file delivered in seconds, for videos, games, apps and podcasts.",
+      "description": "Sound Effects: helps you shape the prompt for your sound effects — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "sound effects",
@@ -163,7 +163,7 @@
     {
       "name": "poster",
       "source": "./poster",
-      "description": "Poster and flyer maker: event posters, flyers, sale announcements and menus delivered with your headline and details spelled out correctly.",
+      "description": "Poster: helps you shape the prompt for your poster — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "poster",
@@ -178,7 +178,7 @@
     {
       "name": "sticker-maker",
       "source": "./sticker-maker",
-      "description": "Sticker maker: die-cut stickers of characters, pets, quotes and logos with a white border, kawaii or retro, delivered ready to print or share.",
+      "description": "Sticker Maker: helps you shape the prompt for your sticker maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "sticker",
@@ -193,7 +193,7 @@
     {
       "name": "emoji-maker",
       "source": "./emoji-maker",
-      "description": "Emoji maker: custom emoji delivered from your description in the glossy emoji look, for Slack, Discord and chats.",
+      "description": "Emoji Maker: helps you shape the prompt for your emoji maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "emoji",
@@ -208,7 +208,7 @@
     {
       "name": "pixel-art-maker",
       "source": "./pixel-art-maker",
-      "description": "Pixel art maker: 8-bit, 16-bit and isometric pixel art, game sprites, items and retro scenes delivered from your description.",
+      "description": "Pixel Art Maker: helps you shape the prompt for your pixel art maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "pixel art",
@@ -223,7 +223,7 @@
     {
       "name": "tattoo-generator",
       "source": "./tattoo-generator",
-      "description": "Tattoo generator: your idea turned into clean tattoo flash art in fine line, traditional, blackwork, Japanese or geometric style, delivered as designs to take to your artist.",
+      "description": "Tattoo Generator: helps you shape the prompt for your tattoo generator — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "tattoo",
@@ -238,7 +238,7 @@
     {
       "name": "character-creator",
       "source": "./character-creator",
-      "description": "Character creator: original characters for stories, games, comics and OCs, delivered as portraits, full body art or turnaround sheets.",
+      "description": "Character Creator: helps you shape the prompt for your character creator — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "character",
@@ -253,7 +253,7 @@
     {
       "name": "avatar-maker",
       "source": "./avatar-maker",
-      "description": "Avatar maker: profile picture avatars (PFP) delivered from a description in 3D cartoon, anime, flat, comic or pixel styles.",
+      "description": "Avatar Maker: helps you shape the prompt for your avatar maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "avatar",
@@ -268,7 +268,7 @@
     {
       "name": "meme",
       "source": "./meme",
-      "description": "Meme generator: original meme images about any situation, delivered with your top and bottom captions spelled out.",
+      "description": "Meme: helps you shape the prompt for your meme — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "meme",
@@ -283,7 +283,7 @@
     {
       "name": "thumbnail-maker",
       "source": "./thumbnail-maker",
-      "description": "Thumbnail maker: eye-catching 16:9 YouTube thumbnails delivered from your video title, with bold text on the image.",
+      "description": "Thumbnail Maker: helps you shape the prompt for your thumbnail maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "thumbnail",
@@ -298,7 +298,7 @@
     {
       "name": "coloring-page-maker",
       "source": "./coloring-page-maker",
-      "description": "Coloring page maker: printable coloring pages of any subject, simple for kids or detailed mandalas for adults, delivered ready to print.",
+      "description": "Coloring Page Maker: helps you shape the prompt for your coloring page maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "coloring page",
@@ -313,7 +313,7 @@
     {
       "name": "song",
       "source": "./song",
-      "description": "Song maker: an original song with vocals, delivered from a theme or your own lyrics in the genre and mood you choose.",
+      "description": "Song: helps you shape the prompt for your song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "song",
@@ -328,7 +328,7 @@
     {
       "name": "beat",
       "source": "./beat",
-      "description": "Beat maker: instrumental hip hop, trap, lo-fi, drill, afrobeats and house beats delivered at the tempo and mood you choose.",
+      "description": "Beat: helps you shape the prompt for your beat — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "beat",
@@ -343,7 +343,7 @@
     {
       "name": "book-cover-maker",
       "source": "./book-cover-maker",
-      "description": "Book cover maker: covers for novels, ebooks and self-published KDP books, delivered with your title and author name spelled out.",
+      "description": "Book Cover Maker: helps you shape the prompt for your book cover maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "book cover",
@@ -358,7 +358,7 @@
     {
       "name": "album-cover-maker",
       "source": "./album-cover-maker",
-      "description": "Album cover maker: square cover art for albums, EPs and singles, delivered with the artist name and title, ready for Spotify and other streaming platforms.",
+      "description": "Album Cover Maker: helps you shape the prompt for your album cover maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "album cover",
@@ -373,7 +373,7 @@
     {
       "name": "invitation-maker",
       "source": "./invitation-maker",
-      "description": "Invitation maker: wedding, birthday, baby shower and party invitations and greeting cards, delivered with your details spelled out.",
+      "description": "Invitation Maker: helps you shape the prompt for your invitation maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "invitation",
@@ -388,7 +388,7 @@
     {
       "name": "photo-editor",
       "source": "./photo-editor",
-      "description": "Photo editor: edit a photo or image from your MegaScenes library by describing the change. Swap the background, remove or add objects, change colors or style, retouch, or combine images.",
+      "description": "Photo Editor: helps you shape the prompt for your photo editor — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "photo editor",
@@ -418,7 +418,7 @@
     {
       "name": "business-card-maker",
       "source": "./business-card-maker",
-      "description": "Business card maker: design the front of a business card with your name, job title and contact details spelled out, in the look you want, ready to print or share.",
+      "description": "Business Card Maker: helps you shape the prompt for your business card maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "business card maker",
@@ -433,7 +433,7 @@
     {
       "name": "interior-design",
       "source": "./interior-design",
-      "description": "Interior design: redesign a room in the style you want, from a photo of the room in your MegaScenes library or from a description. Living rooms, bedrooms, kitchens, bathrooms and offices.",
+      "description": "Interior Design: helps you shape the prompt for your interior design — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "interior design",
@@ -448,7 +448,7 @@
     {
       "name": "floor-plans",
       "source": "./floor-plans",
-      "description": "Floor plans: draw an illustrative floor plan of a home, apartment or office from the rooms you list, or redraw a sketch from your MegaScenes library. A visual guide, not a construction drawing.",
+      "description": "Floor Plans: helps you shape the prompt for your floor plans — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "floor plans",
@@ -463,7 +463,7 @@
     {
       "name": "trading-cards",
       "source": "./trading-cards",
-      "description": "Trading cards: design a custom trading card with your card name, stats and artwork, from a description or a photo in your MegaScenes library. Creatures, heroes, pets and game cards.",
+      "description": "Trading Cards: helps you shape the prompt for your trading cards — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "trading cards",
@@ -478,7 +478,7 @@
     {
       "name": "voice-changer",
       "source": "./voice-changer",
-      "description": "Voice changer: change the voice of a recording from your MegaScenes library to one of the ready-made voices, keeping its words, timing and emotion. It never copies a real person's voice.",
+      "description": "Voice Changer: helps you shape the prompt for your voice changer — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "voice changer",
@@ -508,7 +508,7 @@
     {
       "name": "collage-maker",
       "source": "./collage-maker",
-      "description": "Collage maker: arrange 2 to 14 photos from your MegaScenes library into one collage in the layout and style you describe, for birthdays, trips, mood boards and social posts.",
+      "description": "Collage Maker: helps you shape the prompt for your collage maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "collage maker",
@@ -538,7 +538,7 @@
     {
       "name": "graffiti-generator",
       "source": "./graffiti-generator",
-      "description": "Graffiti generator: turn a word or a name into graffiti art in wildstyle, bubble letters, 3D tags or throw-ups, on a wall, a train or a clean background.",
+      "description": "Graffiti Generator: helps you shape the prompt for your graffiti generator — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "graffiti generator",
@@ -553,7 +553,7 @@
     {
       "name": "professional-headshots",
       "source": "./professional-headshots",
-      "description": "Professional headshots: a studio headshot of yourself from your own photo in your MegaScenes library, with the same face and the outfit and background you pick, for profiles and resumes.",
+      "description": "Professional Headshots: helps you shape the prompt for your professional headshots — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "professional headshots",
@@ -568,7 +568,7 @@
     {
       "name": "landscape-design",
       "source": "./landscape-design",
-      "description": "Landscape design: redesign a garden, backyard, patio, terrace or front yard in the style you want, from a photo in your MegaScenes library or from a description.",
+      "description": "Landscape Design: helps you shape the prompt for your landscape design — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "landscape design",
@@ -583,7 +583,7 @@
     {
       "name": "family-crests",
       "source": "./family-crests",
-      "description": "Family crests: design a family crest or coat of arms with your surname and motto, and the symbols and colors you choose, for gifts, reunions, prints and engravings.",
+      "description": "Family Crests: helps you shape the prompt for your family crests — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "family crest",
@@ -598,7 +598,7 @@
     {
       "name": "line-art",
       "source": "./line-art",
-      "description": "Line art: turn a photo from your MegaScenes library or a description into clean black outlines with no shading, for illustrations, tattoo stencils, embroidery, laser cutting and prints.",
+      "description": "Line Art: helps you shape the prompt for your line art — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "line art",
@@ -613,7 +613,7 @@
     {
       "name": "image-translator",
       "source": "./image-translator",
-      "description": "Image translator: translate the text inside an image from your MegaScenes library and get the same image back with the translation in place, for comics, menus, signs, posters and slides.",
+      "description": "Image Translator: helps you shape the prompt for your image translator — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "image translator",
@@ -628,7 +628,7 @@
     {
       "name": "audio-translator",
       "source": "./audio-translator",
-      "description": "Audio translator: translate a recording from your MegaScenes library into another language, spoken in the voices of the original speakers. Podcasts, voice-overs, lessons, up to 8 minutes.",
+      "description": "Audio Translator: helps you shape the prompt for your audio translator — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "audio translator",
@@ -643,7 +643,7 @@
     {
       "name": "channel-banners",
       "source": "./channel-banners",
-      "description": "Channel banners: design a YouTube channel banner with your channel name and tagline at 2560 x 1440, the text kept in the safe area that shows on phones, desktops and TVs.",
+      "description": "Channel Banners: helps you shape the prompt for your channel banners — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "channel banner",
@@ -656,7 +656,7 @@
     {
       "name": "flyer-maker",
       "source": "./flyer-maker",
-      "description": "Flyer maker: design a flyer for your event, sale or business with the headline, date, place and offer in plain view, on a portrait page ready to print or post.",
+      "description": "Flyer Maker: helps you shape the prompt for your flyer maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "flyer maker",
@@ -671,7 +671,7 @@
     {
       "name": "fantasy-maps",
       "source": "./fantasy-maps",
-      "description": "Fantasy maps: an illustrated map of a world you invent, for tabletop games, novels and campaigns, with kingdoms, coasts, mountains, forests, rivers and your place names.",
+      "description": "Fantasy Maps: helps you shape the prompt for your fantasy maps — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "fantasy map",
@@ -686,7 +686,7 @@
     {
       "name": "photo-filters",
       "source": "./photo-filters",
-      "description": "Photo filters: turn a photo from your MegaScenes library into a new look, such as cartoon, anime, watercolor, oil painting, pencil sketch, pop art or vintage film, keeping its composition.",
+      "description": "Photo Filters: helps you shape the prompt for your photo filters — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "photo filters",
@@ -701,7 +701,7 @@
     {
       "name": "3d-animation",
       "source": "./3d-animation",
-      "description": "3D animation: a short clip in the look of a 3D animated film, from a description or a picture in your MegaScenes library, with stylized characters, soft lighting and a cinematic camera.",
+      "description": "3D Animation: helps you shape the prompt for your 3d animation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "3d animation",
@@ -716,7 +716,7 @@
     {
       "name": "family-portraits",
       "source": "./family-portraits",
-      "description": "Family portraits: one portrait of your family from photos in your MegaScenes library, everyone with their own face, in the style and setting you choose, from studio to painted.",
+      "description": "Family Portraits: helps you shape the prompt for your family portraits — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "family portrait",
@@ -731,7 +731,7 @@
     {
       "name": "pet-portraits",
       "source": "./pet-portraits",
-      "description": "Pet portraits: turn a photo of your pet from your MegaScenes library into a regal, Renaissance, watercolor or cartoon portrait, keeping its breed, colors and markings.",
+      "description": "Pet Portraits: helps you shape the prompt for your pet portraits — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "pet portrait",
@@ -746,7 +746,7 @@
     {
       "name": "photoshoot-generator",
       "source": "./photoshoot-generator",
-      "description": "Photoshoot generator: new photos of yourself from your own photo in your MegaScenes library, with the same face in the scene and outfit you choose, for profiles, portfolios and posts.",
+      "description": "Photoshoot Generator: helps you shape the prompt for your photoshoot generator — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "photoshoot",
@@ -761,7 +761,7 @@
     {
       "name": "hairstyle-try-on",
       "source": "./hairstyle-try-on",
-      "description": "Hairstyle try on: see a new haircut or hair color on your own photo from your MegaScenes library before the salon, with the same face: a bob, bangs, a buzz cut, waves or a new shade.",
+      "description": "Hairstyle Try On: helps you shape the prompt for your hairstyle try on — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "hairstyle try on",
@@ -776,7 +776,7 @@
     {
       "name": "monogram-maker",
       "source": "./monogram-maker",
-      "description": "Monogram maker: design a monogram from your initials for weddings, stationery, embroidery, signet rings and personal brands, in classic, modern or floral styles.",
+      "description": "Monogram Maker: helps you shape the prompt for your monogram maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "monogram maker",
@@ -791,7 +791,7 @@
     {
       "name": "social-media-posts",
       "source": "./social-media-posts",
-      "description": "Social media posts: design a post with your message on it, a square feed post, a tall story or a pin, for an announcement, a quote, a sale or a tip.",
+      "description": "Social Media Posts: helps you shape the prompt for your social media posts — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "social media posts",
@@ -805,7 +805,7 @@
     {
       "name": "banner-maker",
       "source": "./banner-maker",
-      "description": "Banner maker: design a banner with your headline for a website, a store, an event or a sale, in a wide, square or tall format.",
+      "description": "Banner Maker: helps you shape the prompt for your banner maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "banner maker",
@@ -820,7 +820,7 @@
     {
       "name": "ringtone-maker",
       "source": "./ringtone-maker",
-      "description": "Ringtone maker: an original ringtone or notification tune of about 30 seconds from a style and mood, a catchy loop, marimba, chiptune, lo-fi or orchestral.",
+      "description": "Ringtone Maker: helps you shape the prompt for your ringtone maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "ringtone maker",
@@ -835,7 +835,7 @@
     {
       "name": "lip-sync",
       "source": "./lip-sync",
-      "description": "Video lip-sync, from your MegaScenes library to an audio track: the same video, with the mouth matched to the new words.",
+      "description": "Lip Sync: helps you shape the prompt for your lip sync — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "lip sync",
@@ -850,7 +850,7 @@
     {
       "name": "christmas-card",
       "source": "./christmas-card",
-      "description": "Christmas cards with your own message and names in the design, in the style you choose.",
+      "description": "Christmas Card Maker: helps you shape the prompt for your christmas card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "christmas card",
@@ -865,7 +865,7 @@
     {
       "name": "christmas-greeting",
       "source": "./christmas-greeting",
-      "description": "Merry Christmas images with your own wish written in the picture, ready to share in chats and on social media.",
+      "description": "Christmas Greeting Images: helps you shape the prompt for your christmas greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "merry christmas images",
@@ -880,7 +880,7 @@
     {
       "name": "christmas-wallpaper",
       "source": "./christmas-wallpaper",
-      "description": "Christmas wallpapers and backgrounds for your phone or computer, in the scene and style you choose.",
+      "description": "Christmas Wallpaper Maker: helps you shape the prompt for your christmas wallpaper — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "christmas wallpaper",
@@ -895,7 +895,7 @@
     {
       "name": "christmas-coloring",
       "source": "./christmas-coloring",
-      "description": "Printable Christmas coloring pages with clean black outlines on white, simple for little hands or detailed for adults.",
+      "description": "Christmas Coloring Pages: helps you shape the prompt for your christmas coloring — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "christmas coloring pages",
@@ -910,7 +910,7 @@
     {
       "name": "christmas-clipart",
       "source": "./christmas-clipart",
-      "description": "Christmas clipart and stickers on a clean background: ornaments, snowmen, holly, gifts and more, in the style you choose.",
+      "description": "Christmas Clipart: helps you shape the prompt for your christmas clipart — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "christmas clipart",
@@ -925,7 +925,7 @@
     {
       "name": "santa-letter",
       "source": "./santa-letter",
-      "description": "A printable letter from Santa with the first name and the good deeds you choose, for parents preparing a Christmas surprise.",
+      "description": "Christmas Letter from Santa: helps you shape the prompt for your santa letter — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "letter from santa",
@@ -940,7 +940,7 @@
     {
       "name": "santa-video",
       "source": "./santa-video",
-      "description": "A short video of Santa saying a message you write, with a first name, for parents preparing a Christmas surprise.",
+      "description": "Christmas Video from Santa: helps you shape the prompt for your santa video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "video from santa",
@@ -955,7 +955,7 @@
     {
       "name": "christmas-photoshoot",
       "source": "./christmas-photoshoot",
-      "description": "Christmas photos of yourself from your own photo in your MegaScenes library: the same face by the tree, in the snow or in a cozy sweater.",
+      "description": "Christmas Photoshoot: helps you shape the prompt for your christmas photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "christmas photoshoot",
@@ -970,7 +970,7 @@
     {
       "name": "christmas-family-portrait",
       "source": "./christmas-family-portrait",
-      "description": "A Christmas family portrait from your family photos in your MegaScenes library, each person with their own face, by the tree or in the snow.",
+      "description": "Christmas Family Portrait: helps you shape the prompt for your christmas family portrait — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "christmas family portrait",
@@ -984,7 +984,7 @@
     {
       "name": "christmas-pet-portrait",
       "source": "./christmas-pet-portrait",
-      "description": "A Christmas portrait from your pet's photo in your MegaScenes library: a Santa hat, a cozy sweater, by the tree, keeping its breed and markings.",
+      "description": "Christmas Pet Portraits: helps you shape the prompt for your christmas pet portrait — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "christmas pet portrait",
@@ -999,7 +999,7 @@
     {
       "name": "christmas-song",
       "source": "./christmas-song",
-      "description": "An original Christmas song with vocals about your family, your names and your memories, in the style you choose.",
+      "description": "Christmas Song: helps you shape the prompt for your christmas song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "christmas song",
@@ -1014,7 +1014,7 @@
     {
       "name": "new-year-card",
       "source": "./new-year-card",
-      "description": "New Year cards with your own wish and names in the design, for 2027 and beyond, in the style you choose.",
+      "description": "New Year Card Maker: helps you shape the prompt for your new year card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "new year card",
@@ -1029,7 +1029,7 @@
     {
       "name": "thanksgiving-card",
       "source": "./thanksgiving-card",
-      "description": "Thanksgiving cards with your greeting, your message and your signature in the design, in the look you choose.",
+      "description": "Thanksgiving Card Maker: helps you shape the prompt for your thanksgiving card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "thanksgiving card",
@@ -1044,7 +1044,7 @@
     {
       "name": "thanksgiving-greeting",
       "source": "./thanksgiving-greeting",
-      "description": "Happy Thanksgiving images with your own greeting written in the picture, ready to send in chats and share on social media.",
+      "description": "Thanksgiving Greeting Images: helps you shape the prompt for your thanksgiving greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "happy thanksgiving images",
@@ -1059,7 +1059,7 @@
     {
       "name": "birthday-card",
       "source": "./birthday-card",
-      "description": "Birthday cards with the name, your message and your signature in the design, in the look you choose.",
+      "description": "Birthday Card Maker: helps you shape the prompt for your birthday card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "birthday card maker",
@@ -1074,7 +1074,7 @@
     {
       "name": "birthday-invitation",
       "source": "./birthday-invitation",
-      "description": "Birthday party invitations with the name, the date, the time and the place on them, in the party theme you choose.",
+      "description": "Birthday Invitations: helps you shape the prompt for your birthday invitation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "birthday invitation maker",
@@ -1089,7 +1089,7 @@
     {
       "name": "birthday-song",
       "source": "./birthday-song",
-      "description": "An original birthday song with vocals that sings the name of the person you celebrate, with your memories and inside jokes, in the style you choose.",
+      "description": "Birthday Song Maker: helps you shape the prompt for your birthday song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "birthday song with name",
@@ -1104,7 +1104,7 @@
     {
       "name": "hanukkah-card",
       "source": "./hanukkah-card",
-      "description": "Hanukkah cards with your greeting, your message and your signature in the design, with the menorah, a dreidel or the Star of David drawn with care.",
+      "description": "Hanukkah Card Maker: helps you shape the prompt for your hanukkah card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "hanukkah card",
@@ -1119,7 +1119,7 @@
     {
       "name": "hanukkah-greeting",
       "source": "./hanukkah-greeting",
-      "description": "Happy Hanukkah images with your own greeting written in the picture and the lights of the menorah drawn with care, ready to send in chats and share on social media.",
+      "description": "Hanukkah Greeting Images: helps you shape the prompt for your hanukkah greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "happy hanukkah images",
@@ -1134,7 +1134,7 @@
     {
       "name": "birthday-video",
       "source": "./birthday-video",
-      "description": "A short birthday video with music and sound: a festive scene in the party theme you pick, with an optional line spoken or sung in it.",
+      "description": "Birthday Video Maker: helps you shape the prompt for your birthday video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "birthday video maker",
@@ -1149,7 +1149,7 @@
     {
       "name": "birthday-photoshoot",
       "source": "./birthday-photoshoot",
-      "description": "Birthday photos of yourself from your own photo in your MegaScenes library: the same face with balloons, a cake and candles or a glam party backdrop.",
+      "description": "Birthday Photoshoot: helps you shape the prompt for your birthday photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "birthday photoshoot",
@@ -1164,7 +1164,7 @@
     {
       "name": "birthday-greeting",
       "source": "./birthday-greeting",
-      "description": "Happy Birthday images with your own greeting written in the picture, ready to send in chats and share on social media.",
+      "description": "Birthday Greeting Images: helps you shape the prompt for your birthday greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "happy birthday images",
@@ -1179,7 +1179,7 @@
     {
       "name": "birthday-printables",
       "source": "./birthday-printables",
-      "description": "Birthday party printables in one matching theme: cupcake toppers, gift tags, food labels, place cards and signs, as a sheet to print and cut.",
+      "description": "Birthday Printables: helps you shape the prompt for your birthday printables — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "birthday printables",
@@ -1194,7 +1194,7 @@
     {
       "name": "birthday-cake",
       "source": "./birthday-cake",
-      "description": "A birthday cake as a picture to show your baker or to inspire your own baking: tiers, colors, decorations and the words on the cake.",
+      "description": "Birthday Cake Designer: helps you shape the prompt for your birthday cake — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "birthday cake design",
@@ -1209,7 +1209,7 @@
     {
       "name": "birthday-coloring",
       "source": "./birthday-coloring",
-      "description": "Printable birthday coloring pages with clean black outlines on white: cakes, balloons, presents and party animals, with a name if you like.",
+      "description": "Birthday Coloring Pages: helps you shape the prompt for your birthday coloring — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "birthday coloring pages",
@@ -1224,7 +1224,7 @@
     {
       "name": "new-year-greeting",
       "source": "./new-year-greeting",
-      "description": "Happy New Year images with your own wishes and the year written in the picture, ready to send in chats and share on social media.",
+      "description": "New Year Greeting Images: helps you shape the prompt for your new year greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "happy new year images 2027",
@@ -1239,7 +1239,7 @@
     {
       "name": "new-year-photoshoot",
       "source": "./new-year-photoshoot",
-      "description": "New Year's Eve photos of yourself from your own selfie in your MegaScenes library: the same face with fireworks behind you, gold confetti, sparklers or a glam party backdrop.",
+      "description": "New Year Photoshoot: helps you shape the prompt for your new year photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "new year photoshoot",
@@ -1254,7 +1254,7 @@
     {
       "name": "new-year-video",
       "source": "./new-year-video",
-      "description": "A short Happy New Year video with music and sound to send to the people you care about: fireworks, a countdown, confetti and an optional line spoken in the video.",
+      "description": "New Year Video Maker: helps you shape the prompt for your new year video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "happy new year video",
@@ -1269,7 +1269,7 @@
     {
       "name": "birthday-banner",
       "source": "./birthday-banner",
-      "description": "Birthday banners with your greeting and the name in the colors of the party, to print and hang or to show on a screen.",
+      "description": "Birthday Banner Maker: helps you shape the prompt for your birthday banner — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "birthday banner maker",
@@ -1284,7 +1284,7 @@
     {
       "name": "wedding-invitation",
       "source": "./wedding-invitation",
-      "description": "Wedding invitations, save the dates, RSVP and thank-you cards with the couple's names, the date and the venue, in the style you choose.",
+      "description": "Wedding Invitations: helps you shape the prompt for your wedding invitation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "wedding invitation maker",
@@ -1299,7 +1299,7 @@
     {
       "name": "wedding-photoshoot",
       "source": "./wedding-photoshoot",
-      "description": "Pre-wedding and wedding photos of the two of you from your own photos in your MegaScenes library: the same faces on a beach at sunset, in a vineyard or in a city at night.",
+      "description": "Wedding Photoshoot: helps you shape the prompt for your wedding photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "wedding photoshoot",
@@ -1314,7 +1314,7 @@
     {
       "name": "wedding-song",
       "source": "./wedding-song",
-      "description": "An original wedding song with vocals about the couple: their names, how they met and their story, in the style you choose.",
+      "description": "Wedding Song Maker: helps you shape the prompt for your wedding song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "wedding song",
@@ -1329,7 +1329,7 @@
     {
       "name": "anniversary-card",
       "source": "./anniversary-card",
-      "description": "Anniversary cards with your names, the years together, your message and your signature in the design, in the look you choose.",
+      "description": "Anniversary Card Maker: helps you shape the prompt for your anniversary card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "anniversary card maker",
@@ -1344,7 +1344,7 @@
     {
       "name": "anniversary-greeting",
       "source": "./anniversary-greeting",
-      "description": "Happy Anniversary images with your own greeting written in the picture, to send to your partner, your parents or friends.",
+      "description": "Anniversary Greeting Images: helps you shape the prompt for your anniversary greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "happy anniversary images",
@@ -1359,7 +1359,7 @@
     {
       "name": "anniversary-photoshoot",
       "source": "./anniversary-photoshoot",
-      "description": "Anniversary photos of the two of you from your own photos in your MegaScenes library: the same faces at a candlelit dinner, in Paris at night or recreating your wedding day.",
+      "description": "Anniversary Photoshoot: helps you shape the prompt for your anniversary photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "anniversary photoshoot",
@@ -1374,7 +1374,7 @@
     {
       "name": "anniversary-song",
       "source": "./anniversary-song",
-      "description": "An original anniversary song with vocals about the two of you: your names, the years together and the moments you shared, in the style you choose.",
+      "description": "Anniversary Song Maker: helps you shape the prompt for your anniversary song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "anniversary song",
@@ -1389,7 +1389,7 @@
     {
       "name": "wedding-video",
       "source": "./wedding-video",
-      "description": "A short wedding video for an announcement, a save the date or a keepsake: a romantic scene from your description, or a photo of the two of you from your MegaScenes library brought to life.",
+      "description": "Wedding Video Maker: helps you shape the prompt for your wedding video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "wedding video maker",
@@ -1404,7 +1404,7 @@
     {
       "name": "anniversary-video",
       "source": "./anniversary-video",
-      "description": "A short anniversary video for your partner or your parents: a romantic scene from your description, or a photo of the couple from your MegaScenes library brought to life.",
+      "description": "Anniversary Video Maker: helps you shape the prompt for your anniversary video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "anniversary video maker",
@@ -1419,7 +1419,7 @@
     {
       "name": "love-song",
       "source": "./love-song",
-      "description": "An original love song with vocals for the person you love: their name, your story and what you love about them, in the style you choose.",
+      "description": "Love Song Maker: helps you shape the prompt for your love song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "love song generator",
@@ -1434,7 +1434,7 @@
     {
       "name": "lullaby",
       "source": "./lullaby",
-      "description": "An original lullaby with a soft voice that sings your little one's name, slow and soothing, with music box, piano, guitar or harp, to play at bedtime.",
+      "description": "Lullaby Maker: helps you shape the prompt for your lullaby — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "lullaby with name",
@@ -1479,7 +1479,7 @@
     {
       "name": "pet-memorial-portrait",
       "source": "./pet-memorial-portrait",
-      "description": "A memorial portrait to remember a pet you lost from its photo in your MegaScenes library: in a sunlit meadow, under a rainbow or among the stars, keeping its breed and markings.",
+      "description": "Pet Memorial Portraits: helps you shape the prompt for your pet memorial portrait — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "pet memorial portrait",
@@ -1494,7 +1494,7 @@
     {
       "name": "dog-photoshoot",
       "source": "./dog-photoshoot",
-      "description": "Professional photoshoot for your dog, from its photo in your MegaScenes library: a studio backdrop, an outfit, a season or a park at golden hour, keeping its breed and markings.",
+      "description": "Dog Photoshoot: helps you shape the prompt for your dog photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "dog photoshoot",
@@ -1509,7 +1509,7 @@
     {
       "name": "talking-pet-video",
       "source": "./talking-pet-video",
-      "description": "Your pet talk: a short video from a photo of your dog, cat or any animal in your MegaScenes library, saying the words you write in a funny or sweet voice.",
+      "description": "Talking Pet Videos: helps you shape the prompt for your talking pet video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "talking pet video",
@@ -1524,7 +1524,7 @@
     {
       "name": "valentine-card",
       "source": "./valentine-card",
-      "description": "Valentine's Day cards with their name, your message and your signature in the design, in the look you choose.",
+      "description": "Valentine Card Maker: helps you shape the prompt for your valentine card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "valentine card maker",
@@ -1539,7 +1539,7 @@
     {
       "name": "valentine-coloring",
       "source": "./valentine-coloring",
-      "description": "Printable Valentine's Day coloring pages with clean black outlines on white: hearts, roses, animals in love, love letters and mandalas, simple or detailed.",
+      "description": "Valentine Coloring Pages: helps you shape the prompt for your valentine coloring — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "valentine coloring pages",
@@ -1554,7 +1554,7 @@
     {
       "name": "valentine-wallpaper",
       "source": "./valentine-wallpaper",
-      "description": "Valentine's Day wallpapers for your phone or computer: hearts, roses, soft pink skies and candlelight, in the style you choose.",
+      "description": "Valentine Wallpapers: helps you shape the prompt for your valentine wallpaper — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "valentine wallpaper",
@@ -1569,7 +1569,7 @@
     {
       "name": "valentine-photoshoot",
       "source": "./valentine-photoshoot",
-      "description": "Valentine's Day photos from your own photos in your MegaScenes library, of yourself or of the two of you: the same faces with roses and candlelight, on a rooftop at sunset or in Paris at night.",
+      "description": "Valentine Photoshoot: helps you shape the prompt for your valentine photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "valentines day photoshoot",
@@ -1584,7 +1584,7 @@
     {
       "name": "valentine-video",
       "source": "./valentine-video",
-      "description": "A short Valentine's Day video to dedicate to the person you love: a romantic scene from your description, or a photo of the two of you from your MegaScenes library brought to life.",
+      "description": "Valentine Video Maker: helps you shape the prompt for your valentine video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "valentine video maker",
@@ -1599,7 +1599,7 @@
     {
       "name": "valentine-song",
       "source": "./valentine-song",
-      "description": "An original Valentine's Day song with vocals for the person you love: their name, your story and what you love about them, to send on February 14th.",
+      "description": "Valentine Song Maker: helps you shape the prompt for your valentine song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "valentine song",
@@ -1614,7 +1614,7 @@
     {
       "name": "lunar-new-year-greeting",
       "source": "./lunar-new-year-greeting",
-      "description": "Lunar New Year greeting images with your own wishes written in the picture, over red lanterns, plum blossoms or the animal of the year, drawn with respect for the tradition.",
+      "description": "Lunar New Year Greetings: helps you shape the prompt for your lunar new year greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "lunar new year images",
@@ -1629,7 +1629,7 @@
     {
       "name": "mothers-day-card",
       "source": "./mothers-day-card",
-      "description": "Mother's Day cards for your mom, your grandma or any mother you love, with her name, your message and your signature in the design.",
+      "description": "Mother's Day Card Maker: helps you shape the prompt for your mothers day card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "mothers day card",
@@ -1644,7 +1644,7 @@
     {
       "name": "mothers-day-greeting",
       "source": "./mothers-day-greeting",
-      "description": "Happy Mother's Day images with your own words written in the picture, ready to send to your mom or share on social media.",
+      "description": "Mother's Day Greeting Images: helps you shape the prompt for your mothers day greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "happy mothers day images",
@@ -1659,7 +1659,7 @@
     {
       "name": "fathers-day-card",
       "source": "./fathers-day-card",
-      "description": "Father's Day cards for your dad, your grandpa or any father you love, with his name, your message and your signature in the design.",
+      "description": "Father's Day Card Maker: helps you shape the prompt for your fathers day card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "fathers day card",
@@ -1674,7 +1674,7 @@
     {
       "name": "fathers-day-greeting",
       "source": "./fathers-day-greeting",
-      "description": "Happy Father's Day images with your own words written in the picture, ready to send to your dad or share on social media.",
+      "description": "Father's Day Greeting Images: helps you shape the prompt for your fathers day greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "happy fathers day images",
@@ -1689,7 +1689,7 @@
     {
       "name": "graduation-invitation",
       "source": "./graduation-invitation",
-      "description": "Graduation party invitations with the graduate's name, the class or degree, the date, the time and the place on them, in the colors you choose.",
+      "description": "Graduation Invitations: helps you shape the prompt for your graduation invitation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "graduation invitation",
@@ -1704,7 +1704,7 @@
     {
       "name": "graduation-card",
       "source": "./graduation-card",
-      "description": "Graduation cards for the graduate in your life, with their name, your congratulations and your signature in the design.",
+      "description": "Graduation Card Maker: helps you shape the prompt for your graduation card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "graduation card",
@@ -1719,7 +1719,7 @@
     {
       "name": "graduation-announcement",
       "source": "./graduation-announcement",
-      "description": "Graduation announcements with the graduate's name, the degree or diploma, the year and the school, to post, print or send to family and friends.",
+      "description": "Graduation Announcements: helps you shape the prompt for your graduation announcement — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "graduation announcement",
@@ -1734,7 +1734,7 @@
     {
       "name": "easter-card",
       "source": "./easter-card",
-      "description": "Easter cards with your greeting, your message and your signature in the design, religious or not, in the look you choose.",
+      "description": "Easter Card Maker: helps you shape the prompt for your easter card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "easter card",
@@ -1749,7 +1749,7 @@
     {
       "name": "easter-greeting",
       "source": "./easter-greeting",
-      "description": "Happy Easter images with your own greeting written in the picture, religious or not, ready to send in chats and share on social media.",
+      "description": "Easter Greeting Images: helps you shape the prompt for your easter greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "happy easter images",
@@ -1764,7 +1764,7 @@
     {
       "name": "easter-coloring",
       "source": "./easter-coloring",
-      "description": "Printable Easter coloring pages with clean black outlines on white: bunnies, painted eggs, chicks, spring flowers and baskets, simple or detailed.",
+      "description": "Easter Coloring Pages: helps you shape the prompt for your easter coloring — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "easter coloring pages",
@@ -1779,7 +1779,7 @@
     {
       "name": "halloween-costume",
       "source": "./halloween-costume",
-      "description": "Try a Halloween look on your own selfie in your MegaScenes library: the same face dressed as a witch, a vampire, a pirate or a friendly ghost, spooky and fun.",
+      "description": "Halloween Costume Photos: helps you shape the prompt for your halloween costume — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "halloween costume ideas",
@@ -1794,7 +1794,7 @@
     {
       "name": "pumpkin-stencil",
       "source": "./pumpkin-stencil",
-      "description": "Pumpkin carving stencils to print and trace onto your pumpkin: a spooky face, a black cat, a bat or a haunted house, in solid black shapes on white.",
+      "description": "Pumpkin Carving Stencils: helps you shape the prompt for your pumpkin stencil — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "pumpkin carving stencils",
@@ -1809,7 +1809,7 @@
     {
       "name": "halloween-coloring",
       "source": "./halloween-coloring",
-      "description": "Printable Halloween coloring pages with clean black outlines on white: friendly ghosts, pumpkins, black cats and haunted houses, spooky and fun.",
+      "description": "Halloween Coloring Pages: helps you shape the prompt for your halloween coloring — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "halloween coloring pages",
@@ -1824,7 +1824,7 @@
     {
       "name": "retirement-card",
       "source": "./retirement-card",
-      "description": "Retirement cards for a colleague, a friend or a parent, with their name, the years of work, your message and your signatures in the design.",
+      "description": "Retirement Card Maker: helps you shape the prompt for your retirement card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "retirement card",
@@ -1839,7 +1839,7 @@
     {
       "name": "baby-shower-invitation",
       "source": "./baby-shower-invitation",
-      "description": "Baby shower invitations with the parent-to-be's name, the date, the time and the place on them, in the theme you choose.",
+      "description": "Baby Shower Invitations: helps you shape the prompt for your baby shower invitation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "baby shower invitation",
@@ -1854,7 +1854,7 @@
     {
       "name": "anniversary-invitation",
       "source": "./anniversary-invitation",
-      "description": "Invitations to a wedding anniversary party with the couple's names, the years together, the date and the place on them, from a silver 25th to a golden 50th.",
+      "description": "Anniversary Party Invitations: helps you shape the prompt for your anniversary invitation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "anniversary invitation",
@@ -1869,7 +1869,7 @@
     {
       "name": "graduation-photoshoot",
       "source": "./graduation-photoshoot",
-      "description": "Graduation photos of yourself from your own selfie in your MegaScenes library: the same face in a cap and gown, on a campus lawn, tossing the cap or holding a diploma.",
+      "description": "Graduation Photoshoot: helps you shape the prompt for your graduation photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "graduation photoshoot",
@@ -1884,7 +1884,7 @@
     {
       "name": "mothers-day-song",
       "source": "./mothers-day-song",
-      "description": "An original Mother's Day song with vocals for your mom or grandma: her name, your memories together and what she means to you.",
+      "description": "Mother's Day Song Maker: helps you shape the prompt for your mothers day song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "mothers day song",
@@ -1899,7 +1899,7 @@
     {
       "name": "fathers-day-song",
       "source": "./fathers-day-song",
-      "description": "An original Father's Day song with vocals for your dad or grandpa: his name, your memories together and what he means to you.",
+      "description": "Father's Day Song Maker: helps you shape the prompt for your fathers day song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "fathers day song",
@@ -1914,7 +1914,7 @@
     {
       "name": "graduation-song",
       "source": "./graduation-song",
-      "description": "An original graduation song with vocals for the graduate: their name, their school or degree and the memories of these years.",
+      "description": "Graduation Song Maker: helps you shape the prompt for your graduation song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "graduation song",
@@ -1929,7 +1929,7 @@
     {
       "name": "song-for-child",
       "source": "./song-for-child",
-      "description": "An original song with vocals for your son or daughter, with their name and the things they love, upbeat to dance to or gentle to sing together.",
+      "description": "Song for Your Child: helps you shape the prompt for your song for child — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "song for my daughter",
@@ -1944,7 +1944,7 @@
     {
       "name": "mothers-day-video",
       "source": "./mothers-day-video",
-      "description": "A short Mother's Day video with gentle music for your mom: a tender scene of flowers, a garden or a sunrise, with an optional line spoken in the video.",
+      "description": "Mother's Day Video Maker: helps you shape the prompt for your mothers day video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "mothers day video",
@@ -1959,7 +1959,7 @@
     {
       "name": "in-loving-memory",
       "source": "./in-loving-memory",
-      "description": "Memorial cards, funeral program covers and remembrance signs in loving memory of someone, with their name, the dates and the words you choose.",
+      "description": "In Loving Memory: helps you shape the prompt for your in loving memory — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "in loving memory card",
@@ -1974,7 +1974,7 @@
     {
       "name": "animate-drawing",
       "source": "./animate-drawing",
-      "description": "A drawing brought to life: a photo or scan of a hand-drawn picture in your MegaScenes library, turned into a short animation that keeps the same lines, colors and paper.",
+      "description": "Animate a Drawing: helps you shape the prompt for your animate drawing — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "animate a drawing",
@@ -1989,7 +1989,7 @@
     {
       "name": "storybook",
       "source": "./storybook",
-      "description": "A short picture book illustrated page by page, with the same characters and the same style on every page, from a story you write in the chat.",
+      "description": "Storybook Maker: helps you shape the prompt for your storybook — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "storybook maker",
@@ -2004,7 +2004,7 @@
     {
       "name": "bedtime-story",
       "source": "./bedtime-story",
-      "description": "A bedtime story recorded in a calm, warm voice, to play at night: a story you write together with Claude or one of your own.",
+      "description": "Bedtime Story Maker: helps you shape the prompt for your bedtime story — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
       "category": "media",
       "keywords": [
         "bedtime story generator",

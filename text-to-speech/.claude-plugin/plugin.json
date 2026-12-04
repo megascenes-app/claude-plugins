@@ -3,7 +3,7 @@
   "name": "text-to-speech",
   "displayName": "Text to Speech",
   "version": "1.0.0",
-  "description": "Text to speech: turn a script into natural voice-overs and narration in many voices and languages, delivered as audio files for videos, ads, podcasts and audiobooks.",
+  "description": "Text to Speech: helps you shape the prompt for your text to speech — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

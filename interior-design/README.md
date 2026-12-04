@@ -1,11 +1,16 @@
 # Interior Design
 
-Interior design: redesign a room in the style you want, from a photo of the room in your MegaScenes library or from a description. Living rooms, bedrooms, kitchens, bathrooms and offices.
+# Interior Design
 
-## What it does
-Pick a photo of the room from your MegaScenes library and name the style, or just describe the room. Claude tells you the price and makes the new design, keeping the walls, windows and layout of your photo.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your interior design: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished interior design with your credits.
+
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished interior design with your credits.
+
+Limits: the finished interior design runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

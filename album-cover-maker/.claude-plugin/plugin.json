@@ -3,7 +3,7 @@
   "name": "album-cover-maker",
   "displayName": "Album Cover Maker",
   "version": "1.0.0",
-  "description": "Album cover maker: square cover art for albums, EPs and singles, delivered with the artist name and title, ready for Spotify and other streaming platforms.",
+  "description": "Album Cover Maker: helps you shape the prompt for your album cover maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

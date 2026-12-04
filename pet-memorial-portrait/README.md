@@ -1,13 +1,16 @@
 # Pet Memorial Portraits
 
-A memorial portrait to remember a pet you lost from its photo in your MegaScenes library: in a sunlit meadow, under a rainbow or among the stars, keeping its breed and markings.
+# Pet Memorial Portraits
 
-## What it does
-Pick a photo of your dog, cat or any animal from your MegaScenes library and choose the scene and the style: a sunlit meadow, a rainbow bridge, among the stars, with soft angel wings, in soft watercolor, oil painting, pastel or photo. Add its name if you like. You get a gentle portrait that keeps its breed, colors and markings, portrait or square. For a print to frame, a keepsake, a card for the family or a post to remember them. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your pet memorial portrait: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished pet memorial portrait with your credits.
 
-Limitations: one pet photo per portrait, already in your MegaScenes library; attachments from the chat are not passed to the plugin. A name is passed to the model as written, so check the lettering in the result. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished pet memorial portrait with your credits.
+
+Limits: the finished pet memorial portrait runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

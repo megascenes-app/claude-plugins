@@ -3,7 +3,7 @@
   "name": "professional-headshots",
   "displayName": "Professional Headshots",
   "version": "1.0.0",
-  "description": "Professional headshots: a studio headshot of yourself from your own photo in your MegaScenes library, with the same face and the outfit and background you pick, for profiles and resumes.",
+  "description": "Professional Headshots: helps you shape the prompt for your professional headshots — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

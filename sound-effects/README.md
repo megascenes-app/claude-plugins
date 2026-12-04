@@ -1,13 +1,16 @@
 # Sound Effects
 
-Sound effects generator: describe a whoosh, footsteps, rain ambience, foley or a UI click and get the SFX file delivered in seconds, for videos, games, apps and podcasts.
+# Sound Effects
 
-## What it does
-Describe the sound and its length. Claude tells you the price and creates it in your account.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your sound effects: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished sound effects with your credits.
 
-From 1 to 22 seconds per effect.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished sound effects with your credits.
+
+Limits: the finished sound effects runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

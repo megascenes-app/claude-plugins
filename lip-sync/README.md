@@ -1,13 +1,16 @@
 # Lip Sync
 
-Video lip-sync, from your MegaScenes library to an audio track: the same video, with the mouth matched to the new words.
+# Lip Sync
 
-## What it does
-Pick a video of a face and an audio track from your MegaScenes library, and get the same video with the lips matched to the new audio. Useful for dubbing, replacing a line of dialogue or a translated version of your own clip. For dubbing, voice-overs, explainers and short social clips. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your lip sync: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished lip sync with your credits.
 
-Limitations: for videos of yourself or of people who agreed to it; it does not make a real or famous person appear to say words they did not say. The video and the audio must already be in your MegaScenes library; attachments from the chat are not passed to the plugin. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished lip sync with your credits.
+
+Limits: the finished lip sync runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

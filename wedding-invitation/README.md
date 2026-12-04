@@ -1,13 +1,16 @@
 # Wedding Invitations
 
-Wedding invitations, save the dates, RSVP and thank-you cards with the couple's names, the date and the venue, in the style you choose.
+# Wedding Invitations
 
-## What it does
-Give the couple's names, the date and the venue you want printed, the card and the style: elegant floral, minimal modern, rustic, boho, classic, gold foil, watercolor. Choose an invitation, a save the date, an RSVP card or a thank-you card. You get the card with your words set in the design, portrait to print or tall to send from your phone. Give only the words you want printed: no guest list or contact details are needed. For couples, families and wedding organizers. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your wedding invitation: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished wedding invitation with your credits.
 
-Limitations: designs as image files; your text is passed to the model as written, so check the lettering in the result. It does not send the invitations, keep guest lists or collect replies. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished wedding invitation with your credits.
+
+Limits: the finished wedding invitation runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

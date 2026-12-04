@@ -1,13 +1,16 @@
 # 3D Animation
 
-3D animation: a short clip in the look of a 3D animated film, from a description or a picture in your MegaScenes library, with stylized characters, soft lighting and a cinematic camera.
+# 3D Animation
 
-## What it does
-Describe the scene and the characters, or pick a picture from your MegaScenes library to start from. Claude tells you the price and makes the clip.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your 3d animation: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished 3d animation with your credits.
 
-Clips of a few seconds; ask for a vertical, square or wide frame.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished 3d animation with your credits.
+
+Limits: the finished 3d animation runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

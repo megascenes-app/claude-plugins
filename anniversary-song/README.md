@@ -1,13 +1,16 @@
 # Anniversary Song Maker
 
-An original anniversary song with vocals about the two of you: your names, the years together and the moments you shared, in the style you choose.
+# Anniversary Song Maker
 
-## What it does
-Give the names to sing, the years you are celebrating, a few moments you shared and the style: a romantic ballad, acoustic, soul, country, jazz, pop, with a female or male lead or a duet. You get an original anniversary song with vocals as an audio file, with lyrics written from your names and memories or the lyrics you give. The voice sings the names you give. For a gift to your partner, your parents' milestone anniversary, a toast or a video message. Claude tells you the price first and delivers it in your MegaScenes account when you say yes.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
+Helps you shape the prompt for your anniversary song: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished anniversary song with your credits.
 
-Limitations: original songs; it does not imitate a real singer's voice or copy an existing song or artist. Making a file needs a signed-in MegaScenes account and runs in it; nothing is made until you confirm. Not for sexual or adult content or for real people's likeness. Files are saved in your MegaScenes library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished anniversary song with your credits.
+
+Limits: the finished anniversary song runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:

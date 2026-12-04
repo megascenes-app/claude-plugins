@@ -1,13 +1,16 @@
 # Video Editor
 
-Video editor: edit a video from your MegaScenes library with a prompt. Restyle it, swap objects or the background, reframe it to 9:16 or 1:1, extend it with new footage, or lip-sync it to a voice track.
+# Video Editor
 
-## What it does
-Pick a video from your MegaScenes library (upload one in the Studio, or make one with the Video plugin) and say what to change: turn it into a watercolor or anime look, replace the car with a bicycle, put the scene in the snow, reframe a landscape clip for reels, add five more seconds, or match the lips to a voice-over.
 
-**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first. Most edits are priced by the length of the source video.
+Helps you shape the prompt for your video editor: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished video editor with your credits.
 
-Starts from a video in your MegaScenes library: upload one in the Studio, or make one first. Lip sync also takes an audio file from the library.
+## How it works
+1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
+2. The price check runs on the brief at no cost, so you see the credits before anything starts.
+3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished video editor with your credits.
+
+Limits: the finished video editor runs in your MegaScenes account with your credits.
 
 ## Install
 In Claude Code:

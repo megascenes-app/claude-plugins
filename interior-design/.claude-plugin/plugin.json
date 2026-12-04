@@ -3,7 +3,7 @@
   "name": "interior-design",
   "displayName": "Interior Design",
   "version": "1.0.0",
-  "description": "Interior design: redesign a room in the style you want, from a photo of the room in your MegaScenes library or from a description. Living rooms, bedrooms, kitchens, bathrooms and offices.",
+  "description": "Interior Design: helps you shape the prompt for your interior design — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

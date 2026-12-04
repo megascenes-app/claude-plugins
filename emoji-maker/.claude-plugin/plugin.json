@@ -3,7 +3,7 @@
   "name": "emoji-maker",
   "displayName": "Emoji Maker",
   "version": "1.0.0",
-  "description": "Emoji maker: custom emoji delivered from your description in the glossy emoji look, for Slack, Discord and chats.",
+  "description": "Emoji Maker: helps you shape the prompt for your emoji maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"
