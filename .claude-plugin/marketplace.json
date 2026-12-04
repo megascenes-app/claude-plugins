@@ -13,7 +13,7 @@
     {
       "name": "megascenes",
       "source": "./megascenes",
-      "description": "Images, videos, voice-overs and music from 140+ models (Veo, Kling, Seedance, Nano Banana, ElevenLabs) in one place, with the exact price before every run. Generated in your MegaScenes account.",
+      "description": "Images, videos, voice-overs and music in one place, with the exact price before every run. Handled directly in your MegaScenes account.",
       "category": "media",
       "keywords": [
         "image",
@@ -28,7 +28,7 @@
     {
       "name": "image",
       "source": "./image",
-      "description": "Create images from a description: photos, pictures, illustrations, art, characters and scenes in any aspect ratio. Generated in seconds and saved to your MegaScenes library.",
+      "description": "Images from a description: photos, pictures, illustrations, art, characters and scenes in any aspect ratio. Delivered in seconds and saved to your MegaScenes library.",
       "category": "media",
       "keywords": [
         "image",
@@ -43,7 +43,7 @@
     {
       "name": "video",
       "source": "./video",
-      "description": "Create short video clips from a description of the scene and camera: reels, TikToks, shorts, ads, intros and stories. Generated with Kling, Veo, Seedance, Wan and more.",
+      "description": "Short video clips from a description of the scene and camera: reels, TikToks, shorts, ads, intros and stories.",
       "category": "media",
       "keywords": [
         "video",
@@ -58,7 +58,7 @@
     {
       "name": "logo-maker",
       "source": "./logo-maker",
-      "description": "Logo maker: design logo concepts from your brand name, business, style and colors. Up to four options per run, generated as image files you can download.",
+      "description": "Logo maker: design logo concepts from your brand name, business, style and colors. Up to four options per run, delivered as image files you can download.",
       "category": "media",
       "keywords": [
         "logo",
@@ -73,7 +73,7 @@
     {
       "name": "image-to-video",
       "source": "./image-to-video",
-      "description": "Image to video: animate a photo or picture from your MegaScenes library into a short clip with the motion and camera move you describe, generated in a few minutes.",
+      "description": "Image to video: animate a photo or picture from your MegaScenes library into a short clip with the motion and camera move you describe, delivered in a few minutes.",
       "category": "media",
       "keywords": [
         "image to video",
@@ -103,7 +103,7 @@
     {
       "name": "text-to-speech",
       "source": "./text-to-speech",
-      "description": "Text to speech: turn a script into natural voice-overs and narration in many voices and languages, generated as audio files for videos, ads, podcasts and audiobooks.",
+      "description": "Text to speech: turn a script into natural voice-overs and narration in many voices and languages, delivered as audio files for videos, ads, podcasts and audiobooks.",
       "category": "media",
       "keywords": [
         "text to speech",
@@ -118,7 +118,7 @@
     {
       "name": "music",
       "source": "./music",
-      "description": "Create original background music and soundtracks from a description of genre, mood, instruments and tempo, generated as audio files for videos, podcasts, games and ads.",
+      "description": "Original background music and soundtracks from a description of genre, mood, instruments and tempo, delivered as audio files for videos, podcasts, games and ads.",
       "category": "media",
       "keywords": [
         "music",
@@ -133,7 +133,7 @@
     {
       "name": "sound-effects",
       "source": "./sound-effects",
-      "description": "Sound effects generator: describe a whoosh, footsteps, rain ambience, foley or a UI click and get the SFX file generated in seconds, for videos, games, apps and podcasts.",
+      "description": "Sound effects generator: describe a whoosh, footsteps, rain ambience, foley or a UI click and get the SFX file delivered in seconds, for videos, games, apps and podcasts.",
       "category": "media",
       "keywords": [
         "sound effects",
@@ -163,7 +163,7 @@
     {
       "name": "poster",
       "source": "./poster",
-      "description": "Poster and flyer maker: event posters, flyers, sale announcements and menus generated with your headline and details spelled out correctly.",
+      "description": "Poster and flyer maker: event posters, flyers, sale announcements and menus delivered with your headline and details spelled out correctly.",
       "category": "media",
       "keywords": [
         "poster",
@@ -178,7 +178,7 @@
     {
       "name": "sticker-maker",
       "source": "./sticker-maker",
-      "description": "Sticker maker: die-cut stickers of characters, pets, quotes and logos with a white border, kawaii or retro, generated ready to print or share.",
+      "description": "Sticker maker: die-cut stickers of characters, pets, quotes and logos with a white border, kawaii or retro, delivered ready to print or share.",
       "category": "media",
       "keywords": [
         "sticker",
@@ -193,7 +193,7 @@
     {
       "name": "emoji-maker",
       "source": "./emoji-maker",
-      "description": "Emoji maker: custom emoji generated from your description in the glossy emoji look, for Slack, Discord and chats.",
+      "description": "Emoji maker: custom emoji delivered from your description in the glossy emoji look, for Slack, Discord and chats.",
       "category": "media",
       "keywords": [
         "emoji",
@@ -208,7 +208,7 @@
     {
       "name": "pixel-art-maker",
       "source": "./pixel-art-maker",
-      "description": "Pixel art maker: 8-bit, 16-bit and isometric pixel art, game sprites, items and retro scenes generated from your description.",
+      "description": "Pixel art maker: 8-bit, 16-bit and isometric pixel art, game sprites, items and retro scenes delivered from your description.",
       "category": "media",
       "keywords": [
         "pixel art",
@@ -223,7 +223,7 @@
     {
       "name": "tattoo-generator",
       "source": "./tattoo-generator",
-      "description": "Tattoo generator: your idea turned into clean tattoo flash art in fine line, traditional, blackwork, Japanese or geometric style, generated as designs to take to your artist.",
+      "description": "Tattoo generator: your idea turned into clean tattoo flash art in fine line, traditional, blackwork, Japanese or geometric style, delivered as designs to take to your artist.",
       "category": "media",
       "keywords": [
         "tattoo",
@@ -238,7 +238,7 @@
     {
       "name": "character-creator",
       "source": "./character-creator",
-      "description": "Character creator: original characters for stories, games, comics and OCs, generated as portraits, full body art or turnaround sheets.",
+      "description": "Character creator: original characters for stories, games, comics and OCs, delivered as portraits, full body art or turnaround sheets.",
       "category": "media",
       "keywords": [
         "character",
@@ -253,7 +253,7 @@
     {
       "name": "avatar-maker",
       "source": "./avatar-maker",
-      "description": "Avatar maker: profile picture avatars (PFP) generated from a description in 3D cartoon, anime, flat, comic or pixel styles.",
+      "description": "Avatar maker: profile picture avatars (PFP) delivered from a description in 3D cartoon, anime, flat, comic or pixel styles.",
       "category": "media",
       "keywords": [
         "avatar",
@@ -268,7 +268,7 @@
     {
       "name": "meme",
       "source": "./meme",
-      "description": "Meme generator: original meme images about any situation, generated with your top and bottom captions spelled out.",
+      "description": "Meme generator: original meme images about any situation, delivered with your top and bottom captions spelled out.",
       "category": "media",
       "keywords": [
         "meme",
@@ -283,7 +283,7 @@
     {
       "name": "thumbnail-maker",
       "source": "./thumbnail-maker",
-      "description": "Thumbnail maker: eye-catching 16:9 YouTube thumbnails generated from your video title, with bold text on the image.",
+      "description": "Thumbnail maker: eye-catching 16:9 YouTube thumbnails delivered from your video title, with bold text on the image.",
       "category": "media",
       "keywords": [
         "thumbnail",
@@ -298,7 +298,7 @@
     {
       "name": "coloring-page-maker",
       "source": "./coloring-page-maker",
-      "description": "Coloring page maker: printable coloring pages of any subject, simple for kids or detailed mandalas for adults, generated ready to print.",
+      "description": "Coloring page maker: printable coloring pages of any subject, simple for kids or detailed mandalas for adults, delivered ready to print.",
       "category": "media",
       "keywords": [
         "coloring page",
@@ -313,7 +313,7 @@
     {
       "name": "song",
       "source": "./song",
-      "description": "Song maker: an original song with vocals, generated from a theme or your own lyrics in the genre and mood you choose.",
+      "description": "Song maker: an original song with vocals, delivered from a theme or your own lyrics in the genre and mood you choose.",
       "category": "media",
       "keywords": [
         "song",
@@ -328,7 +328,7 @@
     {
       "name": "beat",
       "source": "./beat",
-      "description": "Beat maker: instrumental hip hop, trap, lo-fi, drill, afrobeats and house beats generated at the tempo and mood you choose.",
+      "description": "Beat maker: instrumental hip hop, trap, lo-fi, drill, afrobeats and house beats delivered at the tempo and mood you choose.",
       "category": "media",
       "keywords": [
         "beat",
@@ -343,7 +343,7 @@
     {
       "name": "book-cover-maker",
       "source": "./book-cover-maker",
-      "description": "Book cover maker: covers for novels, ebooks and self-published KDP books, generated with your title and author name spelled out.",
+      "description": "Book cover maker: covers for novels, ebooks and self-published KDP books, delivered with your title and author name spelled out.",
       "category": "media",
       "keywords": [
         "book cover",
@@ -358,7 +358,7 @@
     {
       "name": "album-cover-maker",
       "source": "./album-cover-maker",
-      "description": "Album cover maker: square cover art for albums, EPs and singles, generated with the artist name and title, ready for Spotify and other streaming platforms.",
+      "description": "Album cover maker: square cover art for albums, EPs and singles, delivered with the artist name and title, ready for Spotify and other streaming platforms.",
       "category": "media",
       "keywords": [
         "album cover",
@@ -373,7 +373,7 @@
     {
       "name": "invitation-maker",
       "source": "./invitation-maker",
-      "description": "Invitation maker: wedding, birthday, baby shower and party invitations and greeting cards, generated with your details spelled out.",
+      "description": "Invitation maker: wedding, birthday, baby shower and party invitations and greeting cards, delivered with your details spelled out.",
       "category": "media",
       "keywords": [
         "invitation",
@@ -835,7 +835,7 @@
     {
       "name": "lip-sync",
       "source": "./lip-sync",
-      "description": "Lip-sync a video from your MegaScenes library to an audio track: the same video, with the mouth matched to the new words.",
+      "description": "Video lip-sync, from your MegaScenes library to an audio track: the same video, with the mouth matched to the new words.",
       "category": "media",
       "keywords": [
         "lip sync",
@@ -850,7 +850,7 @@
     {
       "name": "christmas-card",
       "source": "./christmas-card",
-      "description": "Design Christmas cards with your own message and names in the design, in the style you choose.",
+      "description": "Christmas cards with your own message and names in the design, in the style you choose.",
       "category": "media",
       "keywords": [
         "christmas card",
@@ -865,7 +865,7 @@
     {
       "name": "christmas-greeting",
       "source": "./christmas-greeting",
-      "description": "Create Merry Christmas images with your own wish written in the picture, ready to share in chats and on social media.",
+      "description": "Merry Christmas images with your own wish written in the picture, ready to share in chats and on social media.",
       "category": "media",
       "keywords": [
         "merry christmas images",
@@ -880,7 +880,7 @@
     {
       "name": "christmas-wallpaper",
       "source": "./christmas-wallpaper",
-      "description": "Create Christmas wallpapers and backgrounds for your phone or computer, in the scene and style you choose.",
+      "description": "Christmas wallpapers and backgrounds for your phone or computer, in the scene and style you choose.",
       "category": "media",
       "keywords": [
         "christmas wallpaper",
@@ -895,7 +895,7 @@
     {
       "name": "christmas-coloring",
       "source": "./christmas-coloring",
-      "description": "Create printable Christmas coloring pages with clean black outlines on white, simple for little hands or detailed for adults.",
+      "description": "Printable Christmas coloring pages with clean black outlines on white, simple for little hands or detailed for adults.",
       "category": "media",
       "keywords": [
         "christmas coloring pages",
@@ -910,7 +910,7 @@
     {
       "name": "christmas-clipart",
       "source": "./christmas-clipart",
-      "description": "Create Christmas clipart and stickers on a clean background: ornaments, snowmen, holly, gifts and more, in the style you choose.",
+      "description": "Christmas clipart and stickers on a clean background: ornaments, snowmen, holly, gifts and more, in the style you choose.",
       "category": "media",
       "keywords": [
         "christmas clipart",
@@ -925,7 +925,7 @@
     {
       "name": "santa-letter",
       "source": "./santa-letter",
-      "description": "Create a printable letter from Santa with the first name and the good deeds you choose, for parents preparing a Christmas surprise.",
+      "description": "A printable letter from Santa with the first name and the good deeds you choose, for parents preparing a Christmas surprise.",
       "category": "media",
       "keywords": [
         "letter from santa",
@@ -940,7 +940,7 @@
     {
       "name": "santa-video",
       "source": "./santa-video",
-      "description": "Create a short video of Santa saying a message you write, with a first name, for parents preparing a Christmas surprise.",
+      "description": "A short video of Santa saying a message you write, with a first name, for parents preparing a Christmas surprise.",
       "category": "media",
       "keywords": [
         "video from santa",
@@ -955,7 +955,7 @@
     {
       "name": "christmas-photoshoot",
       "source": "./christmas-photoshoot",
-      "description": "Create Christmas photos of yourself from your own photo in your MegaScenes library: the same face by the tree, in the snow or in a cozy sweater.",
+      "description": "Christmas photos of yourself from your own photo in your MegaScenes library: the same face by the tree, in the snow or in a cozy sweater.",
       "category": "media",
       "keywords": [
         "christmas photoshoot",
@@ -970,7 +970,7 @@
     {
       "name": "christmas-family-portrait",
       "source": "./christmas-family-portrait",
-      "description": "Create a Christmas family portrait from your family photos in your MegaScenes library, each person with their own face, by the tree or in the snow.",
+      "description": "A Christmas family portrait from your family photos in your MegaScenes library, each person with their own face, by the tree or in the snow.",
       "category": "media",
       "keywords": [
         "christmas family portrait",
@@ -984,7 +984,7 @@
     {
       "name": "christmas-pet-portrait",
       "source": "./christmas-pet-portrait",
-      "description": "Turn a photo of your pet from your MegaScenes library into a Christmas portrait: a Santa hat, a cozy sweater, by the tree, keeping its breed and markings.",
+      "description": "A Christmas portrait from your pet's photo in your MegaScenes library: a Santa hat, a cozy sweater, by the tree, keeping its breed and markings.",
       "category": "media",
       "keywords": [
         "christmas pet portrait",
@@ -999,7 +999,7 @@
     {
       "name": "christmas-song",
       "source": "./christmas-song",
-      "description": "Create an original Christmas song with vocals about your family, your names and your memories, in the style you choose.",
+      "description": "An original Christmas song with vocals about your family, your names and your memories, in the style you choose.",
       "category": "media",
       "keywords": [
         "christmas song",
@@ -1014,7 +1014,7 @@
     {
       "name": "new-year-card",
       "source": "./new-year-card",
-      "description": "Design New Year cards with your own wish and names in the design, for 2027 and beyond, in the style you choose.",
+      "description": "New Year cards with your own wish and names in the design, for 2027 and beyond, in the style you choose.",
       "category": "media",
       "keywords": [
         "new year card",
@@ -1029,7 +1029,7 @@
     {
       "name": "thanksgiving-card",
       "source": "./thanksgiving-card",
-      "description": "Design Thanksgiving cards with your greeting, your message and your signature in the design, in the look you choose.",
+      "description": "Thanksgiving cards with your greeting, your message and your signature in the design, in the look you choose.",
       "category": "media",
       "keywords": [
         "thanksgiving card",
@@ -1044,7 +1044,7 @@
     {
       "name": "thanksgiving-greeting",
       "source": "./thanksgiving-greeting",
-      "description": "Create Happy Thanksgiving images with your own greeting written in the picture, ready to send in chats and share on social media.",
+      "description": "Happy Thanksgiving images with your own greeting written in the picture, ready to send in chats and share on social media.",
       "category": "media",
       "keywords": [
         "happy thanksgiving images",
@@ -1059,7 +1059,7 @@
     {
       "name": "birthday-card",
       "source": "./birthday-card",
-      "description": "Design birthday cards with the name, your message and your signature in the design, in the look you choose.",
+      "description": "Birthday cards with the name, your message and your signature in the design, in the look you choose.",
       "category": "media",
       "keywords": [
         "birthday card maker",
@@ -1074,7 +1074,7 @@
     {
       "name": "birthday-invitation",
       "source": "./birthday-invitation",
-      "description": "Design birthday party invitations with the name, the date, the time and the place on them, in the party theme you choose.",
+      "description": "Birthday party invitations with the name, the date, the time and the place on them, in the party theme you choose.",
       "category": "media",
       "keywords": [
         "birthday invitation maker",
@@ -1089,7 +1089,7 @@
     {
       "name": "birthday-song",
       "source": "./birthday-song",
-      "description": "Create an original birthday song with vocals that sings the name of the person you celebrate, with your memories and inside jokes, in the style you choose.",
+      "description": "An original birthday song with vocals that sings the name of the person you celebrate, with your memories and inside jokes, in the style you choose.",
       "category": "media",
       "keywords": [
         "birthday song with name",
@@ -1104,7 +1104,7 @@
     {
       "name": "hanukkah-card",
       "source": "./hanukkah-card",
-      "description": "Design Hanukkah cards with your greeting, your message and your signature in the design, with the menorah, a dreidel or the Star of David drawn with care.",
+      "description": "Hanukkah cards with your greeting, your message and your signature in the design, with the menorah, a dreidel or the Star of David drawn with care.",
       "category": "media",
       "keywords": [
         "hanukkah card",
@@ -1119,7 +1119,7 @@
     {
       "name": "hanukkah-greeting",
       "source": "./hanukkah-greeting",
-      "description": "Create Happy Hanukkah images with your own greeting written in the picture and the lights of the menorah drawn with care, ready to send in chats and share on social media.",
+      "description": "Happy Hanukkah images with your own greeting written in the picture and the lights of the menorah drawn with care, ready to send in chats and share on social media.",
       "category": "media",
       "keywords": [
         "happy hanukkah images",
@@ -1134,7 +1134,7 @@
     {
       "name": "birthday-video",
       "source": "./birthday-video",
-      "description": "Make a short birthday video with music and sound: a festive scene in the party theme you pick, with an optional line spoken or sung in it.",
+      "description": "A short birthday video with music and sound: a festive scene in the party theme you pick, with an optional line spoken or sung in it.",
       "category": "media",
       "keywords": [
         "birthday video maker",
@@ -1149,7 +1149,7 @@
     {
       "name": "birthday-photoshoot",
       "source": "./birthday-photoshoot",
-      "description": "Create birthday photos of yourself from your own photo in your MegaScenes library: the same face with balloons, a cake and candles or a glam party backdrop.",
+      "description": "Birthday photos of yourself from your own photo in your MegaScenes library: the same face with balloons, a cake and candles or a glam party backdrop.",
       "category": "media",
       "keywords": [
         "birthday photoshoot",
@@ -1164,7 +1164,7 @@
     {
       "name": "birthday-greeting",
       "source": "./birthday-greeting",
-      "description": "Create Happy Birthday images with your own greeting written in the picture, ready to send in chats and share on social media.",
+      "description": "Happy Birthday images with your own greeting written in the picture, ready to send in chats and share on social media.",
       "category": "media",
       "keywords": [
         "happy birthday images",
@@ -1179,7 +1179,7 @@
     {
       "name": "birthday-printables",
       "source": "./birthday-printables",
-      "description": "Design birthday party printables in one matching theme: cupcake toppers, gift tags, food labels, place cards and signs, as a sheet to print and cut.",
+      "description": "Birthday party printables in one matching theme: cupcake toppers, gift tags, food labels, place cards and signs, as a sheet to print and cut.",
       "category": "media",
       "keywords": [
         "birthday printables",
@@ -1194,7 +1194,7 @@
     {
       "name": "birthday-cake",
       "source": "./birthday-cake",
-      "description": "Design a birthday cake as a picture to show your baker or to inspire your own baking: tiers, colors, decorations and the words on the cake.",
+      "description": "A birthday cake as a picture to show your baker or to inspire your own baking: tiers, colors, decorations and the words on the cake.",
       "category": "media",
       "keywords": [
         "birthday cake design",
@@ -1209,7 +1209,7 @@
     {
       "name": "birthday-coloring",
       "source": "./birthday-coloring",
-      "description": "Create printable birthday coloring pages with clean black outlines on white: cakes, balloons, presents and party animals, with a name if you like.",
+      "description": "Printable birthday coloring pages with clean black outlines on white: cakes, balloons, presents and party animals, with a name if you like.",
       "category": "media",
       "keywords": [
         "birthday coloring pages",
@@ -1224,7 +1224,7 @@
     {
       "name": "new-year-greeting",
       "source": "./new-year-greeting",
-      "description": "Create Happy New Year images with your own wishes and the year written in the picture, ready to send in chats and share on social media.",
+      "description": "Happy New Year images with your own wishes and the year written in the picture, ready to send in chats and share on social media.",
       "category": "media",
       "keywords": [
         "happy new year images 2027",
@@ -1239,7 +1239,7 @@
     {
       "name": "new-year-photoshoot",
       "source": "./new-year-photoshoot",
-      "description": "Create New Year's Eve photos of yourself from your own selfie in your MegaScenes library: the same face with fireworks behind you, gold confetti, sparklers or a glam party backdrop.",
+      "description": "New Year's Eve photos of yourself from your own selfie in your MegaScenes library: the same face with fireworks behind you, gold confetti, sparklers or a glam party backdrop.",
       "category": "media",
       "keywords": [
         "new year photoshoot",
@@ -1254,7 +1254,7 @@
     {
       "name": "new-year-video",
       "source": "./new-year-video",
-      "description": "Make a short Happy New Year video with music and sound to send to the people you care about: fireworks, a countdown, confetti and an optional line spoken in the video.",
+      "description": "A short Happy New Year video with music and sound to send to the people you care about: fireworks, a countdown, confetti and an optional line spoken in the video.",
       "category": "media",
       "keywords": [
         "happy new year video",
@@ -1269,7 +1269,7 @@
     {
       "name": "birthday-banner",
       "source": "./birthday-banner",
-      "description": "Design birthday banners with your greeting and the name in the colors of the party, to print and hang or to show on a screen.",
+      "description": "Birthday banners with your greeting and the name in the colors of the party, to print and hang or to show on a screen.",
       "category": "media",
       "keywords": [
         "birthday banner maker",
@@ -1284,7 +1284,7 @@
     {
       "name": "wedding-invitation",
       "source": "./wedding-invitation",
-      "description": "Design wedding invitations, save the dates, RSVP and thank-you cards with the couple's names, the date and the venue, in the style you choose.",
+      "description": "Wedding invitations, save the dates, RSVP and thank-you cards with the couple's names, the date and the venue, in the style you choose.",
       "category": "media",
       "keywords": [
         "wedding invitation maker",
@@ -1299,7 +1299,7 @@
     {
       "name": "wedding-photoshoot",
       "source": "./wedding-photoshoot",
-      "description": "Create pre-wedding and wedding photos of the two of you from your own photos in your MegaScenes library: the same faces on a beach at sunset, in a vineyard or in a city at night.",
+      "description": "Pre-wedding and wedding photos of the two of you from your own photos in your MegaScenes library: the same faces on a beach at sunset, in a vineyard or in a city at night.",
       "category": "media",
       "keywords": [
         "wedding photoshoot",
@@ -1314,7 +1314,7 @@
     {
       "name": "wedding-song",
       "source": "./wedding-song",
-      "description": "Create an original wedding song with vocals about the couple: their names, how they met and their story, in the style you choose.",
+      "description": "An original wedding song with vocals about the couple: their names, how they met and their story, in the style you choose.",
       "category": "media",
       "keywords": [
         "wedding song",
@@ -1329,7 +1329,7 @@
     {
       "name": "anniversary-card",
       "source": "./anniversary-card",
-      "description": "Design anniversary cards with your names, the years together, your message and your signature in the design, in the look you choose.",
+      "description": "Anniversary cards with your names, the years together, your message and your signature in the design, in the look you choose.",
       "category": "media",
       "keywords": [
         "anniversary card maker",
@@ -1344,7 +1344,7 @@
     {
       "name": "anniversary-greeting",
       "source": "./anniversary-greeting",
-      "description": "Create Happy Anniversary images with your own greeting written in the picture, to send to your partner, your parents or friends.",
+      "description": "Happy Anniversary images with your own greeting written in the picture, to send to your partner, your parents or friends.",
       "category": "media",
       "keywords": [
         "happy anniversary images",
@@ -1359,7 +1359,7 @@
     {
       "name": "anniversary-photoshoot",
       "source": "./anniversary-photoshoot",
-      "description": "Create anniversary photos of the two of you from your own photos in your MegaScenes library: the same faces at a candlelit dinner, in Paris at night or recreating your wedding day.",
+      "description": "Anniversary photos of the two of you from your own photos in your MegaScenes library: the same faces at a candlelit dinner, in Paris at night or recreating your wedding day.",
       "category": "media",
       "keywords": [
         "anniversary photoshoot",
@@ -1374,7 +1374,7 @@
     {
       "name": "anniversary-song",
       "source": "./anniversary-song",
-      "description": "Create an original anniversary song with vocals about the two of you: your names, the years together and the moments you shared, in the style you choose.",
+      "description": "An original anniversary song with vocals about the two of you: your names, the years together and the moments you shared, in the style you choose.",
       "category": "media",
       "keywords": [
         "anniversary song",
@@ -1389,7 +1389,7 @@
     {
       "name": "wedding-video",
       "source": "./wedding-video",
-      "description": "Make a short wedding video for an announcement, a save the date or a keepsake: a romantic scene from your description, or a photo of the two of you from your MegaScenes library brought to life.",
+      "description": "A short wedding video for an announcement, a save the date or a keepsake: a romantic scene from your description, or a photo of the two of you from your MegaScenes library brought to life.",
       "category": "media",
       "keywords": [
         "wedding video maker",
@@ -1404,7 +1404,7 @@
     {
       "name": "anniversary-video",
       "source": "./anniversary-video",
-      "description": "Make a short anniversary video for your partner or your parents: a romantic scene from your description, or a photo of the couple from your MegaScenes library brought to life.",
+      "description": "A short anniversary video for your partner or your parents: a romantic scene from your description, or a photo of the couple from your MegaScenes library brought to life.",
       "category": "media",
       "keywords": [
         "anniversary video maker",
@@ -1419,7 +1419,7 @@
     {
       "name": "love-song",
       "source": "./love-song",
-      "description": "Create an original love song with vocals for the person you love: their name, your story and what you love about them, in the style you choose.",
+      "description": "An original love song with vocals for the person you love: their name, your story and what you love about them, in the style you choose.",
       "category": "media",
       "keywords": [
         "love song generator",
@@ -1434,7 +1434,7 @@
     {
       "name": "lullaby",
       "source": "./lullaby",
-      "description": "Create an original lullaby with a soft voice that sings your little one's name, slow and soothing, with music box, piano, guitar or harp, to play at bedtime.",
+      "description": "An original lullaby with a soft voice that sings your little one's name, slow and soothing, with music box, piano, guitar or harp, to play at bedtime.",
       "category": "media",
       "keywords": [
         "lullaby with name",
@@ -1449,7 +1449,7 @@
     {
       "name": "colorize-photos",
       "source": "./colorize-photos",
-      "description": "Bring black and white photos from your MegaScenes library to color: family photos, old portraits, weddings and places, with the same composition and the same people.",
+      "description": "Black and white photos from your MegaScenes library brought back to color: family photos, old portraits, weddings and places, with the same composition and the same people.",
       "category": "media",
       "keywords": [
         "colorize old photos",
@@ -1464,7 +1464,7 @@
     {
       "name": "photo-restoration",
       "source": "./photo-restoration",
-      "description": "Restore old or damaged photos from your MegaScenes library: scratches, tears, creases, stains and faded colors repaired, the same photo with the same people.",
+      "description": "Old or damaged photos from your MegaScenes library, restored: scratches, tears, creases, stains and faded colors repaired, the same photo with the same people.",
       "category": "media",
       "keywords": [
         "photo restoration",
@@ -1479,7 +1479,7 @@
     {
       "name": "pet-memorial-portrait",
       "source": "./pet-memorial-portrait",
-      "description": "Remember a pet you lost with a memorial portrait from its photo in your MegaScenes library: in a sunlit meadow, under a rainbow or among the stars, keeping its breed and markings.",
+      "description": "A memorial portrait to remember a pet you lost from its photo in your MegaScenes library: in a sunlit meadow, under a rainbow or among the stars, keeping its breed and markings.",
       "category": "media",
       "keywords": [
         "pet memorial portrait",
@@ -1494,7 +1494,7 @@
     {
       "name": "dog-photoshoot",
       "source": "./dog-photoshoot",
-      "description": "Give your dog a professional photoshoot from its photo in your MegaScenes library: a studio backdrop, an outfit, a season or a park at golden hour, keeping its breed and markings.",
+      "description": "Professional photoshoot for your dog, from its photo in your MegaScenes library: a studio backdrop, an outfit, a season or a park at golden hour, keeping its breed and markings.",
       "category": "media",
       "keywords": [
         "dog photoshoot",
@@ -1509,7 +1509,7 @@
     {
       "name": "talking-pet-video",
       "source": "./talking-pet-video",
-      "description": "Make your pet talk: a short video from a photo of your dog, cat or any animal in your MegaScenes library, saying the words you write in a funny or sweet voice.",
+      "description": "Your pet talk: a short video from a photo of your dog, cat or any animal in your MegaScenes library, saying the words you write in a funny or sweet voice.",
       "category": "media",
       "keywords": [
         "talking pet video",
@@ -1524,7 +1524,7 @@
     {
       "name": "valentine-card",
       "source": "./valentine-card",
-      "description": "Design Valentine's Day cards with their name, your message and your signature in the design, in the look you choose.",
+      "description": "Valentine's Day cards with their name, your message and your signature in the design, in the look you choose.",
       "category": "media",
       "keywords": [
         "valentine card maker",
@@ -1539,7 +1539,7 @@
     {
       "name": "valentine-coloring",
       "source": "./valentine-coloring",
-      "description": "Create printable Valentine's Day coloring pages with clean black outlines on white: hearts, roses, animals in love, love letters and mandalas, simple or detailed.",
+      "description": "Printable Valentine's Day coloring pages with clean black outlines on white: hearts, roses, animals in love, love letters and mandalas, simple or detailed.",
       "category": "media",
       "keywords": [
         "valentine coloring pages",
@@ -1554,7 +1554,7 @@
     {
       "name": "valentine-wallpaper",
       "source": "./valentine-wallpaper",
-      "description": "Create Valentine's Day wallpapers for your phone or computer: hearts, roses, soft pink skies and candlelight, in the style you choose.",
+      "description": "Valentine's Day wallpapers for your phone or computer: hearts, roses, soft pink skies and candlelight, in the style you choose.",
       "category": "media",
       "keywords": [
         "valentine wallpaper",
@@ -1569,7 +1569,7 @@
     {
       "name": "valentine-photoshoot",
       "source": "./valentine-photoshoot",
-      "description": "Create Valentine's Day photos from your own photos in your MegaScenes library, of yourself or of the two of you: the same faces with roses and candlelight, on a rooftop at sunset or in Paris at night.",
+      "description": "Valentine's Day photos from your own photos in your MegaScenes library, of yourself or of the two of you: the same faces with roses and candlelight, on a rooftop at sunset or in Paris at night.",
       "category": "media",
       "keywords": [
         "valentines day photoshoot",
@@ -1584,7 +1584,7 @@
     {
       "name": "valentine-video",
       "source": "./valentine-video",
-      "description": "Make a short Valentine's Day video to dedicate to the person you love: a romantic scene from your description, or a photo of the two of you from your MegaScenes library brought to life.",
+      "description": "A short Valentine's Day video to dedicate to the person you love: a romantic scene from your description, or a photo of the two of you from your MegaScenes library brought to life.",
       "category": "media",
       "keywords": [
         "valentine video maker",
@@ -1599,7 +1599,7 @@
     {
       "name": "valentine-song",
       "source": "./valentine-song",
-      "description": "Create an original Valentine's Day song with vocals for the person you love: their name, your story and what you love about them, to send on February 14th.",
+      "description": "An original Valentine's Day song with vocals for the person you love: their name, your story and what you love about them, to send on February 14th.",
       "category": "media",
       "keywords": [
         "valentine song",
@@ -1614,7 +1614,7 @@
     {
       "name": "lunar-new-year-greeting",
       "source": "./lunar-new-year-greeting",
-      "description": "Create Lunar New Year greeting images with your own wishes written in the picture, over red lanterns, plum blossoms or the animal of the year, drawn with respect for the tradition.",
+      "description": "Lunar New Year greeting images with your own wishes written in the picture, over red lanterns, plum blossoms or the animal of the year, drawn with respect for the tradition.",
       "category": "media",
       "keywords": [
         "lunar new year images",
@@ -1629,7 +1629,7 @@
     {
       "name": "mothers-day-card",
       "source": "./mothers-day-card",
-      "description": "Design Mother's Day cards for your mom, your grandma or any mother you love, with her name, your message and your signature in the design.",
+      "description": "Mother's Day cards for your mom, your grandma or any mother you love, with her name, your message and your signature in the design.",
       "category": "media",
       "keywords": [
         "mothers day card",
@@ -1644,7 +1644,7 @@
     {
       "name": "mothers-day-greeting",
       "source": "./mothers-day-greeting",
-      "description": "Create Happy Mother's Day images with your own words written in the picture, ready to send to your mom or share on social media.",
+      "description": "Happy Mother's Day images with your own words written in the picture, ready to send to your mom or share on social media.",
       "category": "media",
       "keywords": [
         "happy mothers day images",
@@ -1659,7 +1659,7 @@
     {
       "name": "fathers-day-card",
       "source": "./fathers-day-card",
-      "description": "Design Father's Day cards for your dad, your grandpa or any father you love, with his name, your message and your signature in the design.",
+      "description": "Father's Day cards for your dad, your grandpa or any father you love, with his name, your message and your signature in the design.",
       "category": "media",
       "keywords": [
         "fathers day card",
@@ -1674,7 +1674,7 @@
     {
       "name": "fathers-day-greeting",
       "source": "./fathers-day-greeting",
-      "description": "Create Happy Father's Day images with your own words written in the picture, ready to send to your dad or share on social media.",
+      "description": "Happy Father's Day images with your own words written in the picture, ready to send to your dad or share on social media.",
       "category": "media",
       "keywords": [
         "happy fathers day images",
@@ -1689,7 +1689,7 @@
     {
       "name": "graduation-invitation",
       "source": "./graduation-invitation",
-      "description": "Design graduation party invitations with the graduate's name, the class or degree, the date, the time and the place on them, in the colors you choose.",
+      "description": "Graduation party invitations with the graduate's name, the class or degree, the date, the time and the place on them, in the colors you choose.",
       "category": "media",
       "keywords": [
         "graduation invitation",
@@ -1704,7 +1704,7 @@
     {
       "name": "graduation-card",
       "source": "./graduation-card",
-      "description": "Design graduation cards for the graduate in your life, with their name, your congratulations and your signature in the design.",
+      "description": "Graduation cards for the graduate in your life, with their name, your congratulations and your signature in the design.",
       "category": "media",
       "keywords": [
         "graduation card",
@@ -1719,7 +1719,7 @@
     {
       "name": "graduation-announcement",
       "source": "./graduation-announcement",
-      "description": "Design graduation announcements with the graduate's name, the degree or diploma, the year and the school, to post, print or send to family and friends.",
+      "description": "Graduation announcements with the graduate's name, the degree or diploma, the year and the school, to post, print or send to family and friends.",
       "category": "media",
       "keywords": [
         "graduation announcement",
@@ -1734,7 +1734,7 @@
     {
       "name": "easter-card",
       "source": "./easter-card",
-      "description": "Design Easter cards with your greeting, your message and your signature in the design, religious or not, in the look you choose.",
+      "description": "Easter cards with your greeting, your message and your signature in the design, religious or not, in the look you choose.",
       "category": "media",
       "keywords": [
         "easter card",
@@ -1749,7 +1749,7 @@
     {
       "name": "easter-greeting",
       "source": "./easter-greeting",
-      "description": "Create Happy Easter images with your own greeting written in the picture, religious or not, ready to send in chats and share on social media.",
+      "description": "Happy Easter images with your own greeting written in the picture, religious or not, ready to send in chats and share on social media.",
       "category": "media",
       "keywords": [
         "happy easter images",
@@ -1764,7 +1764,7 @@
     {
       "name": "easter-coloring",
       "source": "./easter-coloring",
-      "description": "Create printable Easter coloring pages with clean black outlines on white: bunnies, painted eggs, chicks, spring flowers and baskets, simple or detailed.",
+      "description": "Printable Easter coloring pages with clean black outlines on white: bunnies, painted eggs, chicks, spring flowers and baskets, simple or detailed.",
       "category": "media",
       "keywords": [
         "easter coloring pages",
@@ -1794,7 +1794,7 @@
     {
       "name": "pumpkin-stencil",
       "source": "./pumpkin-stencil",
-      "description": "Create pumpkin carving stencils to print and trace onto your pumpkin: a spooky face, a black cat, a bat or a haunted house, in solid black shapes on white.",
+      "description": "Pumpkin carving stencils to print and trace onto your pumpkin: a spooky face, a black cat, a bat or a haunted house, in solid black shapes on white.",
       "category": "media",
       "keywords": [
         "pumpkin carving stencils",
@@ -1809,7 +1809,7 @@
     {
       "name": "halloween-coloring",
       "source": "./halloween-coloring",
-      "description": "Create printable Halloween coloring pages with clean black outlines on white: friendly ghosts, pumpkins, black cats and haunted houses, spooky and fun.",
+      "description": "Printable Halloween coloring pages with clean black outlines on white: friendly ghosts, pumpkins, black cats and haunted houses, spooky and fun.",
       "category": "media",
       "keywords": [
         "halloween coloring pages",
@@ -1824,7 +1824,7 @@
     {
       "name": "retirement-card",
       "source": "./retirement-card",
-      "description": "Design retirement cards for a colleague, a friend or a parent, with their name, the years of work, your message and your signatures in the design.",
+      "description": "Retirement cards for a colleague, a friend or a parent, with their name, the years of work, your message and your signatures in the design.",
       "category": "media",
       "keywords": [
         "retirement card",
@@ -1839,7 +1839,7 @@
     {
       "name": "baby-shower-invitation",
       "source": "./baby-shower-invitation",
-      "description": "Design baby shower invitations with the parent-to-be's name, the date, the time and the place on them, in the theme you choose.",
+      "description": "Baby shower invitations with the parent-to-be's name, the date, the time and the place on them, in the theme you choose.",
       "category": "media",
       "keywords": [
         "baby shower invitation",
@@ -1854,7 +1854,7 @@
     {
       "name": "anniversary-invitation",
       "source": "./anniversary-invitation",
-      "description": "Design invitations to a wedding anniversary party with the couple's names, the years together, the date and the place on them, from a silver 25th to a golden 50th.",
+      "description": "Invitations to a wedding anniversary party with the couple's names, the years together, the date and the place on them, from a silver 25th to a golden 50th.",
       "category": "media",
       "keywords": [
         "anniversary invitation",
@@ -1869,7 +1869,7 @@
     {
       "name": "graduation-photoshoot",
       "source": "./graduation-photoshoot",
-      "description": "Create graduation photos of yourself from your own selfie in your MegaScenes library: the same face in a cap and gown, on a campus lawn, tossing the cap or holding a diploma.",
+      "description": "Graduation photos of yourself from your own selfie in your MegaScenes library: the same face in a cap and gown, on a campus lawn, tossing the cap or holding a diploma.",
       "category": "media",
       "keywords": [
         "graduation photoshoot",
@@ -1884,7 +1884,7 @@
     {
       "name": "mothers-day-song",
       "source": "./mothers-day-song",
-      "description": "Create an original Mother's Day song with vocals for your mom or grandma: her name, your memories together and what she means to you.",
+      "description": "An original Mother's Day song with vocals for your mom or grandma: her name, your memories together and what she means to you.",
       "category": "media",
       "keywords": [
         "mothers day song",
@@ -1899,7 +1899,7 @@
     {
       "name": "fathers-day-song",
       "source": "./fathers-day-song",
-      "description": "Create an original Father's Day song with vocals for your dad or grandpa: his name, your memories together and what he means to you.",
+      "description": "An original Father's Day song with vocals for your dad or grandpa: his name, your memories together and what he means to you.",
       "category": "media",
       "keywords": [
         "fathers day song",
@@ -1914,7 +1914,7 @@
     {
       "name": "graduation-song",
       "source": "./graduation-song",
-      "description": "Create an original graduation song with vocals for the graduate: their name, their school or degree and the memories of these years.",
+      "description": "An original graduation song with vocals for the graduate: their name, their school or degree and the memories of these years.",
       "category": "media",
       "keywords": [
         "graduation song",
@@ -1929,7 +1929,7 @@
     {
       "name": "song-for-child",
       "source": "./song-for-child",
-      "description": "Create an original song with vocals for your son or daughter, with their name and the things they love, upbeat to dance to or gentle to sing together.",
+      "description": "An original song with vocals for your son or daughter, with their name and the things they love, upbeat to dance to or gentle to sing together.",
       "category": "media",
       "keywords": [
         "song for my daughter",
@@ -1944,7 +1944,7 @@
     {
       "name": "mothers-day-video",
       "source": "./mothers-day-video",
-      "description": "Make a short Mother's Day video with gentle music for your mom: a tender scene of flowers, a garden or a sunrise, with an optional line spoken in the video.",
+      "description": "A short Mother's Day video with gentle music for your mom: a tender scene of flowers, a garden or a sunrise, with an optional line spoken in the video.",
       "category": "media",
       "keywords": [
         "mothers day video",
@@ -1959,7 +1959,7 @@
     {
       "name": "in-loving-memory",
       "source": "./in-loving-memory",
-      "description": "Design memorial cards, funeral program covers and remembrance signs in loving memory of someone, with their name, the dates and the words you choose.",
+      "description": "Memorial cards, funeral program covers and remembrance signs in loving memory of someone, with their name, the dates and the words you choose.",
       "category": "media",
       "keywords": [
         "in loving memory card",
@@ -1974,7 +1974,7 @@
     {
       "name": "animate-drawing",
       "source": "./animate-drawing",
-      "description": "Bring a drawing to life: a photo or scan of a hand-drawn picture in your MegaScenes library, turned into a short animation that keeps the same lines, colors and paper.",
+      "description": "A drawing brought to life: a photo or scan of a hand-drawn picture in your MegaScenes library, turned into a short animation that keeps the same lines, colors and paper.",
       "category": "media",
       "keywords": [
         "animate a drawing",
@@ -1989,7 +1989,7 @@
     {
       "name": "storybook",
       "source": "./storybook",
-      "description": "Illustrate a short picture book page by page, with the same characters and the same style on every page, from a story you write in the chat.",
+      "description": "A short picture book illustrated page by page, with the same characters and the same style on every page, from a story you write in the chat.",
       "category": "media",
       "keywords": [
         "storybook maker",
@@ -2004,7 +2004,7 @@
     {
       "name": "bedtime-story",
       "source": "./bedtime-story",
-      "description": "Turn a bedtime story into a recording read by a calm, warm voice, to play at night: a story you write together with Claude or one of your own.",
+      "description": "A bedtime story recorded in a calm, warm voice, to play at night: a story you write together with Claude or one of your own.",
       "category": "media",
       "keywords": [
         "bedtime story generator",

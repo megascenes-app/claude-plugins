@@ -3,7 +3,7 @@
   "name": "text-to-speech",
   "displayName": "Text to Speech",
   "version": "1.0.0",
-  "description": "Text to speech: turn a script into natural voice-overs and narration in many voices and languages, generated as audio files for videos, ads, podcasts and audiobooks.",
+  "description": "Text to speech: turn a script into natural voice-overs and narration in many voices and languages, delivered as audio files for videos, ads, podcasts and audiobooks.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

@@ -3,7 +3,7 @@
   "name": "storybook",
   "displayName": "Storybook Maker",
   "version": "1.0.0",
-  "description": "Illustrate a short picture book page by page, with the same characters and the same style on every page, from a story you write in the chat.",
+  "description": "A short picture book illustrated page by page, with the same characters and the same style on every page, from a story you write in the chat.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

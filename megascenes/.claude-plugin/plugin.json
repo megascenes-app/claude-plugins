@@ -3,7 +3,7 @@
   "name": "megascenes",
   "displayName": "MegaScenes",
   "version": "1.0.0",
-  "description": "Images, videos, voice-overs and music from 140+ models (Veo, Kling, Seedance, Nano Banana, ElevenLabs) in one place, with the exact price before every run. Generated in your MegaScenes account.",
+  "description": "Images, videos, voice-overs and music in one place, with the exact price before every run. Handled directly in your MegaScenes account.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

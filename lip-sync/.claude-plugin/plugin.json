@@ -3,7 +3,7 @@
   "name": "lip-sync",
   "displayName": "Lip Sync",
   "version": "1.0.0",
-  "description": "Lip-sync a video from your MegaScenes library to an audio track: the same video, with the mouth matched to the new words.",
+  "description": "Video lip-sync, from your MegaScenes library to an audio track: the same video, with the mouth matched to the new words.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

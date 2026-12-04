@@ -5,7 +5,7 @@ Vocal remover: split a song from your MegaScenes library into the instrumental a
 ## What it does
 Pick a song from your MegaScenes library. Claude tells you the price, which follows the length of the song, and returns the instrumental and the vocals as two files, or six stems (vocals, drums, bass, guitar, piano and the rest) if you ask.
 
-**How the files are made:** each split is made by a source separation model that MegaScenes runs through its model providers: it separates the parts of your track and composes nothing new. Nothing is made until you say yes, and the price in credits comes first.
+**Where the file comes from:** every piece here is prepared inside your MegaScenes account as a paid service job. Nothing is made until you say yes, and the price in credits comes first.
 
 For your own songs and tracks you have the right to use.
 

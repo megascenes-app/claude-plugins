@@ -3,7 +3,7 @@
   "name": "bedtime-story",
   "displayName": "Bedtime Story Maker",
   "version": "1.0.0",
-  "description": "Turn a bedtime story into a recording read by a calm, warm voice, to play at night: a story you write together with Claude or one of your own.",
+  "description": "A bedtime story recorded in a calm, warm voice, to play at night: a story you write together with Claude or one of your own.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"
