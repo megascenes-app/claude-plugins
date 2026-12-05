@@ -3,7 +3,7 @@
   "name": "christmas-clipart",
   "displayName": "Christmas Clipart",
   "version": "1.0.0",
-  "description": "Christmas Clipart: helps you shape the prompt for your christmas clipart — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+  "description": "Christmas Clipart: helps you shape the prompt for your christmas clipart — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

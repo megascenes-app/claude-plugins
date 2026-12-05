@@ -3,7 +3,7 @@
   "name": "mothers-day-greeting",
   "displayName": "Mother's Day Greeting Images",
   "version": "1.0.0",
-  "description": "Mother's Day Greeting Images: helps you shape the prompt for your mothers day greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+  "description": "Mother's Day Greeting Images: helps you shape the prompt for your mothers day greeting — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

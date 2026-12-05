@@ -3,7 +3,7 @@
   "name": "birthday-printables",
   "displayName": "Birthday Printables",
   "version": "1.0.0",
-  "description": "Birthday Printables: helps you shape the prompt for your birthday printables — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+  "description": "Birthday Printables: helps you shape the prompt for your birthday printables — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

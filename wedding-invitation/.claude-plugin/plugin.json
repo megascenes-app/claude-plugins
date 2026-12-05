@@ -3,7 +3,7 @@
   "name": "wedding-invitation",
   "displayName": "Wedding Invitations",
   "version": "1.0.0",
-  "description": "Wedding Invitations: helps you shape the prompt for your wedding invitation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+  "description": "Wedding Invitations: helps you shape the prompt for your wedding invitation — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

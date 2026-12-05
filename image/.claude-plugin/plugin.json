@@ -3,7 +3,7 @@
   "name": "image",
   "displayName": "Image",
   "version": "1.0.0",
-  "description": "Image: helps you shape the prompt for your image — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+  "description": "Image: helps you shape the prompt for your image — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

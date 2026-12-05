@@ -3,7 +3,7 @@
   "name": "easter-coloring",
   "displayName": "Easter Coloring Pages",
   "version": "1.0.0",
-  "description": "Easter Coloring Pages: helps you shape the prompt for your easter coloring — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+  "description": "Easter Coloring Pages: helps you shape the prompt for your easter coloring — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

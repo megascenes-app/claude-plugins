@@ -3,7 +3,7 @@
   "name": "3d-animation",
   "displayName": "3D Animation",
   "version": "1.0.0",
-  "description": "3D Animation: helps you shape the prompt for your 3d animation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+  "description": "3D Animation: helps you shape the prompt for your 3d animation — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

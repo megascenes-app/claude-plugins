@@ -28,7 +28,7 @@
     {
       "name": "image",
       "source": "./image",
-      "description": "Image: helps you shape the prompt for your image — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Image: helps you shape the prompt for your image — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "image",
@@ -43,7 +43,7 @@
     {
       "name": "video",
       "source": "./video",
-      "description": "Video: helps you shape the prompt for your video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Video: helps you shape the prompt for your video — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "video",
@@ -88,7 +88,7 @@
     {
       "name": "video-editor",
       "source": "./video-editor",
-      "description": "Video Editor: helps you shape the prompt for your video editor — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Video Editor: helps you shape the prompt for your video editor — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "video editor",
@@ -118,7 +118,7 @@
     {
       "name": "music",
       "source": "./music",
-      "description": "Music: helps you shape the prompt for your music — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Music: helps you shape the prompt for your music — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "music",
@@ -133,7 +133,7 @@
     {
       "name": "sound-effects",
       "source": "./sound-effects",
-      "description": "Sound Effects: helps you shape the prompt for your sound effects — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Sound Effects: helps you shape the prompt for your sound effects — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "sound effects",
@@ -163,7 +163,7 @@
     {
       "name": "poster",
       "source": "./poster",
-      "description": "Poster: helps you shape the prompt for your poster — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Poster: helps you shape the prompt for your poster — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "poster",
@@ -268,7 +268,7 @@
     {
       "name": "meme",
       "source": "./meme",
-      "description": "Meme: helps you shape the prompt for your meme — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Meme: helps you shape the prompt for your meme — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "meme",
@@ -313,7 +313,7 @@
     {
       "name": "song",
       "source": "./song",
-      "description": "Song: helps you shape the prompt for your song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Song: helps you shape the prompt for your song — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "song",
@@ -328,7 +328,7 @@
     {
       "name": "beat",
       "source": "./beat",
-      "description": "Beat: helps you shape the prompt for your beat — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Beat: helps you shape the prompt for your beat — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "beat",
@@ -433,7 +433,7 @@
     {
       "name": "interior-design",
       "source": "./interior-design",
-      "description": "Interior Design: helps you shape the prompt for your interior design — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Interior Design: helps you shape the prompt for your interior design — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "interior design",
@@ -478,7 +478,7 @@
     {
       "name": "voice-changer",
       "source": "./voice-changer",
-      "description": "Voice Changer: helps you shape the prompt for your voice changer — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Voice Changer: helps you shape the prompt for your voice changer — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "voice changer",
@@ -508,7 +508,7 @@
     {
       "name": "collage-maker",
       "source": "./collage-maker",
-      "description": "Collage Maker: helps you shape the prompt for your collage maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Collage Maker: helps you shape the prompt for your collage maker — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "collage maker",
@@ -568,7 +568,7 @@
     {
       "name": "landscape-design",
       "source": "./landscape-design",
-      "description": "Landscape Design: helps you shape the prompt for your landscape design — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Landscape Design: helps you shape the prompt for your landscape design — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "landscape design",
@@ -598,7 +598,7 @@
     {
       "name": "line-art",
       "source": "./line-art",
-      "description": "Line Art: helps you shape the prompt for your line art — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Line Art: helps you shape the prompt for your line art — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "line art",
@@ -613,7 +613,7 @@
     {
       "name": "image-translator",
       "source": "./image-translator",
-      "description": "Image Translator: helps you shape the prompt for your image translator — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Image Translator: helps you shape the prompt for your image translator — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "image translator",
@@ -628,7 +628,7 @@
     {
       "name": "audio-translator",
       "source": "./audio-translator",
-      "description": "Audio Translator: helps you shape the prompt for your audio translator — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Audio Translator: helps you shape the prompt for your audio translator — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "audio translator",
@@ -656,7 +656,7 @@
     {
       "name": "flyer-maker",
       "source": "./flyer-maker",
-      "description": "Flyer Maker: helps you shape the prompt for your flyer maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Flyer Maker: helps you shape the prompt for your flyer maker — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "flyer maker",
@@ -701,7 +701,7 @@
     {
       "name": "3d-animation",
       "source": "./3d-animation",
-      "description": "3D Animation: helps you shape the prompt for your 3d animation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "3D Animation: helps you shape the prompt for your 3d animation — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "3d animation",
@@ -805,7 +805,7 @@
     {
       "name": "banner-maker",
       "source": "./banner-maker",
-      "description": "Banner Maker: helps you shape the prompt for your banner maker — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Banner Maker: helps you shape the prompt for your banner maker — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "banner maker",
@@ -835,7 +835,7 @@
     {
       "name": "lip-sync",
       "source": "./lip-sync",
-      "description": "Lip Sync: helps you shape the prompt for your lip sync — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Lip Sync: helps you shape the prompt for your lip sync — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "lip sync",
@@ -850,7 +850,7 @@
     {
       "name": "christmas-card",
       "source": "./christmas-card",
-      "description": "Christmas Card Maker: helps you shape the prompt for your christmas card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Christmas Card Maker: helps you shape the prompt for your christmas card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "christmas card",
@@ -865,7 +865,7 @@
     {
       "name": "christmas-greeting",
       "source": "./christmas-greeting",
-      "description": "Christmas Greeting Images: helps you shape the prompt for your christmas greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Christmas Greeting Images: helps you shape the prompt for your christmas greeting — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "merry christmas images",
@@ -880,7 +880,7 @@
     {
       "name": "christmas-wallpaper",
       "source": "./christmas-wallpaper",
-      "description": "Christmas Wallpaper Maker: helps you shape the prompt for your christmas wallpaper — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Christmas Wallpaper Maker: helps you shape the prompt for your christmas wallpaper — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "christmas wallpaper",
@@ -895,7 +895,7 @@
     {
       "name": "christmas-coloring",
       "source": "./christmas-coloring",
-      "description": "Christmas Coloring Pages: helps you shape the prompt for your christmas coloring — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Christmas Coloring Pages: helps you shape the prompt for your christmas coloring — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "christmas coloring pages",
@@ -910,7 +910,7 @@
     {
       "name": "christmas-clipart",
       "source": "./christmas-clipart",
-      "description": "Christmas Clipart: helps you shape the prompt for your christmas clipart — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Christmas Clipart: helps you shape the prompt for your christmas clipart — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "christmas clipart",
@@ -925,7 +925,7 @@
     {
       "name": "santa-letter",
       "source": "./santa-letter",
-      "description": "Christmas Letter from Santa: helps you shape the prompt for your santa letter — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Christmas Letter from Santa: helps you shape the prompt for your santa letter — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "letter from santa",
@@ -940,7 +940,7 @@
     {
       "name": "santa-video",
       "source": "./santa-video",
-      "description": "Christmas Video from Santa: helps you shape the prompt for your santa video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Christmas Video from Santa: helps you shape the prompt for your santa video — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "video from santa",
@@ -955,7 +955,7 @@
     {
       "name": "christmas-photoshoot",
       "source": "./christmas-photoshoot",
-      "description": "Christmas Photoshoot: helps you shape the prompt for your christmas photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Christmas Photoshoot: helps you shape the prompt for your christmas photoshoot — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "christmas photoshoot",
@@ -970,7 +970,7 @@
     {
       "name": "christmas-family-portrait",
       "source": "./christmas-family-portrait",
-      "description": "Christmas Family Portrait: helps you shape the prompt for your christmas family portrait — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Christmas Family Portrait: helps you shape the prompt for your christmas family portrait — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "christmas family portrait",
@@ -984,7 +984,7 @@
     {
       "name": "christmas-pet-portrait",
       "source": "./christmas-pet-portrait",
-      "description": "Christmas Pet Portraits: helps you shape the prompt for your christmas pet portrait — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Christmas Pet Portraits: helps you shape the prompt for your christmas pet portrait — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "christmas pet portrait",
@@ -999,7 +999,7 @@
     {
       "name": "christmas-song",
       "source": "./christmas-song",
-      "description": "Christmas Song: helps you shape the prompt for your christmas song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Christmas Song: helps you shape the prompt for your christmas song — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "christmas song",
@@ -1014,7 +1014,7 @@
     {
       "name": "new-year-card",
       "source": "./new-year-card",
-      "description": "New Year Card Maker: helps you shape the prompt for your new year card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "New Year Card Maker: helps you shape the prompt for your new year card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "new year card",
@@ -1029,7 +1029,7 @@
     {
       "name": "thanksgiving-card",
       "source": "./thanksgiving-card",
-      "description": "Thanksgiving Card Maker: helps you shape the prompt for your thanksgiving card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Thanksgiving Card Maker: helps you shape the prompt for your thanksgiving card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "thanksgiving card",
@@ -1044,7 +1044,7 @@
     {
       "name": "thanksgiving-greeting",
       "source": "./thanksgiving-greeting",
-      "description": "Thanksgiving Greeting Images: helps you shape the prompt for your thanksgiving greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Thanksgiving Greeting Images: helps you shape the prompt for your thanksgiving greeting — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "happy thanksgiving images",
@@ -1059,7 +1059,7 @@
     {
       "name": "birthday-card",
       "source": "./birthday-card",
-      "description": "Birthday Card Maker: helps you shape the prompt for your birthday card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Birthday Card Maker: helps you shape the prompt for your birthday card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "birthday card maker",
@@ -1074,7 +1074,7 @@
     {
       "name": "birthday-invitation",
       "source": "./birthday-invitation",
-      "description": "Birthday Invitations: helps you shape the prompt for your birthday invitation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Birthday Invitations: helps you shape the prompt for your birthday invitation — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "birthday invitation maker",
@@ -1089,7 +1089,7 @@
     {
       "name": "birthday-song",
       "source": "./birthday-song",
-      "description": "Birthday Song Maker: helps you shape the prompt for your birthday song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Birthday Song Maker: helps you shape the prompt for your birthday song — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "birthday song with name",
@@ -1104,7 +1104,7 @@
     {
       "name": "hanukkah-card",
       "source": "./hanukkah-card",
-      "description": "Hanukkah Card Maker: helps you shape the prompt for your hanukkah card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Hanukkah Card Maker: helps you shape the prompt for your hanukkah card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "hanukkah card",
@@ -1119,7 +1119,7 @@
     {
       "name": "hanukkah-greeting",
       "source": "./hanukkah-greeting",
-      "description": "Hanukkah Greeting Images: helps you shape the prompt for your hanukkah greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Hanukkah Greeting Images: helps you shape the prompt for your hanukkah greeting — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "happy hanukkah images",
@@ -1134,7 +1134,7 @@
     {
       "name": "birthday-video",
       "source": "./birthday-video",
-      "description": "Birthday Video Maker: helps you shape the prompt for your birthday video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Birthday Video Maker: helps you shape the prompt for your birthday video — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "birthday video maker",
@@ -1149,7 +1149,7 @@
     {
       "name": "birthday-photoshoot",
       "source": "./birthday-photoshoot",
-      "description": "Birthday Photoshoot: helps you shape the prompt for your birthday photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Birthday Photoshoot: helps you shape the prompt for your birthday photoshoot — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "birthday photoshoot",
@@ -1164,7 +1164,7 @@
     {
       "name": "birthday-greeting",
       "source": "./birthday-greeting",
-      "description": "Birthday Greeting Images: helps you shape the prompt for your birthday greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Birthday Greeting Images: helps you shape the prompt for your birthday greeting — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "happy birthday images",
@@ -1179,7 +1179,7 @@
     {
       "name": "birthday-printables",
       "source": "./birthday-printables",
-      "description": "Birthday Printables: helps you shape the prompt for your birthday printables — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Birthday Printables: helps you shape the prompt for your birthday printables — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "birthday printables",
@@ -1194,7 +1194,7 @@
     {
       "name": "birthday-cake",
       "source": "./birthday-cake",
-      "description": "Birthday Cake Designer: helps you shape the prompt for your birthday cake — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Birthday Cake Designer: helps you shape the prompt for your birthday cake — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "birthday cake design",
@@ -1209,7 +1209,7 @@
     {
       "name": "birthday-coloring",
       "source": "./birthday-coloring",
-      "description": "Birthday Coloring Pages: helps you shape the prompt for your birthday coloring — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Birthday Coloring Pages: helps you shape the prompt for your birthday coloring — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "birthday coloring pages",
@@ -1224,7 +1224,7 @@
     {
       "name": "new-year-greeting",
       "source": "./new-year-greeting",
-      "description": "New Year Greeting Images: helps you shape the prompt for your new year greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "New Year Greeting Images: helps you shape the prompt for your new year greeting — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "happy new year images 2027",
@@ -1239,7 +1239,7 @@
     {
       "name": "new-year-photoshoot",
       "source": "./new-year-photoshoot",
-      "description": "New Year Photoshoot: helps you shape the prompt for your new year photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "New Year Photoshoot: helps you shape the prompt for your new year photoshoot — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "new year photoshoot",
@@ -1254,7 +1254,7 @@
     {
       "name": "new-year-video",
       "source": "./new-year-video",
-      "description": "New Year Video Maker: helps you shape the prompt for your new year video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "New Year Video Maker: helps you shape the prompt for your new year video — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "happy new year video",
@@ -1269,7 +1269,7 @@
     {
       "name": "birthday-banner",
       "source": "./birthday-banner",
-      "description": "Birthday Banner Maker: helps you shape the prompt for your birthday banner — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Birthday Banner Maker: helps you shape the prompt for your birthday banner — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "birthday banner maker",
@@ -1284,7 +1284,7 @@
     {
       "name": "wedding-invitation",
       "source": "./wedding-invitation",
-      "description": "Wedding Invitations: helps you shape the prompt for your wedding invitation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Wedding Invitations: helps you shape the prompt for your wedding invitation — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "wedding invitation maker",
@@ -1299,7 +1299,7 @@
     {
       "name": "wedding-photoshoot",
       "source": "./wedding-photoshoot",
-      "description": "Wedding Photoshoot: helps you shape the prompt for your wedding photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Wedding Photoshoot: helps you shape the prompt for your wedding photoshoot — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "wedding photoshoot",
@@ -1314,7 +1314,7 @@
     {
       "name": "wedding-song",
       "source": "./wedding-song",
-      "description": "Wedding Song Maker: helps you shape the prompt for your wedding song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Wedding Song Maker: helps you shape the prompt for your wedding song — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "wedding song",
@@ -1329,7 +1329,7 @@
     {
       "name": "anniversary-card",
       "source": "./anniversary-card",
-      "description": "Anniversary Card Maker: helps you shape the prompt for your anniversary card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Anniversary Card Maker: helps you shape the prompt for your anniversary card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "anniversary card maker",
@@ -1344,7 +1344,7 @@
     {
       "name": "anniversary-greeting",
       "source": "./anniversary-greeting",
-      "description": "Anniversary Greeting Images: helps you shape the prompt for your anniversary greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Anniversary Greeting Images: helps you shape the prompt for your anniversary greeting — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "happy anniversary images",
@@ -1359,7 +1359,7 @@
     {
       "name": "anniversary-photoshoot",
       "source": "./anniversary-photoshoot",
-      "description": "Anniversary Photoshoot: helps you shape the prompt for your anniversary photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Anniversary Photoshoot: helps you shape the prompt for your anniversary photoshoot — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "anniversary photoshoot",
@@ -1374,7 +1374,7 @@
     {
       "name": "anniversary-song",
       "source": "./anniversary-song",
-      "description": "Anniversary Song Maker: helps you shape the prompt for your anniversary song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Anniversary Song Maker: helps you shape the prompt for your anniversary song — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "anniversary song",
@@ -1389,7 +1389,7 @@
     {
       "name": "wedding-video",
       "source": "./wedding-video",
-      "description": "Wedding Video Maker: helps you shape the prompt for your wedding video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Wedding Video Maker: helps you shape the prompt for your wedding video — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "wedding video maker",
@@ -1404,7 +1404,7 @@
     {
       "name": "anniversary-video",
       "source": "./anniversary-video",
-      "description": "Anniversary Video Maker: helps you shape the prompt for your anniversary video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Anniversary Video Maker: helps you shape the prompt for your anniversary video — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "anniversary video maker",
@@ -1419,7 +1419,7 @@
     {
       "name": "love-song",
       "source": "./love-song",
-      "description": "Love Song Maker: helps you shape the prompt for your love song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Love Song Maker: helps you shape the prompt for your love song — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "love song generator",
@@ -1434,7 +1434,7 @@
     {
       "name": "lullaby",
       "source": "./lullaby",
-      "description": "Lullaby Maker: helps you shape the prompt for your lullaby — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Lullaby Maker: helps you shape the prompt for your lullaby — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "lullaby with name",
@@ -1479,7 +1479,7 @@
     {
       "name": "pet-memorial-portrait",
       "source": "./pet-memorial-portrait",
-      "description": "Pet Memorial Portraits: helps you shape the prompt for your pet memorial portrait — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Pet Memorial Portraits: helps you shape the prompt for your pet memorial portrait — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "pet memorial portrait",
@@ -1494,7 +1494,7 @@
     {
       "name": "dog-photoshoot",
       "source": "./dog-photoshoot",
-      "description": "Dog Photoshoot: helps you shape the prompt for your dog photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Dog Photoshoot: helps you shape the prompt for your dog photoshoot — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "dog photoshoot",
@@ -1509,7 +1509,7 @@
     {
       "name": "talking-pet-video",
       "source": "./talking-pet-video",
-      "description": "Talking Pet Videos: helps you shape the prompt for your talking pet video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Talking Pet Videos: helps you shape the prompt for your talking pet video — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "talking pet video",
@@ -1524,7 +1524,7 @@
     {
       "name": "valentine-card",
       "source": "./valentine-card",
-      "description": "Valentine Card Maker: helps you shape the prompt for your valentine card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Valentine Card Maker: helps you shape the prompt for your valentine card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "valentine card maker",
@@ -1539,7 +1539,7 @@
     {
       "name": "valentine-coloring",
       "source": "./valentine-coloring",
-      "description": "Valentine Coloring Pages: helps you shape the prompt for your valentine coloring — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Valentine Coloring Pages: helps you shape the prompt for your valentine coloring — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "valentine coloring pages",
@@ -1554,7 +1554,7 @@
     {
       "name": "valentine-wallpaper",
       "source": "./valentine-wallpaper",
-      "description": "Valentine Wallpapers: helps you shape the prompt for your valentine wallpaper — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Valentine Wallpapers: helps you shape the prompt for your valentine wallpaper — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "valentine wallpaper",
@@ -1569,7 +1569,7 @@
     {
       "name": "valentine-photoshoot",
       "source": "./valentine-photoshoot",
-      "description": "Valentine Photoshoot: helps you shape the prompt for your valentine photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Valentine Photoshoot: helps you shape the prompt for your valentine photoshoot — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "valentines day photoshoot",
@@ -1584,7 +1584,7 @@
     {
       "name": "valentine-video",
       "source": "./valentine-video",
-      "description": "Valentine Video Maker: helps you shape the prompt for your valentine video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Valentine Video Maker: helps you shape the prompt for your valentine video — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "valentine video maker",
@@ -1599,7 +1599,7 @@
     {
       "name": "valentine-song",
       "source": "./valentine-song",
-      "description": "Valentine Song Maker: helps you shape the prompt for your valentine song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Valentine Song Maker: helps you shape the prompt for your valentine song — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "valentine song",
@@ -1614,7 +1614,7 @@
     {
       "name": "lunar-new-year-greeting",
       "source": "./lunar-new-year-greeting",
-      "description": "Lunar New Year Greetings: helps you shape the prompt for your lunar new year greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Lunar New Year Greetings: helps you shape the prompt for your lunar new year greeting — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "lunar new year images",
@@ -1629,7 +1629,7 @@
     {
       "name": "mothers-day-card",
       "source": "./mothers-day-card",
-      "description": "Mother's Day Card Maker: helps you shape the prompt for your mothers day card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Mother's Day Card Maker: helps you shape the prompt for your mothers day card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "mothers day card",
@@ -1644,7 +1644,7 @@
     {
       "name": "mothers-day-greeting",
       "source": "./mothers-day-greeting",
-      "description": "Mother's Day Greeting Images: helps you shape the prompt for your mothers day greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Mother's Day Greeting Images: helps you shape the prompt for your mothers day greeting — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "happy mothers day images",
@@ -1659,7 +1659,7 @@
     {
       "name": "fathers-day-card",
       "source": "./fathers-day-card",
-      "description": "Father's Day Card Maker: helps you shape the prompt for your fathers day card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Father's Day Card Maker: helps you shape the prompt for your fathers day card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "fathers day card",
@@ -1674,7 +1674,7 @@
     {
       "name": "fathers-day-greeting",
       "source": "./fathers-day-greeting",
-      "description": "Father's Day Greeting Images: helps you shape the prompt for your fathers day greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Father's Day Greeting Images: helps you shape the prompt for your fathers day greeting — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "happy fathers day images",
@@ -1689,7 +1689,7 @@
     {
       "name": "graduation-invitation",
       "source": "./graduation-invitation",
-      "description": "Graduation Invitations: helps you shape the prompt for your graduation invitation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Graduation Invitations: helps you shape the prompt for your graduation invitation — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "graduation invitation",
@@ -1704,7 +1704,7 @@
     {
       "name": "graduation-card",
       "source": "./graduation-card",
-      "description": "Graduation Card Maker: helps you shape the prompt for your graduation card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Graduation Card Maker: helps you shape the prompt for your graduation card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "graduation card",
@@ -1719,7 +1719,7 @@
     {
       "name": "graduation-announcement",
       "source": "./graduation-announcement",
-      "description": "Graduation Announcements: helps you shape the prompt for your graduation announcement — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Graduation Announcements: helps you shape the prompt for your graduation announcement — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "graduation announcement",
@@ -1734,7 +1734,7 @@
     {
       "name": "easter-card",
       "source": "./easter-card",
-      "description": "Easter Card Maker: helps you shape the prompt for your easter card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Easter Card Maker: helps you shape the prompt for your easter card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "easter card",
@@ -1749,7 +1749,7 @@
     {
       "name": "easter-greeting",
       "source": "./easter-greeting",
-      "description": "Easter Greeting Images: helps you shape the prompt for your easter greeting — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Easter Greeting Images: helps you shape the prompt for your easter greeting — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "happy easter images",
@@ -1764,7 +1764,7 @@
     {
       "name": "easter-coloring",
       "source": "./easter-coloring",
-      "description": "Easter Coloring Pages: helps you shape the prompt for your easter coloring — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Easter Coloring Pages: helps you shape the prompt for your easter coloring — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "easter coloring pages",
@@ -1779,7 +1779,7 @@
     {
       "name": "halloween-costume",
       "source": "./halloween-costume",
-      "description": "Halloween Costume Photos: helps you shape the prompt for your halloween costume — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Halloween Costume Photos: helps you shape the prompt for your halloween costume — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "halloween costume ideas",
@@ -1794,7 +1794,7 @@
     {
       "name": "pumpkin-stencil",
       "source": "./pumpkin-stencil",
-      "description": "Pumpkin Carving Stencils: helps you shape the prompt for your pumpkin stencil — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Pumpkin Carving Stencils: helps you shape the prompt for your pumpkin stencil — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "pumpkin carving stencils",
@@ -1809,7 +1809,7 @@
     {
       "name": "halloween-coloring",
       "source": "./halloween-coloring",
-      "description": "Halloween Coloring Pages: helps you shape the prompt for your halloween coloring — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Halloween Coloring Pages: helps you shape the prompt for your halloween coloring — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "halloween coloring pages",
@@ -1824,7 +1824,7 @@
     {
       "name": "retirement-card",
       "source": "./retirement-card",
-      "description": "Retirement Card Maker: helps you shape the prompt for your retirement card — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Retirement Card Maker: helps you shape the prompt for your retirement card — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "retirement card",
@@ -1839,7 +1839,7 @@
     {
       "name": "baby-shower-invitation",
       "source": "./baby-shower-invitation",
-      "description": "Baby Shower Invitations: helps you shape the prompt for your baby shower invitation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Baby Shower Invitations: helps you shape the prompt for your baby shower invitation — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "baby shower invitation",
@@ -1854,7 +1854,7 @@
     {
       "name": "anniversary-invitation",
       "source": "./anniversary-invitation",
-      "description": "Anniversary Party Invitations: helps you shape the prompt for your anniversary invitation — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Anniversary Party Invitations: helps you shape the prompt for your anniversary invitation — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "anniversary invitation",
@@ -1869,7 +1869,7 @@
     {
       "name": "graduation-photoshoot",
       "source": "./graduation-photoshoot",
-      "description": "Graduation Photoshoot: helps you shape the prompt for your graduation photoshoot — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Graduation Photoshoot: helps you shape the prompt for your graduation photoshoot — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "graduation photoshoot",
@@ -1884,7 +1884,7 @@
     {
       "name": "mothers-day-song",
       "source": "./mothers-day-song",
-      "description": "Mother's Day Song Maker: helps you shape the prompt for your mothers day song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Mother's Day Song Maker: helps you shape the prompt for your mothers day song — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "mothers day song",
@@ -1899,7 +1899,7 @@
     {
       "name": "fathers-day-song",
       "source": "./fathers-day-song",
-      "description": "Father's Day Song Maker: helps you shape the prompt for your fathers day song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Father's Day Song Maker: helps you shape the prompt for your fathers day song — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "fathers day song",
@@ -1914,7 +1914,7 @@
     {
       "name": "graduation-song",
       "source": "./graduation-song",
-      "description": "Graduation Song Maker: helps you shape the prompt for your graduation song — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Graduation Song Maker: helps you shape the prompt for your graduation song — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "graduation song",
@@ -1929,7 +1929,7 @@
     {
       "name": "song-for-child",
       "source": "./song-for-child",
-      "description": "Song for Your Child: helps you shape the prompt for your song for child — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Song for Your Child: helps you shape the prompt for your song for child — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "song for my daughter",
@@ -1944,7 +1944,7 @@
     {
       "name": "mothers-day-video",
       "source": "./mothers-day-video",
-      "description": "Mother's Day Video Maker: helps you shape the prompt for your mothers day video — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Mother's Day Video Maker: helps you shape the prompt for your mothers day video — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "mothers day video",
@@ -1959,7 +1959,7 @@
     {
       "name": "in-loving-memory",
       "source": "./in-loving-memory",
-      "description": "In Loving Memory: helps you shape the prompt for your in loving memory — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "In Loving Memory: helps you shape the prompt for your in loving memory — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "in loving memory card",
@@ -1974,7 +1974,7 @@
     {
       "name": "animate-drawing",
       "source": "./animate-drawing",
-      "description": "Animate a Drawing: helps you shape the prompt for your animate drawing — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Animate a Drawing: helps you shape the prompt for your animate drawing — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "animate a drawing",
@@ -1989,7 +1989,7 @@
     {
       "name": "storybook",
       "source": "./storybook",
-      "description": "Storybook Maker: helps you shape the prompt for your storybook — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Storybook Maker: helps you shape the prompt for your storybook — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "storybook maker",
@@ -2004,7 +2004,7 @@
     {
       "name": "bedtime-story",
       "source": "./bedtime-story",
-      "description": "Bedtime Story Maker: helps you shape the prompt for your bedtime story — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+      "description": "Bedtime Story Maker: helps you shape the prompt for your bedtime story — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
       "category": "media",
       "keywords": [
         "bedtime story generator",

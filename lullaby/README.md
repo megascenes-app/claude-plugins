@@ -1,16 +1,8 @@
 # Lullaby Maker
 
-# Lullaby Maker
+Lullaby Maker: helps you shape the prompt for your lullaby — you and Claude write the brief together in the chat, from the subject to the details that matter — then it hands back the ready-to-run version for your MegaScenes account.
 
-
-Helps you shape the prompt for your lullaby: you and Claude write the brief together in the chat — the subject, the style, the mood and the details that matter. The price check is free, and the MegaScenes Studio opens where you create the finished lullaby with your credits.
-
-## How it works
-1. Describe what you want: the plugin helps you and Claude shape the brief, from the subject to the details that make it yours.
-2. The price check runs on the brief at no cost, so you see the credits before anything starts.
-3. The Studio link takes you into your MegaScenes account: your brief is the starting point there, you choose the plan and create the finished lullaby with your credits.
-
-Limits: the finished lullaby runs in your MegaScenes account with your credits. Not for sexual or adult content or for real people's likeness.
+Limits: the finished lullaby is created in your MegaScenes account. Not for sexual or adult content or for real people's likeness.
 
 ## Install
 In Claude Code:
@@ -22,7 +14,6 @@ In Claude Code:
 ## Connecting
 - Lullaby Maker talks to the MegaScenes server at `https://megascenes.com/api/claude/lullaby/mcp` (Streamable HTTP).
 - Connecting opens MegaScenes: sign in, create an account, or continue without one and add your email when you pay (OAuth with PKCE). Then you come straight back to the chat.
-- Each lullaby uses credits from your MegaScenes account and is priced before it runs; new accounts can start with a low-cost trial week.
 - The lullaby plays in a viewer in the chat where Claude supports interactive apps; in Claude Code you get the link.
 
 ## Example prompts
