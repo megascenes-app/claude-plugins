@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "megascenes-collage-maker": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/collage-maker/mcp",
+      "name": "megascenes-photo-album-builder"
+    }
+  }
+}

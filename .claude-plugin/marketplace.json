@@ -2015,6 +2015,20 @@
       ],
       "homepage": "https://megascenes.com/connectors#claude",
       "license": "MIT"
+    },
+    {
+      "name": "photo-album-builder",
+      "source": "./photo-album-builder",
+      "description": "Photo Album Builder: helps you pick 2 to 14 photos from your library and exports them as one finished album sheet — grid or strip — saved in your MegaScenes account.",
+      "category": "media",
+      "keywords": [
+        "photo album",
+        "album page",
+        "photo grid",
+        "album sheet"
+      ],
+      "homepage": "https://megascenes.com/connectors#claude",
+      "license": "MIT"
     }
   ]
 }

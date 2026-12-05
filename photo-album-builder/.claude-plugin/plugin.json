@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "photo-album-builder",
+  "displayName": "Photo Album Builder",
+  "version": "1.0.0",
+  "description": "Photo Album Builder: helps you pick 2 to 14 photos from your library and exports them as one finished album sheet — grid or strip — saved in your MegaScenes account.",
+  "author": {
+    "name": "MegaScenes",
+    "url": "https://megascenes.com"
+  },
+  "homepage": "https://megascenes.com/connectors#claude",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "photo album builder",
+    "photo album page",
+    "photo collage sheet",
+    "family album page",
+    "photo grid maker"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
+  "termsOfServiceUrl": "https://megascenes.com/legal/terms",
+  "supportUrl": "https://megascenes.com/support",
+  "documentationUrl": "https://megascenes.com/connectors#claude"
+}

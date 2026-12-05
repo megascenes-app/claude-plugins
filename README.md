@@ -152,3 +152,4 @@ Each plugin connects Claude to the MegaScenes server for that use case. Prices a
 - Privacy policy: https://megascenes.com/legal/privacy
 - Terms of service: https://megascenes.com/legal/terms
 - Support: https://megascenes.com/support
+| [Photo Album Builder](./photo-album-builder) | Photo Album Builder: helps you pick 2 to 14 photos from your library and exports them as one finished album sheet — grid or strip — saved in your MegaScenes account. |
