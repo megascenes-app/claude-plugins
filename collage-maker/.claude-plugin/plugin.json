@@ -3,7 +3,7 @@
   "name": "collage-maker",
   "displayName": "Collage Maker",
   "version": "1.0.0",
-  "description": "Collage Maker: helps you shape the prompt for your collage maker — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
+  "description": "Collage Maker: helps you pick 2 to 14 photos from your library and exports them as one finished collage sheet — grid or strip — saved in your MegaScenes account.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

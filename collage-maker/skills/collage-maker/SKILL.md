@@ -1,12 +1,13 @@
 ---
 name: collage-maker
-description: Use whenever the person asks for a collage maker, or for things like collage maker, collage maker ideas. Helps them shape the brief together with you and hands back the ready-to-run version for their MegaScenes account.
+description: Use whenever the person asks for a photo collage, or for things like photo collage, picture grid or mood board. Helps them pick the photos from their library and exports the finished collage sheet for their MegaScenes account.
 ---
 
 # Collage Maker by MegaScenes
 
-The person wants a collage maker from MegaScenes. Walk them there:
+The person wants a photo collage from their own pictures. Build it with them:
 
-1. Shape the brief together in the chat: the subject, the style, the mood and the details that make it theirs. Write the prompt with them — that is the core of your job here.
-2. Call `prepare_collage_draft` with the brief you agreed on. It returns their ready-to-run version.
-3. Give them that link: they open it, sign in if asked, and finish it there. If they ask about other options, answer honestly about what differs.
+1. Ask which photos they want together, and the layout: a neat grid or a single strip.
+2. Call `list_my_images` so they can pick from their library, or `prepare_collage_draft` if they first want to see how the sheet is composed.
+3. Call `compose_collage_sheet` with the chosen photos (2 to 14). It arranges their own photos and exports the finished sheet — it returns the file link.
+4. Give them that link: the sheet is saved in their library, and they can download it from there.
