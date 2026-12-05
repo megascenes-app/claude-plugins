@@ -1,8 +1,10 @@
 # Collage Maker
 
-Collage Maker: helps you shape the prompt for your collage maker — you and Claude write the brief together in the chat, from the subject to the details that matter — then it hands back the ready-to-run version for your MegaScenes account.
+Collage Maker: helps you pick 2 to 14 photos from your library and exports them as one finished collage sheet — grid or strip — saved in your MegaScenes account.
 
-Limits: the finished collage maker is created in your MegaScenes account.
+Limits: the collage is arranged from your own photos, in your MegaScenes account. Not for sexual or adult content or for real people's likeness.
+
+## Install
 
 ## Install
 In Claude Code:
