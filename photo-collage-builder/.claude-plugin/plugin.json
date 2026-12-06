@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "photo-collage-builder",
+  "displayName": "Photo Collage Builder",
+  "version": "1.0.0",
+  "description": "Photo Collage Builder: lays out 2 to 14 photos already in your MegaScenes library as one collage sheet, in a grid or a single strip, and saves the finished JPEG back to your library with a download link. It can also list your library photos and show your account and credit balance.",
+  "author": {
+    "name": "MegaScenes",
+    "url": "https://megascenes.com"
+  },
+  "homepage": "https://megascenes.com/connectors#claude",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "photo collage",
+    "collage sheet",
+    "photo grid",
+    "photo strip",
+    "photo library"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
+  "termsOfServiceUrl": "https://megascenes.com/legal/terms",
+  "supportUrl": "https://megascenes.com/support",
+  "documentationUrl": "https://megascenes.com/connectors#claude"
+}

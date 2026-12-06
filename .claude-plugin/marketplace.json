@@ -2031,6 +2031,21 @@
       "license": "MIT"
     },
     {
+      "name": "photo-collage-builder",
+      "source": "./photo-collage-builder",
+      "description": "Photo Collage Builder: lays out 2 to 14 photos already in your MegaScenes library as one collage sheet, in a grid or a single strip, and saves the finished JPEG back to your library with a download link. It can also list your library photos and show your account and credit balance.",
+      "category": "media",
+      "keywords": [
+        "photo collage",
+        "collage sheet",
+        "photo grid",
+        "photo strip",
+        "photo library"
+      ],
+      "homepage": "https://megascenes.com/connectors#claude",
+      "license": "MIT"
+    },
+    {
       "name": "clip-builder",
       "source": "./clip-builder",
       "description": "Clip Builder: helps you shape the brief for a clip together in the chat and saves it as a draft in your MegaScenes Studio, ready to open already filled in. Free: no credits.",
