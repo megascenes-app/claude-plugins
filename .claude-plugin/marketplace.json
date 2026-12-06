@@ -2033,7 +2033,7 @@
     {
       "name": "clip-builder",
       "source": "./clip-builder",
-      "description": "Clip Builder: helps you shape the prompt for your clip — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
+      "description": "Clip Builder: helps you shape the brief for a clip together in the chat and saves it as a draft in your MegaScenes Studio, ready to open already filled in. Free: no credits.",
       "category": "media",
       "keywords": [
         "video",
