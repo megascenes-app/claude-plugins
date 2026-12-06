@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "megascenes-video-merger": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/video-merger/mcp",
+      "name": "megascenes-video-merger"
+    }
+  }
+}

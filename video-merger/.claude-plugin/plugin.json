@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "video-merger",
+  "displayName": "Video Merger",
+  "version": "1.0.0",
+  "description": "Video Merger: joins 2 to 10 videos already in your MegaScenes library into one MP4, in the order you choose, each optionally trimmed, and saves the result back to your library with a download link. It can also list your library videos and show your account and credit balance.",
+  "author": {
+    "name": "MegaScenes",
+    "url": "https://megascenes.com"
+  },
+  "homepage": "https://megascenes.com/connectors#claude",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "video merger",
+    "join videos",
+    "combine clips",
+    "trim video",
+    "video library"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
+  "termsOfServiceUrl": "https://megascenes.com/legal/terms",
+  "supportUrl": "https://megascenes.com/support",
+  "documentationUrl": "https://megascenes.com/connectors#claude"
+}

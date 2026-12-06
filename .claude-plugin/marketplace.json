@@ -2074,6 +2074,21 @@
       ],
       "homepage": "https://megascenes.com/connectors#claude",
       "license": "MIT"
+    },
+    {
+      "name": "video-merger",
+      "source": "./video-merger",
+      "description": "Video Merger: joins 2 to 10 videos already in your MegaScenes library into one MP4, in the order you choose, each optionally trimmed, and saves the result back to your library with a download link. It can also list your library videos and show your account and credit balance.",
+      "category": "media",
+      "keywords": [
+        "video merger",
+        "join videos",
+        "combine clips",
+        "trim video",
+        "video library"
+      ],
+      "homepage": "https://megascenes.com/connectors#claude",
+      "license": "MIT"
     }
   ]
 }
