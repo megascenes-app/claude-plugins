@@ -2029,6 +2029,21 @@
       ],
       "homepage": "https://megascenes.com/connectors#claude",
       "license": "MIT"
+    },
+    {
+      "name": "clip-builder",
+      "source": "./clip-builder",
+      "description": "Clip Builder: helps you shape the prompt for your clip — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
+      "category": "media",
+      "keywords": [
+        "video",
+        "clip",
+        "reels",
+        "shorts",
+        "clip builder"
+      ],
+      "homepage": "https://megascenes.com/connectors#claude",
+      "license": "MIT"
     }
   ]
 }
