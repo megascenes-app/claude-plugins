@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
-  "name": "music-ms",
+  "name": "megascenes-music-maker",
   "displayName": "Music Maker",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files.",
   "author": {
     "name": "MegaScenes",
