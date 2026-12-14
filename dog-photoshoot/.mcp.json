@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "megascenes-dog-photoshoot": {
-      "type": "http",
-      "url": "https://megascenes.com/api/claude/dog-photoshoot/mcp"
-    }
-  }
-}

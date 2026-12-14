@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "megascenes-christmas-card": {
-      "type": "http",
-      "url": "https://megascenes.com/api/claude/christmas-card/mcp"
-    }
-  }
-}

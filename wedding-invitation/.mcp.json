@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "megascenes-wedding-invitation": {
-      "type": "http",
-      "url": "https://megascenes.com/api/claude/wedding-invitation/mcp"
-    }
-  }
-}

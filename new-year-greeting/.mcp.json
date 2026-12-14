@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "megascenes-new-year-greeting": {
-      "type": "http",
-      "url": "https://megascenes.com/api/claude/new-year-greeting/mcp"
-    }
-  }
-}
