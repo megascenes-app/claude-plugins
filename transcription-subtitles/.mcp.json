@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "megascenes-transcription-subtitles": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/transcription-subtitles/mcp"
+    }
+  }
+}
