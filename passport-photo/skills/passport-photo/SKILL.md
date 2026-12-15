@@ -1,6 +1,6 @@
 ---
 name: passport-photo
-description: Use when the person wants this for their own files in MegaScenes: makes a passport or ID photo from a photo in your MegaScenes library, with a plain white or light grey background, cropped and sized to the US, EU/UK/Italy, Canada, India, China, Japan or Australia format at 300 dpi, plus an optional 4x6 in or 10x15 cm print sheet. The face is not retouched. Also for listing their files and checking their account.
+description: "Use when the person wants this for their own files in MegaScenes: makes a passport or ID photo from a photo in your MegaScenes library, with a plain white or light grey background, cropped and sized to the US, EU/UK/Italy, Canada, India, China, Japan or Australia format at 300 dpi, plus an optional 4x6 in or 10x15 cm print sheet. The face is not retouched. Also for listing their files and checking their account."
 ---
 
 # Passport & ID Photo by MegaScenes

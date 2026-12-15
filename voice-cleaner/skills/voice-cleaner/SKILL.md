@@ -1,6 +1,6 @@
 ---
 name: voice-cleaner
-description: Use when the person wants this for their own files in MegaScenes: removes background noise from the speech in an audio or video file from your MegaScenes library and saves the cleaned copy back to your library. In a video the picture stays exactly the same and only the sound track is replaced. Also for listing their files and checking their account.
+description: "Use when the person wants this for their own files in MegaScenes: removes background noise from the speech in an audio or video file from your MegaScenes library and saves the cleaned copy back to your library. In a video the picture stays exactly the same and only the sound track is replaced. Also for listing their files and checking their account."
 ---
 
 # Voice Cleaner by MegaScenes

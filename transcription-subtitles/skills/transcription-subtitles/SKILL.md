@@ -1,6 +1,6 @@
 ---
 name: transcription-subtitles
-description: Use when the person wants this for their own files in MegaScenes: turns the speech in an audio or video file from your MegaScenes library into text and SRT subtitles with timestamps, and can also save a copy of the video with the subtitles drawn in, back to your library. Also for listing their files and checking their account.
+description: "Use when the person wants this for their own files in MegaScenes: turns the speech in an audio or video file from your MegaScenes library into text and SRT subtitles with timestamps, and can also save a copy of the video with the subtitles drawn in, back to your library. Also for listing their files and checking their account."
 ---
 
 # Transcription & Subtitles by MegaScenes

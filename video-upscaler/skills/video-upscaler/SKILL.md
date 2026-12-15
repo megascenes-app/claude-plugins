@@ -1,6 +1,6 @@
 ---
 name: video-upscaler
-description: Use when the person wants this for their own files in MegaScenes: upscales a video from your MegaScenes library 2x or 4x, or to 1080p, 1440p or 2160p, with Topaz or SeedVR2 upscalers that sharpen the existing footage without redrawing it, keeping its length, sound and frame rate. The result is saved back to your library. Also for listing their files and checking their account.
+description: "Use when the person wants this for their own files in MegaScenes: upscales a video from your MegaScenes library 2x or 4x, or to 1080p, 1440p or 2160p, with Topaz or SeedVR2 upscalers that sharpen the existing footage without redrawing it, keeping its length, sound and frame rate. The result is saved back to your library. Also for listing their files and checking their account."
 ---
 
 # HD Video Upscaler by MegaScenes
