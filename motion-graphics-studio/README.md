@@ -1,6 +1,6 @@
-# Motion Graphics Video Studio by MegaScenes
+# Video Generator — MegaScenes
 
-Turn a short brief into a finished motion-graphics MP4: animated title cards, accent shapes, progress animation and transitions. The file is saved in your MegaScenes library and returned as `file_url`.
+Turn a short brief into a finished MP4: animated title cards, accent shapes, progress animation and transitions. The file is saved in your MegaScenes library and returned as `file_url`.
 
 ## What it does
 
