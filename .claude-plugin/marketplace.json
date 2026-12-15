@@ -143,6 +143,66 @@
       ],
       "homepage": "https://megascenes.com/connectors#claude",
       "license": "MIT"
+    },
+    {
+      "name": "transcription-subtitles",
+      "source": "./transcription-subtitles",
+      "description": "Transcription & Subtitles: turns the speech in an audio or video file from your MegaScenes library into text and SRT subtitles with timestamps, and can also save a copy of the video with the subtitles drawn in, back to your library.",
+      "category": "media",
+      "keywords": [
+        "transcription",
+        "subtitles",
+        "srt",
+        "captions",
+        "speech to text"
+      ],
+      "homepage": "https://megascenes.com/connectors#claude",
+      "license": "MIT"
+    },
+    {
+      "name": "voice-cleaner",
+      "source": "./voice-cleaner",
+      "description": "Voice Cleaner: removes background noise from the speech in an audio or video file from your MegaScenes library and saves the cleaned copy back to your library. In a video the picture stays exactly the same and only the sound track is replaced.",
+      "category": "media",
+      "keywords": [
+        "voice cleaner",
+        "remove background noise",
+        "clean audio",
+        "denoise",
+        "speech enhancement"
+      ],
+      "homepage": "https://megascenes.com/connectors#claude",
+      "license": "MIT"
+    },
+    {
+      "name": "passport-photo",
+      "source": "./passport-photo",
+      "description": "Passport & ID Photo: makes a passport or ID photo from a photo in your MegaScenes library, with a plain white or light grey background, cropped and sized to the US, EU/UK/Italy, Canada, India, China, Japan or Australia format at 300 dpi, plus an optional 4x6 in or 10x15 cm print sheet. The face is not retouched.",
+      "category": "media",
+      "keywords": [
+        "passport photo",
+        "id photo",
+        "visa photo",
+        "photo booth",
+        "print sheet"
+      ],
+      "homepage": "https://megascenes.com/connectors#claude",
+      "license": "MIT"
+    },
+    {
+      "name": "video-upscaler",
+      "source": "./video-upscaler",
+      "description": "HD Video Upscaler: upscales a video from your MegaScenes library 2x or 4x, or to 1080p, 1440p or 2160p, with Topaz or SeedVR2 upscalers that sharpen the existing footage without redrawing it, keeping its length, sound and frame rate. The result is saved back to your library.",
+      "category": "media",
+      "keywords": [
+        "video upscaler",
+        "upscale video",
+        "4k video",
+        "hd video",
+        "video enhancer"
+      ],
+      "homepage": "https://megascenes.com/connectors#claude",
+      "license": "MIT"
     }
   ]
 }
