@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "megascenes-video-previewer": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/video-previewer/mcp",
+      "name": "megascenes-video-previewer"
+    }
+  }
+}

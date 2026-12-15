@@ -1,9 +1,9 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
-  "name": "video-generator",
+  "name": "video-previewer",
   "displayName": "Video Generator",
   "version": "1.0.0",
-  "description": "Video generator: turns your idea into a structured video project in your MegaScenes account, with format, length, style and scenes (narration, visual direction, camera, transitions and your own files), edits it scene by scene and exports the storyboard. You then make the scenes and finish the video on MegaScenes from the project page.",
+  "description": "Video generator: turns your idea into a video project with scenes, format, length, camera and transitions, then returns a short MP4 preview of those scene cards in your MegaScenes library. Edit the project and export its storyboard, or open a scene on MegaScenes to create the final footage.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"
