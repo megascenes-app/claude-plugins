@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "megascenes-passport-photo": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/passport-photo/mcp"
+    }
+  }
+}
