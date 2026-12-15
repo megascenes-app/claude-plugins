@@ -18,6 +18,7 @@
     "cinematic video",
     "social video"
   ],
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
   "termsOfServiceUrl": "https://megascenes.com/legal/terms",
   "supportUrl": "https://megascenes.com/support",
