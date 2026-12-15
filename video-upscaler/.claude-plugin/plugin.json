@@ -21,5 +21,6 @@
   "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
   "termsOfServiceUrl": "https://megascenes.com/legal/terms",
   "supportUrl": "https://megascenes.com/support",
-  "documentationUrl": "https://megascenes.com/connectors#claude"
+  "documentationUrl": "https://megascenes.com/connectors#claude",
+  "icon": ".claude-plugin/icon.png"
 }
