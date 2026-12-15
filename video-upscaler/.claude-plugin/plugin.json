@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "video-upscaler",
+  "displayName": "HD Video Upscaler",
+  "version": "1.0.0",
+  "description": "HD Video Upscaler: upscales a video from your MegaScenes library 2x or 4x, or to 1080p, 1440p or 2160p, with Topaz or SeedVR2 upscalers that sharpen the existing footage without redrawing it, keeping its length, sound and frame rate. The result is saved back to your library.",
+  "author": {
+    "name": "MegaScenes",
+    "url": "https://megascenes.com"
+  },
+  "homepage": "https://megascenes.com/connectors#claude",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "video upscaler",
+    "upscale video",
+    "4k video",
+    "hd video",
+    "video enhancer"
+  ],
+  "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
+  "termsOfServiceUrl": "https://megascenes.com/legal/terms",
+  "supportUrl": "https://megascenes.com/support",
+  "documentationUrl": "https://megascenes.com/connectors#claude"
+}
