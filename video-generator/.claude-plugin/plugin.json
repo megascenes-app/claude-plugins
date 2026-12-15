@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "video-generator",
+  "displayName": "Video Generator",
+  "version": "1.0.0",
+  "description": "Video generator: turns your idea into a structured video project in your MegaScenes account, with format, length, style and scenes (narration, visual direction, camera, transitions and your own files), edits it scene by scene and exports the storyboard. You then make the scenes and finish the video on MegaScenes from the project page.",
+  "author": {
+    "name": "MegaScenes",
+    "url": "https://megascenes.com"
+  },
+  "homepage": "https://megascenes.com/connectors#claude",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "video generator",
+    "text to video",
+    "video storyboard",
+    "cinematic video",
+    "social video"
+  ],
+  "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
+  "termsOfServiceUrl": "https://megascenes.com/legal/terms",
+  "supportUrl": "https://megascenes.com/support",
+  "documentationUrl": "https://megascenes.com/connectors#claude"
+}
