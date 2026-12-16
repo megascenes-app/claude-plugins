@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "motion-graphics-studio",
+  "displayName": "Animated Text Video — MegaScenes",
+  "version": "1.0.0",
+  "description": "Motion graphics video studio: turn a short brief into a finished MP4 with animated title cards, accent shapes and transitions, saved in your MegaScenes library. Vertical, landscape or square clips.",
+  "author": {
+    "name": "MegaScenes",
+    "url": "https://megascenes.com"
+  },
+  "homepage": "https://megascenes.com/connectors#claude",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "motion graphics",
+    "animated text video",
+    "kinetic typography",
+    "animated text video",
+    "social video"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
+  "termsOfServiceUrl": "https://megascenes.com/legal/terms",
+  "supportUrl": "https://megascenes.com/support",
+  "documentationUrl": "https://megascenes.com/connectors#claude"
+}
