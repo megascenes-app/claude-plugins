@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "animated-text-cards",
-  "displayName": "Animated Text Cards — MegaScenes",
+  "displayName": "Video Generator",
   "version": "1.0.0",
   "description": "Animated text card studio: turn a short brief into a finished MP4 with animated title cards, accent shapes and transitions, saved in your MegaScenes library. Vertical, landscape or square clips without a generative media model.",
   "author": {

@@ -3,7 +3,7 @@ name: text-cards
 description: "Use when the person wants a motion graphics video, animated text video, kinetic typography clip, title-card video or a short social video made from a brief: create a finished MP4 with MegaScenes and give them its file link."
 ---
 
-# Animated Text Cards — MegaScenes
+# Video Generator
 
 Turn the person's brief into a finished motion-graphics clip. Each scene has a headline, supporting text and an optional accent color. The tool renders the completed MP4 with animated title cards, accent shapes, a progress bar and transitions. It does not ask you to prepare a later generation job.
 
