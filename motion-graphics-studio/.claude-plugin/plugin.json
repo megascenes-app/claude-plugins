@@ -3,7 +3,7 @@
   "name": "motion-graphics-studio",
   "displayName": "Video Generator — MegaScenes",
   "version": "1.0.0",
-  "description": "Motion graphics video studio: turn a short brief into a finished MP4 with animated title cards, accent shapes and transitions, saved in your MegaScenes library. Vertical, landscape or square clips without a generative media model.",
+  "description": "Motion graphics video studio: turn a short brief into a finished MP4 with animated title cards, accent shapes and transitions, saved in your MegaScenes library. Vertical, landscape or square clips.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

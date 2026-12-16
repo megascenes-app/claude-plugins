@@ -4,10 +4,10 @@ Turn a short brief into a finished MP4: animated title cards, accent shapes, pro
 
 ## What it does
 
-- **create_motion_video** takes a title, aspect ratio (9:16, 16:9 or 1:1), style (kinetic, minimal or bold) and 1 to 8 cards with a headline, body and optional accent color. It renders a completed short clip from those cards, without calling an AI media-generation model.
+- **create_motion_video** takes a title, aspect ratio (9:16, 16:9 or 1:1), style (kinetic, minimal or bold) and 1 to 8 shots with a headline, body and optional accent color. For one visual shot you can pass a full `prompt` instead of `scenes`. The motion-graphics renderer makes a completed short clip from those shots. An optional `request_id` makes a retry or a later retrieval use the same request. If a render returns a price, the person confirms that exact price before it starts.
 - **get_account** shows your email, plan and credit balance.
 
-The output is the completed motion-graphics clip, not a storyboard or a prompt for a later generation. The Studio is available separately if you want to add generated footage to the result.
+The motion-graphics output is the completed clip, not a storyboard. A repeated `request_id` retrieves the same result; a render that is still running is retrieved through the same tool. The Studio is available separately for other media work.
 
 ## Connect
 
@@ -15,7 +15,7 @@ The plugin connects to `https://megascenes.com/api/claude/motion-studio/mcp`. Si
 
 ## Data
 
-The brief and the rendered file are stored in your MegaScenes account. No third-party media model is called by this endpoint.
+The brief and the rendered file are stored in your MegaScenes account. The motion-graphics renderer uses code-drawn cards and transitions. If another renderer is enabled for your request, its price is shown before it starts.
 
 - Privacy: https://megascenes.com/legal/privacy
 - Terms: https://megascenes.com/legal/terms

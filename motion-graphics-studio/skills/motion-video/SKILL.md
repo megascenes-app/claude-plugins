@@ -5,18 +5,18 @@ description: "Use when the person wants a motion graphics video, animated text v
 
 # Video Generator — MegaScenes
 
-Turn the person's brief into a finished motion-graphics clip. Each scene has a headline, supporting text and an optional accent color. The tool renders the completed MP4 with animated title cards, accent shapes, a progress bar and transitions. It does not ask you to prepare a later generation job.
+Turn the person's brief into a finished motion-graphics clip. Each scene has a headline, supporting text and an optional accent color. The tool renders the completed MP4 with animated title cards, accent shapes, a progress bar and transitions. It does not ask you to prepare a later job for another service.
 
 ## Tools
 
-- `create_motion_video` takes `title`, `aspect_ratio` (`9:16`, `16:9`, `1:1`), `style` (`kinetic`, `minimal`, `bold`) and `scenes` (1 to 8 objects with `headline`, `body` and optional `accent` as a hex color). It returns `file_url` for the completed clip and saves it in the person's library.
+- `create_motion_video` takes a title, aspect ratio (`9:16`, `16:9`, `1:1`), style (`kinetic`, `minimal`, `bold`) and 1 to 8 shots. Each shot has a `headline` and `body`: for a motion-graphics video these are the text and supporting sentence shown on its card, with an optional `accent` color. For one visual shot, you can instead pass `prompt` with the full description, `aspect_ratio` and `style`. It returns `file_url` for the completed clip and saves it in the person's library. An optional `request_id` lets a retry or a later retrieval use the same request; if a render returns a price, show it and get the person's confirmation before calling again with `expected_credits` and the same `request_id`.
 - `get_account` shows the person's email, plan and credit balance when they ask.
 
 ## How to use it
 
 1. Ask for the message and where the clip will be used if they are not clear. Choose vertical for reels and stories, landscape for presentations, square for feed posts.
 2. Break the message into 1 to 8 short cards. Each card needs a clear headline and a short supporting sentence; use an accent only if it fits the brand or subject.
-3. Call `create_motion_video` and give the person the `file_url`. That is the finished clip, not a draft or a prompt for another service.
+3. Call `create_motion_video` with a unique `request_id` and give the person the `file_url`. That is the finished clip, not a draft. If the result says the render is still running, call `create_motion_video` again with only the same `request_id` to retrieve it. Never make a second request_id for the same video.
 
 ## Examples
 
