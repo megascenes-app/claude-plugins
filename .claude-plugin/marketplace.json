@@ -143,6 +143,21 @@
       ],
       "homepage": "https://megascenes.com/connectors#claude",
       "license": "MIT"
+    },
+    {
+      "name": "animated-text-cards",
+      "source": "./animated-text-cards",
+      "description": "Animated text card studio: turn a short brief into a finished MP4 with animated title cards, accent shapes and transitions, saved in your MegaScenes library. Vertical, landscape or square clips without a generative media model.",
+      "category": "media",
+      "keywords": [
+        "motion graphics",
+        "animated text video",
+        "kinetic typography",
+        "video generator",
+        "social video"
+      ],
+      "homepage": "https://megascenes.com/connectors#claude",
+      "license": "MIT"
     }
   ]
 }
