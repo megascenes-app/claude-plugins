@@ -1,9 +1,9 @@
 {
   "mcpServers": {
-    "megascenes-motion-video": {
+    "video-generator": {
       "type": "http",
       "url": "https://megascenes.com/api/claude/motion-studio/mcp",
-      "name": "megascenes-motion-video"
+      "name": "video-generator"
     }
   }
 }
