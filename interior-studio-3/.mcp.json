@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "interior-studio-3": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/interior-design/mcp",
+      "name": "interior-studio-3"
+    }
+  }
+}
