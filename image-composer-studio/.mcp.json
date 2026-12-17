@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "image-composer-studio": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/image-composer/mcp",
+      "name": "image-composer-studio"
+    }
+  }
+}

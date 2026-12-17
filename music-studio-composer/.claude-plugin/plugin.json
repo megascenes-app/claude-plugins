@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "music-studio-composer",
+  "displayName": "Music Studio",
+  "version": "1.0.0",
+  "description": "Music studio: compose a finished instrumental track with harmony, bass, melody and percussion, saved in your MegaScenes library. Music composed by code without a generative media model.",
+  "keywords": [
+    "music maker",
+    "instrumental music",
+    "music composition"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "author": {
+    "name": "MegaScenes",
+    "url": "https://megascenes.com"
+  },
+  "homepage": "https://megascenes.com/connectors#claude",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
+  "termsOfServiceUrl": "https://megascenes.com/legal/terms",
+  "supportUrl": "https://megascenes.com/support",
+  "documentationUrl": "https://megascenes.com/connectors#claude"
+}

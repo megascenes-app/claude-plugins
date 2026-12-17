@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "video-cut-studio": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/video-cut-studio/mcp",
+      "name": "video-cut-studio"
+    }
+  }
+}

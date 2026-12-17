@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "song-composer-studio": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/song-composer/mcp",
+      "name": "song-composer-studio"
+    }
+  }
+}

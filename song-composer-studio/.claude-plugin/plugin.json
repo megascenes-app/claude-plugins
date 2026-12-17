@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "song-composer-studio",
+  "displayName": "Song Composer",
+  "version": "1.0.0",
+  "description": "Song composer: combine your lyrics, spoken by a local speech synthesizer, with an instrumental composition, saved in your MegaScenes library. No generative media model in the initial renderer.",
+  "keywords": [
+    "song maker",
+    "spoken lyrics",
+    "vocal composition"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "author": {
+    "name": "MegaScenes",
+    "url": "https://megascenes.com"
+  },
+  "homepage": "https://megascenes.com/connectors#claude",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
+  "termsOfServiceUrl": "https://megascenes.com/legal/terms",
+  "supportUrl": "https://megascenes.com/support",
+  "documentationUrl": "https://megascenes.com/connectors#claude"
+}
