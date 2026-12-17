@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "interior-design-studio",
+  "displayName": "Interior Design Studio",
+  "version": "1.0.0",
+  "description": "Interior design studio: turn a room description into a finished layout with furniture arrangements, color schemes and style suggestions, saved in your MegaScenes library. Room layouts without a generative media model.",
+  "author": {
+    "name": "MegaScenes",
+    "url": "https://megascenes.com"
+  },
+  "homepage": "https://megascenes.com/connectors#claude",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "interior design",
+    "room layout",
+    "furniture arrangement",
+    "color scheme",
+    "home decor"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
+  "termsOfServiceUrl": "https://megascenes.com/legal/terms",
+  "supportUrl": "https://megascenes.com/support",
+  "documentationUrl": "https://megascenes.com/connectors#claude"
+}
