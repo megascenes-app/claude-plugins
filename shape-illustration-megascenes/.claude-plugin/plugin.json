@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "shape-illustration-megascenes",
-  "displayName": "Image Generator \u2014 MegaScenes",
+  "displayName": "Image Generator",
   "version": "1.0.0",
   "description": "Shape illustration: assemble a modular pattern tile from explicit shapes, repetitions, layout and palette, saved in your MegaScenes library. Pattern tiles composed without a generative media model.",
   "keywords": [

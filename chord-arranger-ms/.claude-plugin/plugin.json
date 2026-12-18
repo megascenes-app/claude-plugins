@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "chord-arranger-ms",
-  "displayName": "Music Generator \u2014 MegaScenes",
+  "displayName": "Music Generator",
   "version": "1.0.0",
   "description": "Chord arranger: turn explicit MIDI notes into an instrumental audio file with the chosen instrument, saved in your MegaScenes library. It arranges the notes you supply, without a text-to-music model.",
   "keywords": [

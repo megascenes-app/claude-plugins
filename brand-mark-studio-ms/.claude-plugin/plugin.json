@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "brand-mark-studio-ms",
-  "displayName": "Logo Generator \u2014 MegaScenes",
+  "displayName": "Logo Generator",
   "version": "1.0.0",
   "description": "Brand mark studio: draw a vector symbol and wordmark from your brand name and palette, saved in your MegaScenes library. Brand marks drawn without a generative media model.",
   "keywords": [
