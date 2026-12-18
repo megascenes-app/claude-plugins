@@ -1,15 +1,15 @@
 ---
 name: shape-composition
-description: "Use when the person wants a finished geometric illustration: create the finished file with MegaScenes and give them its file link."
+description: "Use when the person wants a modular geometric pattern tile: assemble explicit shapes, repetitions, layout and palette with MegaScenes and give them its file link."
 ---
 
 # Shape Illustration
 
-Compose a geometric illustration with a composed subject, intentional palette and finished layout.
+Assemble a modular pattern tile from explicit geometric shapes, repetitions, layout and palette. This is not a free-text illustration prompt.
 
 ## Tools
 
-- `compose_image` takes subject description, style, colors and aspect ratio and returns `file_url` for the finished file in the person's library.
+- `compose_image` takes `shape`, `repeat`, `layout` and `colors` to assemble a modular pattern tile and returns `file_url` for the finished file in the person's library.
 - `get_account` shows the person's email, plan and credit balance when they ask.
 
 ## How to use it

@@ -3,7 +3,7 @@
   "name": "shape-illustration-ms",
   "displayName": "Shape Illustration",
   "version": "1.0.0",
-  "description": "Shape illustration: compose a finished geometric illustration from your subject and palette, saved in your MegaScenes library. Illustrations composed without a generative media model.",
+  "description": "Shape illustration: assemble a modular pattern tile from explicit shapes, repetitions, layout and palette, saved in your MegaScenes library. Pattern tiles composed without a generative media model.",
   "keywords": [
     "geometric illustration",
     "poster composition",
