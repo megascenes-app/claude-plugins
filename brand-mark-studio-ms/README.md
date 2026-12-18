@@ -1,4 +1,4 @@
-# Logo Generator
+# Logo Generator — MegaScenes
 
 Draw a clean vector symbol and wordmark from your name, preferred style and palette. The file is saved in your MegaScenes library and returned as `file_url`.
 

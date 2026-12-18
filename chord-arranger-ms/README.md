@@ -1,4 +1,4 @@
-# Music Generator
+# Music Generator — MegaScenes
 
 Arrange explicit MIDI pitches, onsets and lengths into an instrumental audio file. The input is musical notation, not a text prompt for new music. The file is saved in your MegaScenes library and returned as `file_url`.
 

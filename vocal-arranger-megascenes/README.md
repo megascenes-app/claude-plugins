@@ -1,4 +1,4 @@
-# Song Generator
+# Song Generator — MegaScenes
 
 Mix a voice recording already in the library with accompaniment audio already in the library, adjusting voice and accompaniment levels. It does not create speech or music from a prompt. The file is saved in your MegaScenes library and returned as `file_url`.
 

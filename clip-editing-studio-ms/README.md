@@ -1,4 +1,4 @@
-# Video Editor AI
+# Video Editor AI — MegaScenes
 
 Trim and transform a video already in the library into a finished MP4. The file is saved in your MegaScenes library and returned as `file_url`.
 

@@ -1,4 +1,4 @@
-# Interior Design AI
+# Interior Design AI — MegaScenes
 
 Create a top-down furniture plan with labeled pieces, circulation and a coordinated material palette. The file is saved in your MegaScenes library and returned as `file_url`.
 
