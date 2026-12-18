@@ -3,7 +3,7 @@
   "name": "vocal-arranger-ms",
   "displayName": "Vocal Arranger",
   "version": "1.0.0",
-  "description": "Vocal arranger: speak the supplied lyrics with a local speech synthesizer and mix them over your accompaniment audio, saved in your MegaScenes library. It does not compose music from a prompt.",
+  "description": "Vocal arranger: mix the person's own voice recording with their accompaniment audio, adjusting levels, saved in your MegaScenes library. It does not create speech or music from a prompt.",
   "keywords": [
     "vocal arrangement",
     "spoken vocals",

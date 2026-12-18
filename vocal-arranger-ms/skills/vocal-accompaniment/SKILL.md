@@ -1,15 +1,15 @@
 ---
 name: vocal-accompaniment
-description: "Use when the person wants a spoken-vocal mix over supplied accompaniment: create the finished file with MegaScenes and give them its file link."
+description: "Use when the person wants to mix their own voice recording with accompaniment audio and adjust levels: create the finished file with MegaScenes and give them its file link."
 ---
 
 # Vocal Arranger
 
-Mix supplied lyrics, spoken by a local speech synthesizer, over accompaniment audio already in the library. The initial version does not compose new music.
+Mix the person's own voice recording with accompaniment audio already in the library, adjusting levels. It does not create speech or music from a prompt.
 
 ## Tools
 
-- `arrange_vocals` takes lyrics and an accompaniment audio asset_id from the library and returns `file_url` for the finished file in the person's library.
+- `arrange_vocals` takes `voice_asset_id`, `accompaniment_asset_id` and optional level settings to mix supplied audio and returns `file_url` for the finished file in the person's library.
 - `get_account` shows the person's email, plan and credit balance when they ask.
 
 ## How to use it

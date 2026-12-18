@@ -1,13 +1,13 @@
 # Vocal Arranger
 
-Mix supplied lyrics, spoken by a local speech synthesizer, over accompaniment audio already in the library. The initial version does not compose new music. The file is saved in your MegaScenes library and returned as `file_url`.
+Mix a voice recording already in the library with accompaniment audio already in the library, adjusting voice and accompaniment levels. It does not create speech or music from a prompt. The file is saved in your MegaScenes library and returned as `file_url`.
 
 ## What it does
 
-- **arrange_vocals** takes lyrics and an accompaniment audio asset_id from the library and returns a spoken-vocal mix over supplied accompaniment.
+- **arrange_vocals** takes `voice_asset_id`, `accompaniment_asset_id` and optional `voice_gain` and `accompaniment_gain`. It mixes the person's supplied audio files and returns the finished file.
 - **get_account** shows your email, plan and credit balance.
 
-The initial renderer uses a local speech synthesizer and audio mixing; it does not call a music-generation model.
+The initial renderer mixes supplied audio files locally; it does not create speech or music from a prompt or call a third-party media model.
 
 ## Install
 
@@ -21,7 +21,7 @@ The plugin connects to `https://megascenes.com/api/claude/vocal-arranger-ms/mcp`
 
 ## Data
 
-The supplied brief/files and rendered output are stored in your MegaScenes account. The initial renderer uses a local speech synthesizer and audio mixing; it does not call a music-generation model.
+The supplied brief/files and rendered output are stored in your MegaScenes account. The initial renderer mixes supplied audio files locally; it does not create speech or music from a prompt or call a third-party media model.
 
 - Privacy: https://megascenes.com/legal/privacy
 - Terms: https://megascenes.com/legal/terms
