@@ -4,7 +4,7 @@ Compose a geometric illustration with a composed subject, intentional palette an
 
 ## What it does
 
-- **create_image** takes subject description, style, colors and aspect ratio and returns a finished geometric illustration.
+- **compose_image** takes subject description, style, colors and aspect ratio and returns a finished geometric illustration.
 - **get_account** shows your email, plan and credit balance.
 
 The initial renderer draws vector shapes and text; it does not call a third-party media model.
