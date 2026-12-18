@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "room-plan-studio-ms",
-  "displayName": "Room Plan Studio",
+  "displayName": "Interior Design AI \u2014 MegaScenes",
   "version": "1.0.0",
   "description": "Room plan studio: turn a room brief into a finished top-down furniture plan with a style palette, saved in your MegaScenes library. Room plans composed without a generative media model.",
   "keywords": [

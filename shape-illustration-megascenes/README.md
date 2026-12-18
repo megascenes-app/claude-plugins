@@ -1,4 +1,4 @@
-# Shape Illustration
+# Image Generator
 
 Assemble a modular pattern tile from explicit geometric shapes, repetitions, layout and palette. The input is a small geometric specification, not a free-text illustration prompt. The file is saved in your MegaScenes library and returned as `file_url`.
 

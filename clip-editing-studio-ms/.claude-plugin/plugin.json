@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "clip-editing-studio-ms",
-  "displayName": "Clip Editing Studio",
+  "displayName": "Video Editor AI \u2014 MegaScenes",
   "version": "1.0.0",
   "description": "Clip editing studio: trim and edit a video from your MegaScenes library with cuts, transitions and effects, saved as a finished MP4. No generative media model in the initial renderer.",
   "keywords": [
