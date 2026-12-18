@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "room-plan-studio-ms": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/room-plan-studio-ms/mcp",
+      "name": "room-plan-studio-ms"
+    }
+  }
+}

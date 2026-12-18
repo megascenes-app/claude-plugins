@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "vocal-arranger-ms": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/vocal-arranger-ms/mcp",
+      "name": "vocal-arranger-ms"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "brand-mark-studio-ms": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/brand-mark-studio-ms/mcp",
+      "name": "brand-mark-studio-ms"
+    }
+  }
+}

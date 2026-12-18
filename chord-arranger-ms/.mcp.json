@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "chord-arranger-ms": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/chord-arranger-ms/mcp",
+      "name": "chord-arranger-ms"
+    }
+  }
+}

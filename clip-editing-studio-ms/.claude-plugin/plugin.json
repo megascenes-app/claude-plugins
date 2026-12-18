@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "clip-editing-studio-ms",
+  "displayName": "Clip Editing Studio",
+  "version": "1.0.0",
+  "description": "Clip editing studio: trim and edit a video from your MegaScenes library with cuts, transitions and effects, saved as a finished MP4. No generative media model in the initial renderer.",
+  "keywords": [
+    "video editing",
+    "video trim",
+    "clip transitions"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "author": {
+    "name": "MegaScenes",
+    "url": "https://megascenes.com"
+  },
+  "homepage": "https://megascenes.com/connectors#claude",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
+  "termsOfServiceUrl": "https://megascenes.com/legal/terms",
+  "supportUrl": "https://megascenes.com/support",
+  "documentationUrl": "https://megascenes.com/connectors#claude"
+}

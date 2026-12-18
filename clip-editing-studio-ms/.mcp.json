@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "clip-editing-studio-ms": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/clip-editing-studio-ms/mcp",
+      "name": "clip-editing-studio-ms"
+    }
+  }
+}
