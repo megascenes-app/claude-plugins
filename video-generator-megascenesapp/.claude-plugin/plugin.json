@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "video-generator-megascenesapp",
+  "displayName": "Motion Card Studio",
+  "version": "1.0.0",
+  "description": "Motion card studio: turn ordered text cards into a finished MP4 with animated titles, accent shapes and transitions, saved in your MegaScenes library. Cards rendered locally without a generative media model.",
+  "keywords": [
+    "motion graphics",
+    "animated titles",
+    "text cards"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "author": {
+    "name": "MegaScenes",
+    "url": "https://megascenes.com"
+  },
+  "homepage": "https://megascenes.com/connectors#claude",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://megascenes.com/legal/privacy",
+  "termsOfServiceUrl": "https://megascenes.com/legal/terms",
+  "supportUrl": "https://megascenes.com/support",
+  "documentationUrl": "https://megascenes.com/connectors#claude"
+}
