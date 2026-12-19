@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "logo-generator-megascenes": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/brand-mark-studio-ms/mcp",
+      "name": "logo-generator-megascenes"
+    }
+  }
+}
