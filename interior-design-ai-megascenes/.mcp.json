@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "interior-design-ai-megascenes": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/room-plan-studio-ms/mcp",
+      "name": "interior-design-ai-megascenes"
+    }
+  }
+}
