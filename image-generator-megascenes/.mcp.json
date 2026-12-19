@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "image-generator-megascenes": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/shape-illustration-ms/mcp",
+      "name": "image-generator-megascenes"
+    }
+  }
+}
