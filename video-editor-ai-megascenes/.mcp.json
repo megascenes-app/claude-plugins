@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "video-editor-ai-megascenes": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/video-editor-ai-megascenes/mcp",
+      "name": "video-editor-ai-megascenes"
+    }
+  }
+}
