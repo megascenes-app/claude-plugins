@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "song-generator-megascenes",
-  "displayName": "Vocal Track Mixer",
+  "displayName": "Song Generator",
   "version": "1.0.0",
   "description": "Vocal arranger: mix the person's own voice recording with their accompaniment audio, adjusting levels, saved in your MegaScenes library. It does not create speech or music from a prompt.",
   "keywords": [
