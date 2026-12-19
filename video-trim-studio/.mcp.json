@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "video-trim-studio": {
+      "url": "https://megascenes.com/api/claude/video-trim-studio/mcp",
+      "type": "http"
+    }
+  }
+}

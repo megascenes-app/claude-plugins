@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "room-layout-mapper": {
+      "url": "https://megascenes.com/api/claude/room-layout-mapper/mcp",
+      "type": "http"
+    }
+  }
+}

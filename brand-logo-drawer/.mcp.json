@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brand-logo-drawer": {
+      "url": "https://megascenes.com/api/claude/brand-logo-drawer/mcp",
+      "type": "http"
+    }
+  }
+}

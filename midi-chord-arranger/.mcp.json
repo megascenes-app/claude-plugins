@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "midi-chord-arranger": {
+      "url": "https://megascenes.com/api/claude/midi-chord-arranger/mcp",
+      "type": "http"
+    }
+  }
+}
