@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "music-generator-megascenes": {
+      "type": "http",
+      "url": "https://megascenes.com/api/claude/chord-arranger-ms/mcp",
+      "name": "music-generator-megascenes"
+    }
+  }
+}
